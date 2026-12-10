@@ -12,4 +12,5 @@ main{padding:32px 0 44px;min-height:72vh}main:focus{outline:none}h1,h2,h3,p{marg
 .top nav{flex-wrap:wrap}.film-cues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 20px}.film-cues button{font:inherit;color:var(--ink);text-align:left;background:transparent;border:0;border-bottom:1px solid var(--border);padding:10px 1px;min-height:44px}.film-cues button:hover,.film-cues button:focus-visible{color:var(--green);background:#edf4e5}.film-cues span{font:600 16px Consolas,monospace;color:var(--green);margin-right:8px}.section-head h2 a{color:inherit}
 @media(max-width:760px){.film-cues{grid-template-columns:1fr}}
 .film-card:has(img){display:grid;grid-template-columns:minmax(105px,32%) 1fr;align-items:start;gap:16px}.film-card img{width:100%;height:auto;border:1px solid var(--border);border-radius:6px;display:block}.film-card p:last-child{margin-bottom:0}.film-card .eyebrow{margin-bottom:7px}
+.outline-list{list-style:none;padding:0;display:grid;gap:15px}.outline-list .source{margin-bottom:0}
 @media(max-width:520px){.film-card:has(img){display:block}.film-card>a[aria-hidden]{display:none}}
