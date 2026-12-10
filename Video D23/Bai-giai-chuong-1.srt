@@ -1,0 +1,87 @@
+﻿1
+00:00:00,000 --> 00:00:01,840
+Giả sử bạn được giao xây cổng tuyển sinh.
+
+2
+00:00:02,040 --> 00:00:04,760
+Trường tự viết chương trình xét tuyển và thay quy tắc điểm hằng năm.
+
+3
+00:00:04,960 --> 00:00:07,320
+Bạn cần xác định trước phần việc nào trường muốn giữ.
+
+4
+00:00:07,520 --> 00:00:09,520
+Trường không muốn trực đêm để vá hệ điều hành.
+
+5
+00:00:09,720 --> 00:00:14,120
+Nhà cung cấp nhận quản lý hệ điều hành và môi trường chạy, còn nhóm trường đưa mã của mình lên.
+
+6
+00:00:14,320 --> 00:00:15,920
+Đó là nền tảng dưới dạng dịch vụ.
+
+7
+00:00:16,120 --> 00:00:18,840
+Khi viết bài, hãy viện dẫn ranh giới quản lý vừa xác định.
+
+8
+00:00:19,040 --> 00:00:22,760
+Còn câu hỏi về công cộng hay riêng cần thêm thông tin về hạ tầng phục vụ ai.
+
+9
+00:00:23,680 --> 00:00:27,280
+Hệ mới gửi hồ sơ của An, điểm tám trên mười, sang hệ cũ.
+
+10
+00:00:27,480 --> 00:00:28,560
+Gói tin đến nơi nguyên vẹn.
+
+11
+00:00:28,760 --> 00:00:30,840
+Vì sao An có thể bị xếp sai thứ tự?
+
+12
+00:00:31,040 --> 00:00:34,800
+Hệ cũ đọc được trường điểm, nhưng mặc định mọi con số đều trên thang một trăm.
+
+13
+00:00:35,000 --> 00:00:36,280
+Nó ghi tám trên một trăm.
+
+14
+00:00:36,480 --> 00:00:38,720
+Vấn đề nằm ở ý nghĩa của dữ liệu trao đổi.
+
+15
+00:00:38,920 --> 00:00:41,240
+Hai bên cần thống nhất thang điểm và quy tắc làm tròn.
+
+16
+00:00:41,440 --> 00:00:44,400
+Với dữ kiện này, tám chia mười rồi nhân một trăm bằng tám mươi.
+
+17
+00:00:44,600 --> 00:00:47,240
+Dùng hồ sơ mẫu để kiểm tra đầu vào lẫn đầu ra.
+
+18
+00:00:48,160 --> 00:00:51,720
+Nếu chỉ được chọn một phép thử cho lỗi sai thang điểm, bạn chọn phép nào?
+
+19
+00:00:51,920 --> 00:00:53,480
+Hãy chọn trước khi lời giải xuất hiện.
+
+20
+00:00:58,680 --> 00:00:59,600
+Chọn phương án B.
+
+21
+00:00:59,800 --> 00:01:01,680
+Tệp mở được chỉ chứng minh cú pháp đọc được.
+
+22
+00:01:01,880 --> 00:01:05,560
+Muốn kiểm tra ý nghĩa, phải có đầu vào cụ thể và kết quả mong đợi tại hệ nhận.

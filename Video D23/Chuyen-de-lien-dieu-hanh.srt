@@ -1,0 +1,195 @@
+﻿1
+00:00:00,000 --> 00:00:02,760
+Hai trường dùng hai hệ thống đám mây để xét học bổng chung.
+
+2
+00:00:02,960 --> 00:00:06,200
+Trường A ghi lúc nhận hồ sơ, trường B nhập bản ghi để xét hạn.
+
+3
+00:00:06,400 --> 00:00:11,040
+Mai nộp lúc không giờ mười lăm ngày hai tháng mười hai, theo giờ đi trước giờ quốc tế bảy tiếng.
+
+4
+00:00:11,240 --> 00:00:12,600
+Màn hình bên A báo đã nhận.
+
+5
+00:00:12,800 --> 00:00:16,640
+Hạn chót thống nhất là mười bảy giờ ba mươi theo giờ quốc tế, ngày một tháng mười hai.
+
+6
+00:00:16,840 --> 00:00:20,680
+Máy bên B báo đã đọc được bản ghi, nhưng màn hình lại xếp Mai vào nhóm quá hạn.
+
+7
+00:00:20,880 --> 00:00:23,200
+Hai đồng hồ đang dùng hai cách biểu diễn thời gian.
+
+8
+00:00:23,400 --> 00:00:24,880
+Bạn hãy thử tự quy đổi trước.
+
+9
+00:00:25,080 --> 00:00:27,800
+Muốn hai hệ thống phối hợp, phải kiểm tra cả kết quả nghiệp vụ.
+
+10
+00:00:28,000 --> 00:00:31,960
+Ở đây tiêu chí kiểm thử là cùng kết luận đúng hạn hay quá hạn cho cùng hồ sơ.
+
+11
+00:00:32,160 --> 00:00:34,680
+Một thông báo đã nhận chỉ xác nhận một bước trong hành trình.
+
+12
+00:00:35,600 --> 00:00:37,920
+Ta đưa giờ nhận hồ sơ về cùng trục với hạn chót.
+
+13
+00:00:38,120 --> 00:00:40,200
+Từ không giờ mười lăm ngày hai, trừ bảy giờ.
+
+14
+00:00:40,400 --> 00:00:42,400
+Lùi qua nửa đêm thì lịch phải lùi một ngày.
+
+15
+00:00:42,600 --> 00:00:46,080
+Kết quả là mười bảy giờ mười lăm ngày một tháng mười hai theo giờ quốc tế.
+
+16
+00:00:46,280 --> 00:00:51,240
+So hai mốc trên cùng trục: hồ sơ đến lúc mười bảy giờ mười lăm, còn hạn là mười bảy giờ ba mươi.
+
+17
+00:00:51,440 --> 00:00:52,720
+Mai sớm mười lăm phút.
+
+18
+00:00:52,920 --> 00:00:56,520
+Ở đây chữ Z sau giờ biểu thị độ lệch bằng không so với giờ quốc tế.
+
+19
+00:00:56,720 --> 00:01:02,320
+Nếu bên B bỏ phần cộng bảy và diễn giải không giờ mười lăm là giờ quốc tế, nó sẽ đặt hồ sơ sang ngày hai.
+
+20
+00:01:02,520 --> 00:01:05,000
+Thời điểm sai muộn hơn hạn sáu giờ bốn mươi lăm phút.
+
+21
+00:01:05,200 --> 00:01:09,040
+Cách sửa là thống nhất ý nghĩa của trường thời gian và thực hiện chuyển đổi có giữ đúng ngày.
+
+22
+00:01:09,960 --> 00:01:11,840
+Còn một lỗi dù hai bên đã thống nhất giờ.
+
+23
+00:01:12,040 --> 00:01:15,560
+Giả sử cả hai trường đều cấp mã nội bộ không bốn một cho hai người khác nhau.
+
+24
+00:01:15,760 --> 00:01:19,720
+Mã có số không ở đầu và quy ước của ví dụ yêu cầu giữ nguyên chuỗi ba ký tự.
+
+25
+00:01:19,920 --> 00:01:24,080
+Khi ghép dữ liệu, dùng cả mã trường cấp và mã sinh viên, hoặc thống nhất một định danh chung.
+
+26
+00:01:24,280 --> 00:01:26,240
+Cặp trường A và không bốn một xác định Mai.
+
+27
+00:01:26,440 --> 00:01:28,440
+Cặp trường B và không bốn một xác định Bình.
+
+28
+00:01:28,640 --> 00:01:33,080
+Nếu ép chuỗi thành số bốn mươi mốt rồi bỏ tên trường, hai đối tượng sẽ không còn phân biệt được.
+
+29
+00:01:33,280 --> 00:01:38,320
+Sau khi nhận diện đúng người, ứng dụng còn phải đối chiếu quyền của người đang xem với hồ sơ được phân công.
+
+30
+00:01:38,520 --> 00:01:43,200
+Một giao diện nhận đúng bản ghi chưa chứng minh được một thành viên hội đồng chỉ thấy các hồ sơ mình được phép đọc.
+
+31
+00:01:44,120 --> 00:01:47,160
+Hai trường thỏa thuận hồ sơ đến đúng thời điểm đóng cổng vẫn được nhận.
+
+32
+00:01:47,360 --> 00:01:50,160
+Tất cả mốc trên bảng bây giờ dùng cùng giờ quốc tế.
+
+33
+00:01:50,360 --> 00:01:52,960
+Hãy viết kết quả mong đợi trước khi gửi các bản ghi thử.
+
+34
+00:01:53,160 --> 00:01:54,400
+Trước hạn một giây phải được nhận.
+
+35
+00:01:54,600 --> 00:01:56,920
+Đúng hạn cũng phải được nhận theo quy ước vừa nêu.
+
+36
+00:01:57,120 --> 00:01:58,720
+Sau hạn một giây phải bị xếp muộn.
+
+37
+00:01:58,920 --> 00:02:02,240
+Nếu hai bên đều đọc được ba bản ghi nhưng khác nhau ở hàng giữa,
+
+38
+00:02:02,320 --> 00:02:06,160
+có thể một bên dùng phép so sánh nhỏ hơn còn bên kia dùng nhỏ hơn hoặc bằng.
+
+39
+00:02:06,360 --> 00:02:10,320
+Các phép kiểm này đánh giá khả năng hai hệ đang cùng vận hành trao đổi và hiểu dữ liệu.
+
+40
+00:02:10,520 --> 00:02:14,600
+Một câu hỏi khác là có chuyển toàn bộ ứng dụng sang nhà cung cấp mới được không.
+
+41
+00:02:14,800 --> 00:02:18,720
+Khi ấy cần thử chuyển dữ liệu, triển khai mã, thay dịch vụ phụ thuộc và chạy lại công việc.
+
+42
+00:02:18,920 --> 00:02:20,840
+Hai câu hỏi cần hai loại bằng chứng.
+
+43
+00:02:21,760 --> 00:02:24,680
+Bên gửi chỉ ghi không giờ mười lăm ngày hai tháng mười hai.
+
+44
+00:02:24,880 --> 00:02:28,000
+Hợp đồng dữ liệu chưa chỉ rõ múi giờ và bản ghi không có độ lệch.
+
+45
+00:02:28,200 --> 00:02:30,760
+Bạn sẽ xử lý thế nào trước khi ra quyết định quá hạn?
+
+46
+00:02:39,960 --> 00:02:40,440
+Chọn C.
+
+47
+00:02:40,640 --> 00:02:45,920
+Yêu cầu thống nhất múi giờ hoặc độ lệch và cách xử lý bản ghi thiếu thông tin, rồi thử ở ba mốc quanh hạn.
+
+48
+00:02:46,120 --> 00:02:49,640
+Tự lấy múi giờ của máy nhận sẽ cho kết quả khác khi triển khai sang nơi khác.
+
+49
+00:02:49,840 --> 00:02:54,000
+Việc xử lý thành công về mặt cú pháp cũng chưa cung cấp ý nghĩa thời gian còn thiếu.

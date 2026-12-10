@@ -1,0 +1,203 @@
+﻿1
+00:00:00,000 --> 00:00:03,400
+Cổng chấm bài tự động đã nhận chín bài nộp và cấp chín mã tra cứu.
+
+2
+00:00:03,600 --> 00:00:05,840
+Sinh viên mở trang kết quả nhưng chưa thấy điểm.
+
+3
+00:00:06,040 --> 00:00:09,920
+Để tìm nguyên nhân, trước tiên hãy theo một bài qua bốn thành phần của thiết kế giả định.
+
+4
+00:00:10,120 --> 00:00:13,080
+Ứng dụng cổng ghi nhận bài và đưa một thông điệp vào hàng đợi.
+
+5
+00:00:13,280 --> 00:00:17,360
+Hàng đợi thuộc phần mềm trung gian, giúp bên nhận bài và bên chấm có thể làm việc khác nhịp.
+
+6
+00:00:17,560 --> 00:00:19,400
+Trong thông điệp có mã của bài cần chấm.
+
+7
+00:00:19,600 --> 00:00:22,920
+Tiến trình chấm lấy thông điệp rồi chạy mã chấm trong môi trường thực thi thích hợp.
+
+8
+00:00:23,120 --> 00:00:27,080
+Khi điểm được ghi bền vững, ứng dụng mới đánh dấu hoàn tất theo quy tắc của ví dụ.
+
+9
+00:00:27,280 --> 00:00:29,920
+Mã tra cứu trả về trước đó đại diện cho bài đã nhận.
+
+10
+00:00:30,840 --> 00:00:33,440
+Môi trường thực thi cung cấp điều kiện để mã chấm chạy,
+
+11
+00:00:33,520 --> 00:00:36,080
+chẳng hạn bộ thực thi tương thích và các thư viện cần thiết.
+
+12
+00:00:36,280 --> 00:00:39,400
+Giả sử hàng đợi chuyển được thông điệp và tiến trình lấy bài thành công,
+
+13
+00:00:39,480 --> 00:00:41,400
+nhưng mã chấm dừng ngay do thiếu thư viện.
+
+14
+00:00:41,600 --> 00:00:43,960
+Nên đối chiếu môi trường thực thi với phiên bản mã.
+
+15
+00:00:44,160 --> 00:00:47,280
+Phần mềm trung gian có thể cung cấp các dịch vụ chung cho nhiều ứng dụng.
+
+16
+00:00:47,480 --> 00:00:49,040
+Ở đây ta xét việc chuyển thông điệp,
+
+17
+00:00:49,120 --> 00:00:52,920
+còn bài giảng lớp cũng nêu các chức năng như quản lý tài nguyên và theo dõi hệ thống.
+
+18
+00:00:53,120 --> 00:00:56,120
+Nếu môi trường chạy tốt với bài thử nhưng các nhiệm vụ không đến,
+
+19
+00:00:56,200 --> 00:00:58,560
+hãy kiểm tra đường giao nhận và cấu hình kết nối.
+
+20
+00:00:58,760 --> 00:01:00,240
+Dữ liệu điểm lại là một phần khác.
+
+21
+00:01:00,440 --> 00:01:03,920
+Tiến trình báo đã tính xong mà không ghi được điểm vẫn chưa thỏa định nghĩa hoàn tất.
+
+22
+00:01:04,120 --> 00:01:09,120
+Để phân biệt, tìm ba bằng chứng riêng: đã lấy nhiệm vụ, mã đã chạy thành công, và kết quả đã được ghi.
+
+23
+00:01:10,040 --> 00:01:11,320
+Cả chín bài đến lúc bắt đầu.
+
+24
+00:01:11,520 --> 00:01:14,720
+Ba tiến trình giống nhau, mỗi tiến trình chấm một bài trong hai phút.
+
+25
+00:01:14,920 --> 00:01:18,440
+Ta bỏ qua thời gian giao việc và ghi kết quả, không có lỗi hay bài mới.
+
+26
+00:01:18,640 --> 00:01:23,440
+Ngay sau khi ba tiến trình nhận việc, sáu bài chờ, ba bài đang chạy và chưa bài nào xong.
+
+27
+00:01:23,640 --> 00:01:27,360
+Ngay sau lúc hai phút, ba bài đầu đã xong và ba tiến trình nhận lô kế.
+
+28
+00:01:27,560 --> 00:01:30,600
+Bây giờ có ba bài chờ, ba bài đang chạy và ba bài xong.
+
+29
+00:01:30,800 --> 00:01:35,800
+Nếu bạn nói đã xong sáu bài vì hàng đợi giảm từ chín xuống ba, bạn đã tính cả ba bài còn đang chạy.
+
+30
+00:01:36,000 --> 00:01:40,400
+Ngay sau phút thứ tư, ba bài cuối đang chạy, sáu bài đã xong và hàng đợi bằng không.
+
+31
+00:01:40,600 --> 00:01:42,640
+Cần thêm hai phút nữa mới xong cả chín.
+
+32
+00:01:42,840 --> 00:01:46,720
+Mỗi thời điểm đều kiểm lại được bằng cách cộng số bài chờ, đang chạy và đã xong.
+
+33
+00:01:46,920 --> 00:01:49,080
+Tổng luôn bằng chín trong giả thiết lô cố định này.
+
+34
+00:01:50,000 --> 00:01:55,400
+Để kiểm chứng cả hệ thống, tạo một bài thử có kết quả kỳ vọng, chẳng hạn bài T bảy phải được tám điểm.
+
+35
+00:01:55,600 --> 00:01:58,840
+Gửi qua cổng như sinh viên thật, ghi nhận mã tra cứu và thời điểm nhận.
+
+36
+00:01:59,040 --> 00:02:01,560
+Theo cùng mã bài qua thông điệp và tiến trình xử lý.
+
+37
+00:02:01,760 --> 00:02:06,160
+Nếu có thông điệp nhưng không có dấu vết lấy việc, khoanh vùng chặng giao nhận và tiến trình chờ việc.
+
+38
+00:02:06,360 --> 00:02:09,040
+Nếu đã lấy nhưng mã dừng, xem lỗi ở lần chạy đó.
+
+39
+00:02:09,240 --> 00:02:13,280
+Các dấu vết chỉ giúp thu hẹp nguyên nhân, chưa đủ để tự kết luận một thành phần đã hỏng.
+
+40
+00:02:13,480 --> 00:02:15,960
+Cuối cùng, tra kết quả bằng tài khoản thử có quyền.
+
+41
+00:02:16,160 --> 00:02:20,680
+Chỉ khi thấy đúng tám điểm của đúng bài và trạng thái hoàn tất, phép thử mới đáp ứng tiêu chí.
+
+42
+00:02:20,880 --> 00:02:24,600
+Một bảng giám sát chỉ hiển thị số bài đang chờ chưa đủ để thay thế phép thử này.
+
+43
+00:02:25,520 --> 00:02:28,560
+Một lô sáu bài, hai tiến trình, mỗi bài chạy trong ba phút.
+
+44
+00:02:28,760 --> 00:02:30,200
+Các điều kiện lý tưởng giữ nguyên.
+
+45
+00:02:30,400 --> 00:02:34,440
+Ngay sau phút thứ sáu, hai tiến trình vừa lấy hai bài cuối, hàng đợi trống.
+
+46
+00:02:34,640 --> 00:02:37,200
+Bao nhiêu bài đã hoàn tất và lúc nào toàn bộ lô xong?
+
+47
+00:02:46,400 --> 00:02:46,880
+Chọn C.
+
+48
+00:02:47,080 --> 00:02:49,000
+Mỗi lượt hai tiến trình hoàn tất hai bài.
+
+49
+00:02:49,200 --> 00:02:52,360
+Đến phút thứ sáu, đã có hai lượt hoàn tất, tức bốn bài.
+
+50
+00:02:52,560 --> 00:02:56,000
+Hai bài đang chạy cần thêm ba phút, nên cả lô xong ở phút thứ chín.
+
+51
+00:02:56,200 --> 00:02:59,160
+Số bài không còn nằm trong hàng đợi chỉ cho biết các bài đã được lấy.

@@ -1,0 +1,227 @@
+﻿1
+00:00:00,000 --> 00:00:01,680
+Thư viện trường cần một cổng mượn sách.
+
+2
+00:00:01,880 --> 00:00:03,600
+Ba nhà cung cấp đưa ra ba gói.
+
+3
+00:00:03,800 --> 00:00:08,760
+Cùng một trang mà sinh viên nhìn thấy, nhưng cán bộ thư viện và nhóm kỹ thuật trường nhận ba thứ khác nhau.
+
+4
+00:00:08,960 --> 00:00:10,840
+Hãy đọc hợp đồng từ góc nhìn bên mua.
+
+5
+00:00:11,040 --> 00:00:13,160
+Gói một giao một ứng dụng mượn sách hoàn chỉnh.
+
+6
+00:00:13,360 --> 00:00:16,120
+Trường nhập danh mục, cấu hình quy định mượn và cấp tài khoản.
+
+7
+00:00:16,320 --> 00:00:20,120
+Gói hai nhận mã ứng dụng do trường viết rồi vận hành môi trường chạy mã đó.
+
+8
+00:00:20,320 --> 00:00:24,040
+Gói ba giao các máy ảo, trường tự cài hệ điều hành khách và môi trường chạy.
+
+9
+00:00:24,240 --> 00:00:25,640
+Xác định đơn vị mà trường nhận.
+
+10
+00:00:25,840 --> 00:00:28,080
+Dùng phần mềm có sẵn là phần mềm như dịch vụ.
+
+11
+00:00:28,280 --> 00:00:31,400
+Triển khai mã của mình lên nền được quản lý là nền tảng như dịch vụ.
+
+12
+00:00:31,600 --> 00:00:34,840
+Nhận máy ảo để quản lý các lớp phía trên là hạ tầng như dịch vụ.
+
+13
+00:00:35,040 --> 00:00:38,120
+Trình duyệt của sinh viên có thể trông giống hệt nhau ở cả ba gói.
+
+14
+00:00:39,040 --> 00:00:40,240
+Đọc bảng từ dưới lên.
+
+15
+00:00:40,440 --> 00:00:44,240
+Cả ba gói trong ví dụ đều giao phần cứng và lớp ảo hóa cho nhà cung cấp.
+
+16
+00:00:44,440 --> 00:00:48,880
+Ở gói hạ tầng, trường còn quản lý hệ điều hành khách, môi trường chạy và mã cổng thư viện.
+
+17
+00:00:49,080 --> 00:00:50,160
+Chuyển sang gói nền tảng.
+
+18
+00:00:50,360 --> 00:00:54,200
+Nhà cung cấp quản lý hệ điều hành khách và bản vá cho môi trường chạy chuẩn theo hợp đồng.
+
+19
+00:00:54,400 --> 00:00:59,200
+Nhóm trường vẫn kiểm tra mã, thư viện do mình mang theo và tính tương thích khi môi trường đổi phiên bản.
+
+20
+00:00:59,400 --> 00:01:02,600
+Ở gói phần mềm hoàn chỉnh, nhà cung cấp vận hành cả ứng dụng.
+
+21
+00:01:02,800 --> 00:01:07,360
+Phía trường vẫn phải quyết định ai được xem lịch sử mượn của sinh viên và cấu hình quyền theo hợp đồng.
+
+22
+00:01:07,560 --> 00:01:12,480
+Khi gặp đề thi, hãy nêu rõ đang nói về bản vá của lớp nào hoặc quyết định quyền trên dữ liệu nào.
+
+23
+00:01:13,400 --> 00:01:14,400
+Giữ nguyên gói hai.
+
+24
+00:01:14,600 --> 00:01:17,560
+Khoa gửi mã lên một nền tảng đã quản lý sẵn môi trường chạy.
+
+25
+00:01:17,760 --> 00:01:20,640
+Hạ tầng bên dưới dành riêng cho một trường dù đặt tại nhà cung cấp.
+
+26
+00:01:20,840 --> 00:01:24,200
+Ta có hai nhãn cùng lúc: nền tảng như dịch vụ và đám mây riêng.
+
+27
+00:01:24,400 --> 00:01:25,720
+Đổi đúng một dòng của hợp đồng.
+
+28
+00:01:25,920 --> 00:01:29,000
+Bây giờ hạ tầng đám mây được nhà cung cấp chào cho công chúng,
+
+29
+00:01:29,080 --> 00:01:31,600
+còn giao diện nộp mã và phân công vận hành giữ nguyên.
+
+30
+00:01:31,800 --> 00:01:33,280
+Nhãn dịch vụ vẫn là nền tảng.
+
+31
+00:01:33,480 --> 00:01:35,000
+Nhãn triển khai đổi sang công cộng.
+
+32
+00:01:35,200 --> 00:01:37,120
+Đổi một dòng khác từ phương án ban đầu.
+
+33
+00:01:37,320 --> 00:01:40,800
+Hạ tầng vẫn dành riêng cho trường, nhưng thay vì nhận nơi đưa mã lên,
+
+34
+00:01:40,880 --> 00:01:43,000
+trường nhận máy ảo và tự quản môi trường chạy.
+
+35
+00:01:43,200 --> 00:01:44,920
+Nhãn triển khai vẫn là riêng.
+
+36
+00:01:45,120 --> 00:01:46,560
+Nhãn dịch vụ đổi sang hạ tầng.
+
+37
+00:01:46,760 --> 00:01:50,160
+Từng lần chỉ đổi một dữ kiện nên ta thấy được dữ kiện ấy quyết định trục nào.
+
+38
+00:01:51,080 --> 00:01:54,560
+Một bạn trả lời: em dùng trình duyệt nên đây là phần mềm như dịch vụ,
+
+39
+00:01:54,640 --> 00:01:56,840
+và em phải đăng nhập nên đây là đám mây riêng.
+
+40
+00:01:57,040 --> 00:01:58,360
+Cả hai căn cứ đều thiếu.
+
+41
+00:01:58,560 --> 00:02:00,280
+Trình duyệt mô tả cách sinh viên truy cập.
+
+42
+00:02:00,480 --> 00:02:03,720
+Nó chưa cho biết trường đã mua sản phẩm hoàn chỉnh hay tự triển khai mã.
+
+43
+00:02:03,920 --> 00:02:05,960
+Đăng nhập là kiểm soát truy cập của ứng dụng.
+
+44
+00:02:06,160 --> 00:02:10,120
+Một ứng dụng triển khai trên đám mây công cộng vẫn có thể giới hạn cho sinh viên của trường.
+
+45
+00:02:10,320 --> 00:02:15,040
+Muốn biết kiểu triển khai, phải hỏi hạ tầng đám mây phục vụ riêng tổ chức nào hay được chào cho công chúng.
+
+46
+00:02:15,240 --> 00:02:17,720
+Câu trả lời có căn cứ có thể viết ngắn như sau.
+
+47
+00:02:17,920 --> 00:02:21,880
+Nếu trường chỉ dùng ứng dụng đã hoàn chỉnh thì gói dịch vụ là phần mềm như dịch vụ.
+
+48
+00:02:22,080 --> 00:02:25,320
+Chưa có thông tin về phạm vi hạ tầng nên chưa kết luận nhãn triển khai.
+
+49
+00:02:25,520 --> 00:02:28,040
+Nêu được dữ kiện còn thiếu cũng là một phần của lời giải.
+
+50
+00:02:28,960 --> 00:02:30,520
+Bốn trường có chung quy chế thư viện.
+
+51
+00:02:30,720 --> 00:02:33,080
+Hạ tầng đám mây dành riêng cho cộng đồng bốn trường.
+
+52
+00:02:33,280 --> 00:02:38,000
+Trên hạ tầng này, mỗi trường đưa mã ứng dụng của mình lên môi trường chạy do bên cung cấp quản lý.
+
+53
+00:02:38,200 --> 00:02:39,360
+Cặp nhãn nào phù hợp nhất?
+
+54
+00:02:48,560 --> 00:02:51,320
+Chọn C: nền tảng như dịch vụ trên đám mây cộng đồng.
+
+55
+00:02:51,520 --> 00:02:54,160
+Dấu hiệu của nền tảng là trường đưa mã của mình lên.
+
+56
+00:02:54,360 --> 00:02:58,040
+Dấu hiệu của cộng đồng là hạ tầng dành cho một nhóm tổ chức có yêu cầu chung.
+
+57
+00:02:58,240 --> 00:03:02,800
+Có nhiều trường chưa đủ để gọi là lai; cần chứng minh các hạ tầng đám mây riêng biệt được liên kết.

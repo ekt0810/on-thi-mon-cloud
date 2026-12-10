@@ -1,0 +1,167 @@
+﻿1
+00:00:00,000 --> 00:00:03,400
+Trong ca trực hôm nay, bạn có hai tiến trình phục vụ tra cứu lịch thi.
+
+2
+00:00:03,600 --> 00:00:06,480
+Quản trị viên nói mỗi tiến trình đã nằm trên một máy vật lý riêng.
+
+3
+00:00:06,680 --> 00:00:09,960
+Mục tiêu của trường là sinh viên vẫn tra được lịch nếu một tủ máy mất điện.
+
+4
+00:00:10,160 --> 00:00:12,280
+Thông tin hiện có đã đủ để kết luận chưa?
+
+5
+00:00:12,480 --> 00:00:16,440
+Trong phương án đang vẽ, máy H một và máy H hai cùng cắm vào nguồn của tủ A.
+
+6
+00:00:16,640 --> 00:00:19,160
+Khi nguồn ấy ngừng cấp điện, cả hai tiến trình đều dừng.
+
+7
+00:00:19,360 --> 00:00:23,680
+Việc tách máy xử lý được lỗi riêng của một máy, nhưng hai máy vẫn có chung thành phần gây lỗi.
+
+8
+00:00:23,880 --> 00:00:27,280
+Dời bản sao thứ hai sang tủ B với nguồn độc lập trong giả thiết đề bài.
+
+9
+00:00:27,480 --> 00:00:29,280
+Khi A mất điện, B còn một tiến trình.
+
+10
+00:00:29,480 --> 00:00:32,200
+Ta mới bảo vệ được lớp tính toán trước sự cố đã nêu.
+
+11
+00:00:32,400 --> 00:00:34,280
+Tiếp tục tra tuyến mạng, kho lịch thi,
+
+12
+00:00:34,360 --> 00:00:37,880
+cơ chế chuyển hướng và công suất còn lại trước khi cam kết dịch vụ vẫn dùng được.
+
+13
+00:00:38,800 --> 00:00:40,640
+Quản trị viên yêu cầu tạo thêm một máy.
+
+14
+00:00:40,840 --> 00:00:45,160
+Hệ thống quản lý kiểm tra quyền và hạn mức, chọn nơi đặt máy rồi ghi nhận trạng thái.
+
+15
+00:00:45,360 --> 00:00:48,760
+Đây là luồng điều khiển, vì mục tiêu là thay đổi cấu hình cung cấp dịch vụ.
+
+16
+00:00:48,960 --> 00:00:50,440
+Sinh viên mở cổng để xem lịch.
+
+17
+00:00:50,640 --> 00:00:53,800
+Yêu cầu đến ứng dụng, ứng dụng đọc dữ liệu rồi phản hồi.
+
+18
+00:00:54,000 --> 00:00:55,560
+Đây là luồng dữ liệu của công việc.
+
+19
+00:00:55,760 --> 00:00:57,880
+Hai luồng có thể đi chung một phần mạng vật lý.
+
+20
+00:00:58,080 --> 00:00:59,720
+Phân loại theo việc yêu cầu đang làm.
+
+21
+00:00:59,920 --> 00:01:01,320
+Nếu bộ điều khiển tạm ngừng,
+
+22
+00:01:01,400 --> 00:01:06,360
+hệ thống cụ thể có thể vẫn cho sinh viên đọc từ máy đang chạy dù quản trị viên chưa thể tạo máy mới.
+
+23
+00:01:06,560 --> 00:01:08,080
+Hãy kiểm tra hai thao tác độc lập.
+
+24
+00:01:08,280 --> 00:01:10,960
+Việc tạo máy thành công cũng chưa chứng minh sinh viên lấy được lịch.
+
+25
+00:01:11,880 --> 00:01:13,600
+Chuyển sang thao tác đăng ký ca thi.
+
+26
+00:01:13,800 --> 00:01:17,760
+Hệ thống đã ghi yêu cầu mang mã R bốn mươi hai, nhưng phản hồi chưa tới máy khách.
+
+27
+00:01:17,960 --> 00:01:21,280
+Nhìn từ máy khách, hết thời gian chờ chỉ cho biết chưa nhận được kết quả.
+
+28
+00:01:21,480 --> 00:01:24,840
+Nếu coi lần gửi lại là một lệnh mới, ứng dụng có thể ghi hai bản.
+
+29
+00:01:25,040 --> 00:01:28,640
+Một thiết kế là gắn mã thao tác ổn định cho các lần thử của cùng một đăng ký.
+
+30
+00:01:28,840 --> 00:01:32,440
+Dịch vụ lưu kết quả cùng với việc ghi nhận mã, trong một thao tác nhất quán.
+
+31
+00:01:32,640 --> 00:01:36,120
+Khi thấy lại cùng mã và cùng nội dung, dịch vụ có thể trả kết quả đã ghi.
+
+32
+00:01:36,320 --> 00:01:38,800
+Nếu cùng mã mà dữ liệu khác, cần báo xung đột.
+
+33
+00:01:39,000 --> 00:01:39,680
+Khi trả bài,
+
+34
+00:01:39,760 --> 00:01:44,920
+hãy mô tả điều gì xảy ra nếu lỗi đến ngay giữa hai lần ghi; đó là lý do phải bảo đảm tính nhất quán.
+
+35
+00:01:45,840 --> 00:01:46,600
+Tủ A đã tắt.
+
+36
+00:01:46,800 --> 00:01:51,320
+Bản sao ứng dụng tại B còn chạy, nhưng cả hai bản sao chỉ biết một kho lịch nằm tại A.
+
+37
+00:01:51,520 --> 00:01:53,640
+Điều gì có thể kết luận từ dữ kiện này?
+
+38
+00:01:58,840 --> 00:01:59,280
+Chọn B.
+
+39
+00:01:59,480 --> 00:02:02,560
+Tiến trình còn hoạt động chỉ chứng minh phần tính toán ấy còn sống.
+
+40
+00:02:02,760 --> 00:02:05,000
+Đọc lịch vẫn cần một nguồn dữ liệu sử dụng được.
+
+41
+00:02:05,200 --> 00:02:07,160
+Muốn chứng minh khả năng chịu lỗi,
+
+42
+00:02:07,240 --> 00:02:12,400
+phải vẽ đủ đường từ yêu cầu người dùng đến dữ liệu và kiểm tra đầu cuối khi thành phần đã nêu ngừng hoạt động.

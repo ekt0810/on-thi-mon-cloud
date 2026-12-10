@@ -1,0 +1,247 @@
+﻿1
+00:00:00,000 --> 00:00:01,680
+Lớp đã nộp ảnh cho một bài thực hành.
+
+2
+00:00:01,880 --> 00:00:03,840
+Tối nay trường phải thay máy chạy ứng dụng.
+
+3
+00:00:04,040 --> 00:00:06,200
+Sáng mai sinh viên mở bài cũ bằng cách nào?
+
+4
+00:00:06,400 --> 00:00:11,760
+Trước khi gọi tên dịch vụ, hãy tách ba thứ: bản mẫu để tạo máy, máy đang chạy và dữ liệu phải còn lại.
+
+5
+00:00:11,960 --> 00:00:15,840
+Một ảnh máy, gọi là AMI, mô tả môi trường để khởi tạo máy.
+
+6
+00:00:16,040 --> 00:00:18,920
+Từ ảnh đó ta khởi chạy một phiên bản máy ảo EC2.
+
+7
+00:00:19,120 --> 00:00:24,040
+Hai máy có thể dùng cùng một bản mẫu để có môi trường tương tự, nhưng chúng là hai phiên bản đang chạy riêng.
+
+8
+00:00:24,240 --> 00:00:26,200
+Giả sử trường tạo bản mẫu hôm thứ hai.
+
+9
+00:00:26,400 --> 00:00:27,920
+Sinh viên nộp ảnh hôm thứ tư.
+
+10
+00:00:28,120 --> 00:00:31,280
+Khởi động máy khác từ bản mẫu thứ hai sẽ dựng lại môi trường ban đầu.
+
+11
+00:00:31,480 --> 00:00:34,760
+Muốn lấy ảnh mới, phải biết ảnh được ghi ở đâu sau khi máy đã chạy.
+
+12
+00:00:35,680 --> 00:00:39,240
+Trên máy ứng dụng, hệ điều hành cần một thiết bị đĩa để đọc ghi các vùng nhỏ.
+
+13
+00:00:39,440 --> 00:00:41,680
+EBS cung cấp giao diện lưu trữ khối.
+
+14
+00:00:41,880 --> 00:00:45,680
+Hệ điều hành có thể tạo hệ thống tệp trên ổ đó rồi dùng đường dẫn quen thuộc.
+
+15
+00:00:45,880 --> 00:00:46,960
+Bây giờ xét kho ảnh.
+
+16
+00:00:47,160 --> 00:00:50,080
+Mỗi ảnh có thể được ghi thành một đối tượng trong một bucket S3.
+
+17
+00:00:50,280 --> 00:00:52,040
+Ứng dụng dùng khóa để tìm đúng ảnh.
+
+18
+00:00:52,240 --> 00:00:55,080
+Trong ví dụ, khóa là chuỗi lớp, mã bài và tên ảnh.
+
+19
+00:00:55,280 --> 00:00:59,440
+Dấu gạch chéo trong chuỗi giúp đặt tên, không tự biến kho thành một hệ thống tệp dùng chung.
+
+20
+00:00:59,640 --> 00:01:01,200
+Hãy chọn theo thao tác cần làm.
+
+21
+00:01:01,400 --> 00:01:03,240
+Khi cần đĩa cho máy, nghĩ đến khối.
+
+22
+00:01:03,440 --> 00:01:06,120
+Khi ứng dụng quản lý từng ảnh bằng khóa, xét đối tượng.
+
+23
+00:01:06,320 --> 00:01:10,160
+Nếu chương trình cũ bắt buộc mở tệp trên một đường dẫn chung và dùng khóa ghi,
+
+24
+00:01:10,240 --> 00:01:12,600
+cần xem xét một hệ thống tệp có ngữ nghĩa phù hợp.
+
+25
+00:01:13,520 --> 00:01:15,240
+Lan nộp bài có mã N mười bảy.
+
+26
+00:01:15,440 --> 00:01:20,080
+Máy ứng dụng xác thực Lan, kiểm tra cô được nộp cho lớp này, rồi tiếp nhận nội dung ảnh.
+
+27
+00:01:20,280 --> 00:01:23,160
+Bước kiểm tra quyền có ý nghĩa dù kết nối đã được mã hóa.
+
+28
+00:01:23,360 --> 00:01:28,480
+Ứng dụng ghi ảnh vào kho đối tượng, rồi ghi nhận bài nào dùng khóa nào trong nơi lưu hồ sơ bền vững.
+
+29
+00:01:28,680 --> 00:01:33,840
+Nếu kho ảnh ghi xong nhưng bước ghi hồ sơ thất bại, ứng dụng chưa thể báo toàn bộ lần nộp đã hoàn tất.
+
+30
+00:01:34,040 --> 00:01:35,840
+Cần đối chiếu hoặc thử lại nhất quán.
+
+31
+00:01:36,040 --> 00:01:41,400
+Khi giảng viên mở bài, ứng dụng tra hồ sơ để lấy khóa ảnh, kiểm tra quyền đọc, rồi lấy đúng đối tượng.
+
+32
+00:01:41,600 --> 00:01:45,840
+Hãy theo hai dấu vết riêng: nội dung ảnh ở kho đối tượng, còn mối liên hệ giữa Lan,
+
+33
+00:01:45,920 --> 00:01:47,840
+bài tập và khóa ảnh nằm trong hồ sơ.
+
+34
+00:01:48,760 --> 00:01:49,720
+Đến giờ thay máy.
+
+35
+00:01:49,920 --> 00:01:51,560
+Ta tạo máy mới từ bản mẫu phù hợp.
+
+36
+00:01:51,760 --> 00:01:57,000
+Nếu toàn bộ dữ liệu chỉ nằm trong vùng lưu tạm gắn với máy cũ, việc thay máy có thể làm mất dữ liệu đó.
+
+37
+00:01:57,200 --> 00:01:59,920
+Bản mẫu cũ cũng không tự chứa những thay đổi phát sinh sau này.
+
+38
+00:02:00,120 --> 00:02:03,720
+Ở thiết kế đang xét, ảnh vẫn ở kho đối tượng và hồ sơ bài nộp vẫn còn.
+
+39
+00:02:03,920 --> 00:02:08,480
+Máy mới cần cấu hình đúng nơi lưu hồ sơ, quyền đọc đúng khóa ảnh và đường mạng đến dịch vụ.
+
+40
+00:02:08,680 --> 00:02:12,680
+Thiếu một trong các điều kiện ấy, người dùng có thể không mở được ảnh dù dữ liệu vẫn còn.
+
+41
+00:02:12,880 --> 00:02:18,600
+Một ổ EBS có vòng đời có thể tách khỏi máy, nhưng khi kết thúc máy, ổ cụ thể có thể bị xóa tùy cấu hình.
+
+42
+00:02:18,800 --> 00:02:22,000
+Trước khi thay máy, kiểm tra cấu hình ổ và bản có thể phục hồi.
+
+43
+00:02:22,200 --> 00:02:26,160
+Sau khi chuyển, mở thử bài cũ và nộp một bài mới để kiểm cả đọc lẫn ghi.
+
+44
+00:02:27,080 --> 00:02:28,560
+Tuần sau Lan nộp bản sửa.
+
+45
+00:02:28,760 --> 00:02:30,640
+Giả sử bucket đã bật lưu phiên bản.
+
+46
+00:02:30,840 --> 00:02:34,520
+Khi ghi một đối tượng mới với cùng khóa, hệ thống có thể giữ lại phiên bản trước.
+
+47
+00:02:34,720 --> 00:02:38,160
+Ứng dụng cần biết muốn mở bản mới nhất hay đúng bản đã nộp tại thời điểm chấm.
+
+48
+00:02:38,360 --> 00:02:43,240
+Nếu chỉ giữ được nhiều bản nhưng mọi tài khoản đều có quyền xóa chúng, khả năng khôi phục vẫn gặp rủi ro.
+
+49
+00:02:43,440 --> 00:02:48,040
+Cần giới hạn quyền, đặt chính sách lưu giữ phù hợp rồi thử tìm và phục hồi một phiên bản cụ thể.
+
+50
+00:02:48,240 --> 00:02:50,200
+Cuối kỳ, ảnh đã chấm hiếm khi được mở.
+
+51
+00:02:50,400 --> 00:02:52,160
+Có thể xét chuyển sang lớp lưu trữ lạnh.
+
+52
+00:02:52,360 --> 00:02:57,760
+Trước khi chọn, hỏi người dùng chấp nhận đợi bao lâu khi cần lấy lại, và chi phí truy xuất có phù hợp không.
+
+53
+00:02:57,960 --> 00:03:01,320
+Ảnh còn đang được chấm cần cách phục vụ phù hợp với thời gian chờ của giảng viên.
+
+54
+00:03:02,240 --> 00:03:04,120
+Máy mới đã khởi động từ đúng bản mẫu.
+
+55
+00:03:04,320 --> 00:03:06,760
+Kiểm tra độc lập cho thấy đối tượng ảnh còn trong kho.
+
+56
+00:03:06,960 --> 00:03:08,960
+Nhưng giảng viên vẫn không mở được bài cũ.
+
+57
+00:03:09,160 --> 00:03:11,440
+Trong ba lựa chọn sau, bạn sẽ làm gì trước?
+
+58
+00:03:16,640 --> 00:03:17,120
+Chọn C.
+
+59
+00:03:17,320 --> 00:03:19,800
+Lần lượt kiểm tra hồ sơ bài trỏ tới khóa nào,
+
+60
+00:03:19,880 --> 00:03:24,000
+máy mới có quyền lấy đối tượng đó hay không và kết nối từ ứng dụng có hoạt động không.
+
+61
+00:03:24,200 --> 00:03:25,920
+Bản mẫu giải quyết việc dựng môi trường.
+
+62
+00:03:26,120 --> 00:03:29,760
+Khả năng đọc một bài cũ còn phụ thuộc vào trạng thái dữ liệu và các liên kết đó.

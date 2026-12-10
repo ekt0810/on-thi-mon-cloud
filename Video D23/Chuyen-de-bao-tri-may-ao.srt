@@ -1,0 +1,195 @@
+﻿1
+00:00:00,000 --> 00:00:03,720
+Trường thuê ba máy ảo theo mô hình hạ tầng như dịch vụ để tra cứu phiếu điểm.
+
+2
+00:00:03,920 --> 00:00:06,480
+Trong hợp đồng minh họa, trường quản trị hệ điều hành khách.
+
+3
+00:00:06,680 --> 00:00:09,680
+Nhà cung cấp quản trị máy vật lý và lớp giám sát máy ảo.
+
+4
+00:00:09,880 --> 00:00:12,800
+Giả sử trường cần cập nhật hệ điều hành trước ngày công bố điểm.
+
+5
+00:00:13,000 --> 00:00:14,320
+Hãy đọc hình từ trên xuống.
+
+6
+00:00:14,520 --> 00:00:17,880
+Dịch vụ tra cứu và hệ điều hành khách đều nằm trong phạm vi trường quản lý.
+
+7
+00:00:18,080 --> 00:00:22,120
+Với ba máy, việc cập nhật thành công máy thứ nhất chưa cho biết trạng thái của hai máy còn lại.
+
+8
+00:00:22,320 --> 00:00:25,320
+Lớp giám sát máy ảo và máy vật lý nằm dưới đường ranh trách nhiệm.
+
+9
+00:00:25,520 --> 00:00:28,520
+Việc cập nhật hệ điều hành khách không thay cho bảo trì lớp bên dưới.
+
+10
+00:00:28,720 --> 00:00:34,280
+Ngược lại, khi nhà cung cấp bảo trì phần cứng, trường vẫn cần kiểm tra dịch vụ và dữ liệu của mình sau thay đổi.
+
+11
+00:00:35,200 --> 00:00:37,720
+Mỗi máy xử lý được ba mươi lượt tra cứu mỗi giây.
+
+12
+00:00:37,920 --> 00:00:39,880
+Tải ổn định là năm mươi lượt mỗi giây.
+
+13
+00:00:40,080 --> 00:00:42,640
+Giả sử tải chia đều và kho dữ liệu chưa bị nghẽn.
+
+14
+00:00:42,840 --> 00:00:45,320
+Cả ba máy có tổng công suất chín mươi lượt mỗi giây.
+
+15
+00:00:45,520 --> 00:00:48,280
+Chuẩn bị một máy thử với bản cập nhật từ nguồn tin cậy,
+
+16
+00:00:48,360 --> 00:00:50,920
+đối chiếu phiên bản và chạy thử nghiệp vụ trên dữ liệu giả.
+
+17
+00:00:51,120 --> 00:00:56,440
+Khi chuyển sang cụm đang phục vụ, rút một máy khỏi nhóm nhận yêu cầu mới và chờ xử lý nốt các yêu cầu đang chạy.
+
+18
+00:00:56,640 --> 00:01:00,200
+Hai máy còn lại có công suất sáu mươi, đủ so với năm mươi trong giả thiết.
+
+19
+00:01:00,400 --> 00:01:03,640
+Nếu cùng lúc rút thêm máy thứ hai, chỉ còn ba mươi lượt mỗi giây.
+
+20
+00:01:03,840 --> 00:01:05,040
+Phần thiếu là hai mươi.
+
+21
+00:01:05,240 --> 00:01:10,200
+Do đó trong ví dụ này, phải xác nhận máy đầu đã thực sự phục vụ tốt trở lại trước khi rút máy kế.
+
+22
+00:01:10,400 --> 00:01:13,560
+Với hệ thống thật còn phải xét tải đỉnh, độ trễ và phần dự phòng.
+
+23
+00:01:14,480 --> 00:01:16,640
+Sau cập nhật, hệ điều hành khởi động thành công.
+
+24
+00:01:16,840 --> 00:01:21,840
+Ghi nhận phiên bản đang chạy, kiểm tra các dịch vụ cần thiết, và đối chiếu cấu hình quyền với cấu hình đã duyệt.
+
+25
+00:01:22,040 --> 00:01:24,400
+Một biểu tượng máy xanh chỉ là tín hiệu lớp hệ thống.
+
+26
+00:01:24,600 --> 00:01:27,360
+Tiếp đến, dùng hồ sơ thử có kết quả biết trước.
+
+27
+00:01:27,560 --> 00:01:32,200
+Người học được phép phải mở được đúng phiếu của mình, còn tài khoản thử ở ngoài phạm vi phải bị từ chối.
+
+28
+00:01:32,400 --> 00:01:35,960
+Đo độ trễ và lỗi trong lúc đưa một phần yêu cầu trở lại máy vừa cập nhật.
+
+29
+00:01:36,160 --> 00:01:39,440
+Nếu phép thử nghiệp vụ thất bại, giữ máy ấy ngoài nhóm nhận tải,
+
+30
+00:01:39,520 --> 00:01:42,520
+đối chiếu nhật ký thay đổi và dùng phương án khôi phục đã thử.
+
+31
+00:01:42,720 --> 00:01:44,880
+Chỉ tiếp tục triển khai khi kết quả đầu cuối đạt.
+
+32
+00:01:45,080 --> 00:01:49,240
+Nhật ký cần giúp truy ra thời điểm và máy liên quan mà không đưa điểm thật vào thông báo lỗi.
+
+33
+00:01:50,160 --> 00:01:53,160
+Trước khi nâng cấp, nhóm đã chụp một bản trạng thái đĩa máy ảo.
+
+34
+00:01:53,360 --> 00:01:57,400
+Nội dung bản chụp có thể bao gồm cấu hình và dữ liệu nhạy cảm từng nằm trên đĩa.
+
+35
+00:01:57,600 --> 00:02:00,360
+Vì thế quyền đọc và khôi phục bản chụp cũng cần được giới hạn.
+
+36
+00:02:00,560 --> 00:02:03,080
+Hãy phân biệt bản chụp máy với bản sao dữ liệu nghiệp vụ.
+
+37
+00:02:03,280 --> 00:02:06,240
+Trong tình huống này bảng điểm nằm ở một cơ sở dữ liệu ngoài máy.
+
+38
+00:02:06,440 --> 00:02:10,040
+Quay lại đĩa hệ điều hành cũ không tự đưa bảng điểm ngoài máy về cùng một thời điểm.
+
+39
+00:02:10,240 --> 00:02:14,360
+Khi thử khôi phục, ta cần biết phần nào nằm trong bản, phần nào được giữ ở dịch vụ khác,
+
+40
+00:02:14,440 --> 00:02:17,320
+và phiên bản ứng dụng có còn đọc được dữ liệu hiện tại không.
+
+41
+00:02:17,520 --> 00:02:22,040
+Dùng môi trường thử được cô lập và kiểm tra bằng hồ sơ giả trước khi ra quyết định phục hồi dịch vụ.
+
+42
+00:02:22,960 --> 00:02:26,200
+Một máy đã cập nhật nhưng phép thử đọc phiếu bị lỗi nên vẫn ngoài nhóm.
+
+43
+00:02:26,400 --> 00:02:29,960
+Hai máy khác chịu năm mươi lượt mỗi giây, mỗi máy có công suất ba mươi.
+
+44
+00:02:30,160 --> 00:02:32,120
+Theo giả thiết này, nhóm nên làm gì?
+
+45
+00:02:41,320 --> 00:02:41,800
+Chọn C.
+
+46
+00:02:42,000 --> 00:02:45,440
+Giữ hai máy còn tốt tiếp tục phục vụ, xác định lỗi hoặc khôi phục máy thử,
+
+47
+00:02:45,520 --> 00:02:47,760
+rồi đánh giá lại trước lần thay đổi kế.
+
+48
+00:02:47,960 --> 00:02:51,400
+Nếu rút tiếp một máy, công suất còn ba mươi sẽ thấp hơn tải năm mươi.
+
+49
+00:02:51,600 --> 00:02:56,280
+Nếu đưa máy lỗi trở lại ngay, một phần người học có thể nhận kết quả sai hoặc không mở được phiếu.

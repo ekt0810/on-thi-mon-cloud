@@ -1,0 +1,117 @@
+NHẬT KÝ HỌC THỬ — D23
+
+28/11/2026, 22:57–23:11, giờ Việt Nam
+Trang vào: Bắt đầu học.html ở thư mục gốc. Mở trực tiếp bằng Chrome hoặc Edge.
+
+Đối chiếu học liệu
+  Đề cương PTIT trang 4–5 có 17 mục kiến thức, phân bổ 5/5/3/4 theo bốn
+  chương. Đã lập mục đọc, ví dụ, điều kiện áp dụng, câu tự kiểm và liên kết
+  PDF cho từng mục. Bốn bài tự luận có gợi ý chấm. Các đề A và B dùng tình
+  huống khác nhau. Tổng cộng 51 câu trắc nghiệm với 51 nội dung câu riêng.
+
+Lượt sửa sau khi thử
+  • Thêm điều hướng mục học trên màn hình hẹp để có thể chuyển mục trực tiếp.
+  • Chuyển lần thi thứ hai sang một bộ tình huống khác. Giữ kết quả gần nhất
+    trong lúc làm đề mới; trang đầu dẫn ngược về mục từng sai.
+  • Hiển thị phạm vi nhập cho các bài tính và kiểm tra cả trường hợp số
+    không hợp lệ. Thêm bài đối chiếu SHA-256 thực bằng Web Crypto.
+  • Sửa thời điểm hiện số liệu trong đồ thị để kết quả xuất hiện cùng lời
+    giải. Đã xuất lại ba video có thay đổi và kiểm tra lại các tệp mới.
+
+Bằng chứng đã trực tiếp chạy trên Chrome headless, profile tạm
+  • Trang mở từ file cục bộ. Phát rồi tua gần cuối cả 5 video.
+  • Cả 17 mục được thử bằng đáp án sai, đọc phản hồi rồi trả lời đúng.
+    Kiểm tra tiến độ sau khi tải lại; kiểm tra các đường dẫn PDF trên máy.
+  • Đủ 4 bài số: nhập sai phạm vi, nhập cấu hình chưa đạt rồi nhập đáp án
+    đúng. Bài kiểm tra toàn vẹn cho kết quả khớp → khác → khớp và giá trị
+    SHA-256 khớp với một phép tính độc lập trong Python.
+  • Đủ 4 bài tự luận: ghi nháp, đánh dấu ý chấm, mở lại và đọc tiến độ.
+  • Đề A cố ý sai 1 câu, kết quả 16/17. Kiểm tra lại mục sai. Bắt đầu
+    đề B vẫn giữ lỗi của đề A để ôn. Đề B đúng hết, kết quả 17/17.
+  • Màn hình rộng 360 px: các trang chính không tràn ngang, chọn được mục
+    4.4 từ mục 3.3. Không có lỗi JavaScript, không có yêu cầu HTTP ngoài
+    trong luồng học. Kết quả trong nhật ký thuộc profile thử nghiệm.
+  • FFmpeg giải mã hết 5 MP4, cả tiếng và hình. 1920×1080, 25 fps.
+    Thời lượng lần lượt 378,36 / 66,48 / 62,28 / 64,28 / 66,96 giây.
+    194 mốc phụ đề đúng thứ tự, có tín hiệu tiếng ở từng đoạn, không vượt
+    thời lượng. Đã xem khung hình mẫu các video.
+
+Chạy lại từ thư mục gốc trên máy này
+  python -X utf8 "Hoc D23/kiem-thu/hoc_thu.py"
+  & "$env:LOCALAPPDATA/codex-course-audio/venv/Scripts/python.exe" -X utf8 "Hoc D23/kiem-thu/kiem_video.py"
+
+Hướng cho các lượt tiếp theo
+  Ưu tiên một cải tiến sư phạm có thể kiểm chứng mỗi lượt: so cách suy luận
+  đúng/sai trên cùng tình huống, thêm thực hành có ích, hoặc kiểm tra khả
+  năng chuyển kiến thức sang ngữ cảnh mới. Ghi thời điểm và kết quả thực
+  tế vào cuối tệp này; tránh tính lần chạy thử là kết quả của người học.
+
+
+28/11/2026 23:28 giờ Việt Nam — sản xuất chuyên đề mới
+  Ảo hóa từ lõi CPU đến miền lỗi — Video D23/Chuyen-de-ao-hoa.mp4 — 211.64 s, 6 phần, 66 đoạn phụ đề.
+    Đối chiếu: Cloud_Lect03 · tr. 5–7 | Cloud_Lect03 · tr. 27, 29–31 | Cloud_Lect03 · tr. 7, 13, 27 | Cloud_Lect03 · tr. 13–16, 20–26 | Cloud_Lect03 · tr. 4, 28–31 | Câu tự luyện · Đề cương §2.5
+  Theo một bài nộp qua EC2, EBS và S3 — Video D23/Chuyen-de-vong-doi-aws.mp4 — 210.68 s, 6 phần, 62 đoạn phụ đề.
+    Đối chiếu: Cloud_Lect05 · tr. 5, 13, 19 | Cloud_Lect05 · tr. 13, 19 | Cloud_Lect05 · tr. 13–15 · Tình huống minh họa | Cloud_Lect05 · tr. 5, 15, 19 | Cloud_Lect05 · tr. 15, 22–23 | Câu tự luyện · Đề cương §3.2–3.3
+  Tính công suất và chi phí cho giờ đăng ký môn — Video D23/Chuyen-de-co-gian.mp4 — 141.92 s, 4 phần, 52 đoạn phụ đề.
+    Đối chiếu: Cloud_Lect01 · tr. 23, 25, 28–30  |  Số liệu giả định | Cloud_Lect01 · tr. 23  |  Cloud_Lect02 · tr. 7, 28 | Cloud_Lect02 · tr. 36–43  |  Đề cương §1.2 | Tự luyện · Đề cương §1.2, §1.4–1.5
+  Bảo vệ bảng điểm từ lúc đăng nhập đến khi khôi phục — Video D23/Chuyen-de-bang-diem.mp4 — 134.32 s, 4 phần, 40 đoạn phụ đề.
+    Đối chiếu: Cloud_Lect04 · tr. 9–10, 36–37  |  Tình huống minh họa | Cloud_Lect04 · tr. 10, 32–36  |  Chính sách minh họa | Cloud_Lect04 · tr. 10, 36  |  Đề cương §4.2 | Cloud_Lect04 · tr. 36–39, 44  |  Tự luyện §4.1–4.3
+  Từ tủ máy mất điện đến yêu cầu ghi hai lần — Video D23/Chuyen-de-mien-loi.mp4 — 133.32 s, 4 phần, 42 đoạn phụ đề.
+    Đối chiếu: Cloud_Lect02 · tr. 15, 18–22, 24  |  Sơ đồ giả định | Cloud_Lect02 · tr. 49, 53–57  |  Đề cương §2.1, §2.4 | Đề cương tr. 4 · §2.3  |  Tình huống hệ thống phân tán | Tự luyện · Đề cương §2.1, §2.3–2.5
+  Tìm năm giây nằm ngoài đường truyền — Video D23/Chuyen-de-do-tre.mp4 — 122.36 s, 4 phần, 39 đoạn phụ đề.
+    Đối chiếu: Đề cương tr. 5 · §3.1  |  Cloud_Lect01 · tr. 18  |  Số liệu giả định | Đề cương tr. 5 · §3.1–3.2  |  Vệt đo giả định | Cloud_Lect02 · tr. 20, 28  |  Đề cương §3.1 | Tự luyện · Đề cương §3.1
+  Hai người sửa lịch coi thi: vì sao mất tên? — Video D23/Chuyen-de-tep-chung.mp4 — 126.72 s, 4 phần, 37 đoạn phụ đề.
+    Đối chiếu: Đề cương tr. 5 · §3.3  |  Ví dụ tự biên soạn | Đề cương tr. 5 · §3.3  |  Minh họa kiểm tra phiên bản | Đề cương tr. 5 · §3.2–3.3  |  Cloud_Lect05 · tr. 13–15, 19 | Tự luyện · Đề cương §3.2–3.3
+  Chữa đề tự luận: cổng nhận hồ sơ học bổng — Video D23/Chuyen-de-chua-de.mp4 — 177.40 s, 5 phần, 49 đoạn phụ đề.
+    Đối chiếu: Đề tự biên soạn · Bám đề cương tr. 4–5 | Cloud_Lect02 · tr. 7, 28, 36–43  |  Dữ kiện của đề | Cloud_Lect05 · tr. 13, 19  |  Đề cương §3.1–3.3 | Cloud_Lect04 · tr. 10, 36–39, 44  |  Đề cương §4.1–4.3 | Tự luyện tổng hợp · Đề cương chương 1–4
+  Tổng 8 MP4 mới: 1258.36 giây. 387 đoạn phụ đề.
+  Đã giải mã toàn bộ hình và âm, xác nhận tín hiệu tiếng ở từng đoạn phụ đề; xem khung hình minh họa của 8 phim.
+  Mở trang cục bộ bằng Chrome; học thử 8 bài ở kích thước di động và máy tính, chuyển mốc, chọn câu trả lời sai/đúng, kiểm tra phản hồi và quay lại thư viện. Thư viện 13 video; đường dẫn bài giải chương 2 cũ vẫn mở đúng.
+  Bài tập, dữ kiện và đề chữa là tình huống tự biên soạn theo đề cương.
+
+
+28/11/2026 23:47 giờ Việt Nam — 5 bài mới, biên tập lại phần tự giải của 8 bài đã xuất.
+  Phòng máy của trường có đủ năm đặc trưng cloud? — Video D23/Chuyen-de-nhan-dien-cloud.mp4 — 157.72 giây, 4 cảnh, 43 đoạn phụ đề.
+    Đối chiếu: Cloud_Lect02 · tr. 6–7  |  Đề cương D23 §1.1 | Cloud_Lect02 · tr. 7  |  Năm đặc trưng theo NIST SP 800-145 | Cloud_Lect02 · tr. 59–62  |  Đề cương D23 §1.2
+  Hai trường, một hạn nộp và hai chiếc đồng hồ — Video D23/Chuyen-de-lien-dieu-hanh.mp4 — 174.92 giây, 5 cảnh, 49 đoạn phụ đề.
+    Đối chiếu: Đề cương D23, tr. 4 · §1.3  |  Tình huống tự biên soạn | Đề cương D23 · §1.3  |  Đối chiếu RFC 3339 §4.2 | Đề cương D23 · §1.3  |  Ví dụ về định danh và quyền | Đề cương D23 · §1.3  |  Quy tắc xét hạn do ví dụ quy định
+  Vì sao tám lõi có thể chậm hơn bốn? — Video D23/Chuyen-de-tang-toc.mp4 — 186.24 giây, 5 cảnh, 55 đoạn phụ đề.
+    Đối chiếu: Đề cương D23, tr. 4 · §2.2  |  Đo đạc giả định | Đề cương D23 · §2.2  |  Cùng một khối lượng công việc | Đề cương D23 · §2.2  |  Minh họa định luật Amdahl | Đề cương D23 · §2.2–2.3  |  Số liệu phối hợp giả định
+  Cập nhật máy ảo trong lúc trường công bố điểm — Video D23/Chuyen-de-bao-tri-may-ao.mp4 — 177.20 giây, 5 cảnh, 49 đoạn phụ đề.
+    Đối chiếu: Đề cương D23, tr. 5 · §4.3–4.4  |  Cloud_Lect02 · tr. 54–55 | Đề cương D23 · §4.3  |  Số liệu bảo trì giả định | Cloud_Lect04 · tr. 36–39, 44  |  Đề cương D23 · §4.3 | Đề cương D23 · §4.3–4.4  |  Cloud_Lect04 · tr. 10, 35–36
+  Đọc nhật ký sự cố để chấm RPO và RTO — Video D23/Chuyen-de-moc-khoi-phuc.mp4 — 137.68 giây, 4 cảnh, 38 đoạn phụ đề.
+    Đối chiếu: Cloud_Lect04 · tr. 36–37, 44  |  Tình huống diễn tập giả định | Đề cương D23 · §4.1, §4.3  |  Số liệu tự biên soạn | Cloud_Lect04 · tr. 37, 44  |  Điều kiện đạt do tình huống quy định
+  Tổng bài mới: 833.76 giây, 234 đoạn phụ đề. Đã phát và tua 5 phim qua trang lớp, làm thử câu vận dụng và kiểm tra giải thích của đáp án đúng/sai.
+  Bản dựng đầu làm đề bài biến mất lúc im tiếng: giữ dữ kiện và ba phương án trong 9 giây suy nghĩ của 5 phim mới. Thêm nhãn một phút phối hợp ở bài song song; phóng to phần 17:15–17:30 trong bài đổi múi giờ. Sửa đường chỉ mốc để không cắt qua nhãn sự cố. Đã xem khung hình trích lại từ các bản xuất.
+  Xuất lại 8 chuyên đề trước: ao-hoa, vong-doi-aws, co-gian, bang-diem, mien-loi, do-tre, tep-chung, chua-de. Từng khung hình giữa khoảng đếm ngược hiện đủ dữ kiện và lựa chọn. Thời lượng, chương và phụ đề của các bài này được giữ nguyên.
+  18 MP4 trong thư viện. Lịch trong ứng dụng đã được cập nhật để tiếp tục làm nội dung mới, xem lại bản MP4 và hoàn thiện theo phát hiện.
+
+
+28/11/2026 23:55 giờ Việt Nam — dựng mới hai bài chương 2.
+  Từ yêu cầu Q17 đến lúc máy sẵn sàng — Video D23/Chuyen-de-cap-may-q17.mp4 — 180,04 giây, 5 cảnh, 57 đoạn SRT. Đề cương tr. 4–5 (§2.1, §2.4–2.5); Cloud_Lect02 tr. 7, 15, 53, 55. Hạn mức và nhật ký Q17 là dữ kiện tự biên soạn.
+  Hàng đợi trống nhưng bài đã chấm xong chưa? — Video D23/Chuyen-de-hang-doi-cham-bai.mp4 — 180,08 giây, 5 cảnh, 51 đoạn SRT. Đề cương tr. 4–5 (§2.3–2.4); Cloud_Lect02 tr. 49–54. Lô B1–B9 là ví dụ minh họa.
+  Xem bản dựng đầu và tách riêng trạng thái H2 ngay trước/sau khi cấp Q17. Bổ sung khung phút 6, chuyển đủ chín mã sang hàng đã xong. Xuất lại, kiểm tra chính các hình này cùng khung đề đếm ngược và đáp án.
+  FFmpeg giải mã trọn hình và tiếng của hai bản cuối, có tín hiệu lời giảng ở cả 108 đoạn phụ đề. Học thử trong Chrome từ thư viện và từ mục 2.1/2.4, tua mốc, trả lời sai rồi đúng, quay lại câu tự kiểm. Đã có ảnh bìa và SRT cho cả hai.
+
+
+29/11/2026 00:50 giờ Việt Nam — 2 bài mới cho §1.5 và §4.4.
+  Vấn đáp một phút: kịp công bố phiếu lúc 07:00 — Video D23/Chuyen-de-van-dap-bay-gio.mp4 — 226,08 giây, 48 đoạn phụ đề. Theo đề cương tr. 4 §1.5, §2.2 và Cloud_Lect01 tr. 24, 28–30. Dữ kiện và thang 4 ý tự biên soạn. Có 60 giây để nói, mốc nghe lời mẫu riêng và phiếu tự chấm lưu trên trình duyệt.
+  Hai lớp dùng hai VM: ai được phục hồi bản chụp? — Video D23/Chuyen-de-cach-ly-hai-lop.mp4 — 175,60 giây, 50 đoạn phụ đề. Theo đề cương tr. 5 §4.4, Cloud_Lect03 tr. 4–7, 13, 27, Cloud_Lect04 tr. 10, 35–37, 39, 44. Bảng quyền và số khung nhớ minh họa.
+  Đã xem bản dựng đầu, sửa lời chỉ dẫn đúng hàng/cột của ô quyền sai, thêm hai ánh xạ nhớ. Thống nhất cách hiểu hạn 07:00, gắn nhãn khởi động/xử lý/kiểm cuối lên trục giờ, dựng và đọc lại các khung sửa, lúc suy nghĩ và lúc chữa.
+  Giải mã đầy đủ hai MP4; tiếng có mặt ở 98 đoạn phụ đề. Học thử qua Chrome ở chiều rộng 360 và 1280, phát/tua bài, kiểm phản hồi khi chọn sai/đúng. Với bài vấn đáp đã kiểm chuyển thẳng đến đồng hồ và lời mẫu, lưu 3/4 ý, tải lại và bỏ chọn còn 2/4. Đủ MP4, SRT, ảnh bìa và liên kết từ bài học.
+
+
+29/11/2026 01:50 giờ Việt Nam — 2 video mới và bài thực hành chuyển kho.
+  Đọc hợp đồng thư viện theo hai trục dịch vụ và triển khai — Video D23/Chuyen-de-hai-truc-hop-dong.mp4 — 183,72 giây, 5 cảnh, 57 đoạn phụ đề. Đề cương D23 tr. 4 §1.2; Cloud_Lect02 tr. 36–42, 49, 54, 57, 59–62. Ba hợp đồng và bảng phân công tự biên soạn.
+  Chuyển kho ảnh 72 GB với 15 phút ngừng ghi — Video D23/Chuyen-de-chuyen-kho-72gb.mp4 — 189,64 giây, 5 cảnh, 54 đoạn phụ đề. Đề cương §3.1–3.2; Cloud_Lect01 tr. 18, 31–32; Cloud_Lect05 tr. 13, 15. Tốc độ và lịch chuyển là dữ liệu giả định.
+  Sau khi xem bản đầu đã thay ba ô trống ở cảnh mở bằng hành trình mượn sách và ghi chú cách đọc hai trục. Trong bài chuyển kho, tách thời điểm phần tồn về không ở phút 10 với thời điểm nhận ghi lại ở phút 15. Xuất lại, trích và xem màn tự giải còn đủ dữ kiện lúc đếm cùng khung chữa.
+  Kiểm giải mã hình/tiếng toàn bộ hai MP4; tiếng có mặt trong 111 đoạn phụ đề. Trong Chrome đã học từ thư viện và mục 1.2/3.1, tua, trả lời sai/đúng. Bàn thực hành kiểm đúng 25 phút trước khi đồng bộ, 15 phút khi chạy thêm 12 phút và các trường hợp cập nhật nhanh bằng/vượt mức truyền; ngăn tốc độ truyền bằng 0. Thử thách chỉ nhận số phút tối thiểu.
+  Thư viện có 24 MP4; hiện cả 17 mục kiến thức của đề cương đều có ít nhất một video chuyên đề liên kết trực tiếp.
+
+29/11/2026 02:55 giờ Việt Nam — Đã thêm hai MP4, nâng thư viện lên 26 video.
+  §2.5 Ba câu hỏi để đọc đúng cấu hình máy ảo — 133,80 giây, 4 cảnh, 41 đoạn phụ đề. Cloud_Lect03 tr. 13–16, 20–26. Trên hai máy minh họa, học viên xác định vị trí bộ giám sát, giao diện khách và cơ chế CPU độc lập.
+  §4.2 Đổi một byte trên phiếu điểm K42 — 136,08 giây, 4 cảnh, 44 đoạn phụ đề. Cloud_Lect04 tr. 10, 36 và 39 trình bày nguyên tắc bảo vệ dữ liệu; thí nghiệm SHA-256, phiếu và mốc minh họa tự biên soạn. Có đường dẫn tới bàn thực hành ngay dưới video.
+  Đã trích và xem hai khung mỗi cảnh từ hai bản đầu. Sau đó giữ nhãn Loại 1/Loại 2 trên hai cột và đánh dấu trực tiếp lớp phía dưới bộ giám sát. Đổi tiêu đề mở bài K42, bổ sung bảng ghép 3 câu hỏi với 3 loại bằng chứng. Đã xuất lại và xem khung sửa, đồng hồ suy nghĩ và khung hiện lời giải B/C.
+  Cả hai MP4 giải mã đầy đủ (1920×1080, 25 hình/giây); có tín hiệu giọng đọc trong cả 85 đoạn phụ đề. Học thử trong Chrome ở 360 và 1280 px, phát/tua và kiểm phản hồi sai/đúng. Bản đầu đo được lần lượt −18,04 và −18,24 LUFS; khi dựng lại giữ nguyên bản thuyết minh.
+  Bàn K42 dùng Web Crypto để tính rồi đối chiếu đủ 64 ký tự hex. Đã so với hashlib cho phiếu 08 (6 byte), 09 (6 byte), 08 kèm LF (7 byte). Khi tạo lại mốc thử từ 09, bản 09 khớp mốc thử nhưng khác mốc phiếu 08 đã duyệt. Đã thử lối vào từ 4.2, lối vào từ 2.5 và bài N17 mặc định.
+  Khi chạy lại toàn bộ luồng học, bộ kiểm thử cũ đọc nhầm hai bộ đếm trên trang chủ. Đã chỉnh chọn đúng dòng tiến độ 17/17. Chrome đã chạy lại thành công phần luyện, hai đề thi, bàn thực hành, bài tự luận, lưu tiến độ và bố cục di động.

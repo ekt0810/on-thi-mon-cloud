@@ -1,0 +1,155 @@
+﻿1
+00:00:00,000 --> 00:00:02,400
+Sinh viên tải lên một tệp mười hai mê ga bai.
+
+2
+00:00:02,600 --> 00:00:05,880
+Tốc độ truyền nội dung hiệu dụng là hai mươi bốn mê ga bít mỗi giây.
+
+3
+00:00:06,080 --> 00:00:09,560
+Bạn thử ước lượng phần thời gian chỉ dành cho nội dung trước khi nhìn kết quả.
+
+4
+00:00:09,760 --> 00:00:11,760
+Đơn vị kích thước và tốc độ đang khác nhau.
+
+5
+00:00:11,960 --> 00:00:12,880
+Một bai có tám bít.
+
+6
+00:00:13,080 --> 00:00:16,800
+Theo hệ thập phân, mười hai mê ga bai tương ứng chín mươi sáu mê ga bít.
+
+7
+00:00:17,000 --> 00:00:20,080
+Giữ đơn vị ngay bên cạnh con số để tự kiểm tra phép đổi.
+
+8
+00:00:20,280 --> 00:00:23,680
+Lấy chín mươi sáu mê ga bít chia hai mươi bốn mê ga bít mỗi giây.
+
+9
+00:00:23,880 --> 00:00:25,800
+Đơn vị bít triệt tiêu, còn bốn giây.
+
+10
+00:00:26,000 --> 00:00:29,000
+Kết quả chỉ mô tả phần truyền nội dung trong giả thiết đã cho.
+
+11
+00:00:29,200 --> 00:00:32,800
+Đến đây chưa đủ dữ kiện để nói ứng dụng báo thành công sau bốn giây.
+
+12
+00:00:33,720 --> 00:00:37,840
+Giả sử các mốc được đo trên một trục thời gian đã đồng bộ, các giai đoạn diễn ra nối tiếp.
+
+13
+00:00:38,040 --> 00:00:39,280
+Bấm nộp ở giây số không.
+
+14
+00:00:39,480 --> 00:00:40,880
+Bắt đầu truyền ở giây thứ hai.
+
+15
+00:00:41,080 --> 00:00:43,160
+Như vậy hai giây đầu chưa chuyển nội dung tệp.
+
+16
+00:00:43,360 --> 00:00:45,880
+Truyền xong ở giây thứ sáu, khớp bốn giây vừa tính.
+
+17
+00:00:46,080 --> 00:00:47,960
+Ghi và xác nhận xong ở giây thứ chín.
+
+18
+00:00:48,160 --> 00:00:49,440
+Phần sau truyền mất ba giây.
+
+19
+00:00:49,640 --> 00:00:52,120
+Tổng là hai cộng bốn cộng ba, bằng chín giây.
+
+20
+00:00:52,320 --> 00:00:56,040
+Nếu chỉ tăng tốc phần truyền gấp đôi và giữ mọi phần khác, truyền mất hai giây.
+
+21
+00:00:56,240 --> 00:00:57,960
+Toàn yêu cầu giảm còn bảy giây.
+
+22
+00:00:58,160 --> 00:01:02,080
+Một cách tự kiểm tra: tiết kiệm hai giây ở một chặng thì tổng cũng chỉ bớt hai giây.
+
+23
+00:01:03,000 --> 00:01:05,280
+Bây giờ hai người cùng tải lên hai tệp bằng nhau.
+
+24
+00:01:05,480 --> 00:01:09,080
+Giả sử đường truyền chỉ có tổng cộng hai mươi bốn mê ga bít mỗi giây,
+
+25
+00:01:09,160 --> 00:01:11,880
+chia đều trong toàn bộ thời gian truyền và cả hai cùng bắt đầu.
+
+26
+00:01:12,080 --> 00:01:14,120
+Mỗi người được mười hai mê ga bít mỗi giây.
+
+27
+00:01:14,320 --> 00:01:17,320
+Với tệp chín mươi sáu mê ga bít, mỗi tệp truyền trong tám giây.
+
+28
+00:01:17,520 --> 00:01:22,040
+Nếu lấy nguyên tốc độ của đường chung cho từng người, bạn đã tính một năng lực gấp đôi năng lực thực có.
+
+29
+00:01:22,240 --> 00:01:27,000
+Trong mạng thật, hai người có thể bắt đầu lệch nhau, tốc độ có thể thay đổi và nhiều chặng có thể chồng lấp.
+
+30
+00:01:27,200 --> 00:01:31,600
+Muốn suy ra thời gian chờ đầu cuối, đo đủ các mốc thay vì cộng các khoảng không độc lập.
+
+31
+00:01:32,520 --> 00:01:33,720
+Quay về một người dùng.
+
+32
+00:01:33,920 --> 00:01:37,400
+Lần này đường truyền có tốc độ hiệu dụng bốn mươi tám mê ga bít mỗi giây,
+
+33
+00:01:37,480 --> 00:01:40,520
+thời gian chờ đầu là hai giây và xử lý sau truyền là năm giây.
+
+34
+00:01:40,720 --> 00:01:42,440
+Tệp vẫn có mười hai mê ga bai.
+
+35
+00:01:42,640 --> 00:01:45,120
+Bao lâu mới nhận xác nhận, nếu các giai đoạn nối tiếp?
+
+36
+00:01:50,320 --> 00:01:50,800
+Chọn C.
+
+37
+00:01:51,000 --> 00:01:54,160
+Phần truyền cần chín mươi sáu chia bốn mươi tám, bằng hai giây.
+
+38
+00:01:54,360 --> 00:01:56,960
+Cộng hai giây chờ đầu và năm giây sau truyền được chín giây.
+
+39
+00:01:57,160 --> 00:02:01,440
+Nếu bạn chọn hai, bạn vừa tính đúng một chặng nhưng trả lời thiếu phạm vi của câu hỏi.

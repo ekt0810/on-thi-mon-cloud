@@ -1,0 +1,199 @@
+﻿1
+00:00:00,000 --> 00:00:03,040
+Hai lớp thực hành A và B có hai máy ảo riêng trên một máy chủ.
+
+2
+00:00:03,240 --> 00:00:05,800
+Mỗi lớp còn giữ một bản chụp đĩa để phục hồi bài tập.
+
+3
+00:00:06,000 --> 00:00:11,040
+Khi giảng viên hỏi lớp A có xem được bài của B hay không, bạn sẽ kiểm tra những gì trước khi trả lời?
+
+4
+00:00:11,240 --> 00:00:12,960
+Bắt đầu từ bộ nhớ của máy đang chạy.
+
+5
+00:00:13,160 --> 00:00:15,080
+Mỗi máy ảo có ngữ cảnh ánh xạ riêng.
+
+6
+00:00:15,280 --> 00:00:20,120
+Nếu hai hệ khách cùng nhìn thấy trang số ba, số trang giống nhau chưa làm cho chúng đọc cùng dữ liệu.
+
+7
+00:00:20,320 --> 00:00:23,640
+Ở lớp này, cơ chế ánh xạ và giới hạn truy cập giúp tách hai hệ khách.
+
+8
+00:00:23,840 --> 00:00:26,120
+Bước sang một tài sản khác: bản chụp của ổ đĩa.
+
+9
+00:00:26,320 --> 00:00:28,360
+Nó là một đối tượng do hệ thống quản lý.
+
+10
+00:00:28,560 --> 00:00:31,600
+Ai được đọc hoặc khôi phục bản chụp phụ thuộc vào quyền trên đối tượng ấy.
+
+11
+00:00:31,800 --> 00:00:35,200
+Một sơ đồ chứng minh bộ nhớ được tách chưa trả lời được ai được đọc bản sao.
+
+12
+00:00:36,120 --> 00:00:37,800
+Trường đặt quy tắc cho dữ liệu thực hành.
+
+13
+00:00:38,000 --> 00:00:40,080
+Nhóm A chỉ được phục hồi bản chụp của A.
+
+14
+00:00:40,280 --> 00:00:42,280
+Nhóm B chỉ được phục hồi bản chụp của B.
+
+15
+00:00:42,480 --> 00:00:46,760
+Vai trò trực vận hành không được phục hồi bản nào theo mặc định; khi diễn tập phải có phân công riêng.
+
+16
+00:00:46,960 --> 00:00:49,040
+Hãy đọc bảng theo cặp vai trò và tài sản.
+
+17
+00:00:49,240 --> 00:00:51,160
+Chọn hàng nhóm A, cột bản chụp B.
+
+18
+00:00:51,360 --> 00:00:52,600
+Ô mong đợi là từ chối.
+
+19
+00:00:52,800 --> 00:00:56,320
+Kiểm tra tiếp chiều ngược lại: nhóm B trên bản chụp A cũng phải bị từ chối.
+
+20
+00:00:56,520 --> 00:00:58,840
+Một trường hợp thành công chưa kiểm tra được cả ma trận.
+
+21
+00:00:59,040 --> 00:01:04,240
+Bây giờ kết quả rà soát cấu hình cho thấy nhóm A được phép phục hồi bản chụp B do một quyền chia sẻ cũ.
+
+22
+00:01:04,440 --> 00:01:07,240
+Hãy nhìn ô tô màu ở hàng nhóm A, cột bản chụp B.
+
+23
+00:01:07,440 --> 00:01:09,120
+Đây là lỗi chính sách cho bản chụp.
+
+24
+00:01:09,320 --> 00:01:13,320
+Việc tách A và B ra hai máy vật lý khác nhau vẫn chưa sửa ô quyền bị cấp nhầm.
+
+25
+00:01:14,240 --> 00:01:17,880
+Trong tình huống này, quản trị viên rà lại chính sách hiệu lực của bản chụp B,
+
+26
+00:01:17,960 --> 00:01:22,320
+thu hồi quyền đã cấp nhầm và đối chiếu các bản sao hoặc đối tượng liên quan trong phạm vi quản lý.
+
+27
+00:01:22,520 --> 00:01:26,400
+Nếu chính sách kế thừa từ một nhóm vai trò, cần xử lý ở đúng nơi cấp quyền.
+
+28
+00:01:26,600 --> 00:01:29,280
+Dùng hai bản chụp thử có dữ liệu đánh dấu khác nhau.
+
+29
+00:01:29,480 --> 00:01:32,040
+Vai trò A được phục hồi bản thử A trong vùng thử của A.
+
+30
+00:01:32,240 --> 00:01:34,520
+Cùng vai trò đó bị từ chối với bản thử B.
+
+31
+00:01:34,720 --> 00:01:37,680
+Sau đó đổi vai trò và làm hai phép kiểm đối xứng cho B.
+
+32
+00:01:37,880 --> 00:01:41,840
+Ghi mã vai trò, mã tài sản, thao tác, thời điểm và kết quả của phép thử.
+
+33
+00:01:42,040 --> 00:01:44,200
+Kết quả đạt xác nhận chính sách tại thời điểm kiểm.
+
+34
+00:01:44,400 --> 00:01:49,280
+Muốn biết trước đó có thao tác hay bản sao nào liên quan, cần đối chiếu nhật ký và lịch sử bản sao riêng.
+
+35
+00:01:50,200 --> 00:01:54,520
+Sau khi bảng quyền đã đúng, trường chuyển sang một câu hỏi khác: nếu máy chủ chung mất nguồn,
+
+36
+00:01:54,600 --> 00:01:56,400
+hai lớp có tiếp tục chạy được ngay không?
+
+37
+00:01:56,600 --> 00:01:59,200
+Hãy lần theo vị trí máy ảo và điểm phụ thuộc của chúng.
+
+38
+00:01:59,400 --> 00:02:03,600
+A và B có hai hệ khách và hai bộ quyền riêng, nhưng cả hai đang chạy trên cùng máy H.
+
+39
+00:02:03,800 --> 00:02:08,080
+Trong giả thiết chưa có chuyển dự phòng, khi H ngừng hoạt động, cả hai tiến trình trên H đều dừng.
+
+40
+00:02:08,280 --> 00:02:11,640
+Tính bí mật của bản chụp và tính sẵn sàng của dịch vụ phải được xét riêng.
+
+41
+00:02:11,840 --> 00:02:15,800
+Một lời giải thi tốt nêu rõ tài sản, loại sự cố, biện pháp và bằng chứng.
+
+42
+00:02:16,000 --> 00:02:19,360
+Với chia sẻ nhầm, kiểm chính sách và kết quả từ chối truy cập chéo.
+
+43
+00:02:19,560 --> 00:02:24,360
+Với mất host, cần môi trường khôi phục khác, dữ liệu có thể phục hồi và phép kiểm đầu cuối của lớp học.
+
+44
+00:02:25,280 --> 00:02:28,000
+Quản trị viên đã chuyển máy ảo A và B sang hai host riêng.
+
+45
+00:02:28,200 --> 00:02:31,680
+Nhật ký rà soát vẫn cho thấy vai trò A có quyền phục hồi bản thử B.
+
+46
+00:02:31,880 --> 00:02:34,080
+Biện pháp nào xử lý trực tiếp sai lệch này?
+
+47
+00:02:43,280 --> 00:02:43,720
+Chọn B.
+
+48
+00:02:43,920 --> 00:02:48,360
+Sửa quyền hiệu lực trên bản chụp và kiểm lại cặp được phép lẫn cặp bị từ chối bằng tài sản thử.
+
+49
+00:02:48,560 --> 00:02:52,160
+Tách host có thể thay đổi miền lỗi, còn tăng bộ nhớ chỉ thay đổi công suất.
+
+50
+00:02:52,360 --> 00:02:54,680
+Cả hai hành động đều để nguyên quyền đối với bản chụp.

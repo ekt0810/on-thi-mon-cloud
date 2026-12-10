@@ -1,0 +1,147 @@
+﻿1
+00:00:00,000 --> 00:00:03,440
+Tệp lịch coi thi có hai ô: phòng A và phòng B, hiện đều trống.
+
+2
+00:00:03,640 --> 00:00:05,560
+Mai và Nam cùng mở phiên bản bảy của tệp.
+
+3
+00:00:05,760 --> 00:00:09,160
+Mỗi người chỉ sửa một ô nhưng chương trình lưu lại toàn bộ bản họ đang giữ.
+
+4
+00:00:09,360 --> 00:00:11,000
+Hãy đoán giá trị cuối của hai ô.
+
+5
+00:00:11,200 --> 00:00:13,280
+Mai điền tên mình vào phòng A rồi lưu.
+
+6
+00:00:13,480 --> 00:00:16,880
+Kho chung nhận bản tám, trong đó phòng A có Mai và phòng B còn trống.
+
+7
+00:00:17,080 --> 00:00:19,800
+Bản mà Nam đã mở trước đó vẫn thể hiện hai phòng trống.
+
+8
+00:00:20,000 --> 00:00:24,200
+Nam điền tên mình vào phòng B trên bản cũ rồi lưu toàn bộ mà không kiểm tra phiên bản.
+
+9
+00:00:24,400 --> 00:00:26,840
+Kết quả là phòng B có Nam nhưng phòng A lại trống.
+
+10
+00:00:27,040 --> 00:00:31,320
+Hai người sửa hai ô khác nhau mà dữ liệu vẫn mất, vì đơn vị ghi thực tế là cả tệp.
+
+11
+00:00:32,240 --> 00:00:34,000
+Làm lại từ lúc cả hai đọc bản bảy.
+
+12
+00:00:34,200 --> 00:00:37,680
+Mai gửi nội dung và điều kiện chỉ ghi nếu phiên bản hiện tại vẫn là bảy.
+
+13
+00:00:37,880 --> 00:00:42,760
+Kho thực hiện việc kiểm tra điều kiện cùng với cập nhật như một thao tác nguyên tử: lần ghi của Mai thành công,
+
+14
+00:00:42,840 --> 00:00:43,480
+thành bản tám.
+
+15
+00:00:43,680 --> 00:00:46,120
+Nam cũng gửi điều kiện bảy nhưng kho đang ở tám.
+
+16
+00:00:46,320 --> 00:00:48,120
+Yêu cầu bị từ chối do xung đột.
+
+17
+00:00:48,320 --> 00:00:52,560
+Nếu chỉ hỏi kho đang ở bản nào rồi ghi riêng sau đó, người khác có thể chen vào giữa.
+
+18
+00:00:52,760 --> 00:00:54,880
+Vì vậy điều kiện phải gắn với chính thao tác ghi.
+
+19
+00:00:55,080 --> 00:01:00,200
+Nam tải lại bản tám, giữ thay đổi của Mai, thêm tên Nam vào ô còn trống rồi ghi với điều kiện tám.
+
+20
+00:01:00,400 --> 00:01:02,040
+Hai ô đều có tên trong bản chín.
+
+21
+00:01:02,240 --> 00:01:04,000
+Nếu hai người cùng chọn một phòng,
+
+22
+00:01:04,080 --> 00:01:07,960
+quy tắc nghiệp vụ phải quyết định ai có quyền giữ chỗ; không tự ghép hai thay đổi xung đột.
+
+23
+00:01:08,880 --> 00:01:12,440
+Một ứng dụng cũ mở tệp bằng đường dẫn chung và dùng khóa khi chỉnh sửa.
+
+24
+00:01:12,640 --> 00:01:16,120
+Trước hết phải hỏi hệ thống cung cấp được những thao tác gì: đọc, ghi,
+
+25
+00:01:16,200 --> 00:01:19,080
+đổi tên và ngữ nghĩa khóa mà các tiến trình cùng tuân thủ.
+
+26
+00:01:19,280 --> 00:01:22,240
+Kho đối tượng truy xuất bằng khóa và có thể hỗ trợ lưu phiên bản.
+
+27
+00:01:22,440 --> 00:01:28,200
+Việc tên khóa có dấu gạch chéo hoặc có nhiều phiên bản không tự cung cấp đầy đủ các thao tác tệp mà phần mềm cũ cần.
+
+28
+00:01:28,400 --> 00:01:30,760
+Một ổ khối gắn cho máy cung cấp các khối đọc ghi.
+
+29
+00:01:30,960 --> 00:01:34,840
+Chia sẻ thiết bị khối cho nhiều máy chỉ phù hợp khi có lớp quản lý phối hợp tương ứng.
+
+30
+00:01:35,040 --> 00:01:40,320
+Để kiểm chứng, chạy đúng tình huống hai người sửa đồng thời trên dữ liệu thử và đối chiếu cả hai giá trị cuối.
+
+31
+00:01:41,240 --> 00:01:43,120
+Kho giữ ba phiên bản gần nhất của tệp lịch.
+
+32
+00:01:43,320 --> 00:01:47,200
+Mục tiêu là ngăn chương trình ghi đè âm thầm thay đổi của đồng nghiệp ngay tại lúc lưu.
+
+33
+00:01:47,400 --> 00:01:49,000
+Biện pháp nào giải quyết đúng mục tiêu?
+
+34
+00:01:54,200 --> 00:01:54,600
+Chọn A.
+
+35
+00:01:54,800 --> 00:01:59,320
+Ghi kèm phiên bản kỳ vọng và kiểm tra nguyên tử cho phép từ chối bản đã cũ trước khi ghi đè.
+
+36
+00:01:59,520 --> 00:02:02,280
+Lưu nhiều phiên bản giúp điều tra hay khôi phục sau sự việc.
+
+37
+00:02:02,480 --> 00:02:05,800
+Băng thông lớn có thể rút ngắn lúc truyền nhưng không đặt ra quy tắc phối hợp.

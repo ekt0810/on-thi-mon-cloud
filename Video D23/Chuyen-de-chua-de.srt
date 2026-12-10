@@ -1,0 +1,195 @@
+﻿1
+00:00:00,000 --> 00:00:02,200
+Hãy lấy giấy và trình bày như đang thi tự luận.
+
+2
+00:00:02,400 --> 00:00:05,480
+Trường tự viết mã nhận hồ sơ nhưng không muốn quản lý hệ điều hành.
+
+3
+00:00:05,680 --> 00:00:09,440
+Cổng bình thường nhận ba mươi hồ sơ mỗi phút và có lúc tăng lên một trăm ba mươi.
+
+4
+00:00:09,640 --> 00:00:13,040
+Mỗi máy xử lý được năm mươi hồ sơ mỗi phút trong điều kiện thử.
+
+5
+00:00:13,240 --> 00:00:16,080
+Mỗi hồ sơ có một tệp chứng minh thu nhập mười mê ga bai.
+
+6
+00:00:16,280 --> 00:00:20,160
+Giả sử một người truyền nội dung với tốc độ hiệu dụng bốn mươi mê ga bít mỗi giây.
+
+7
+00:00:20,360 --> 00:00:24,280
+Người nộp chỉ được xem hồ sơ của mình, hội đồng chỉ xem các hồ sơ được phân công.
+
+8
+00:00:24,480 --> 00:00:28,400
+Bạn có bốn việc: chọn mô hình và nêu căn cứ, tính công suất cho giờ cao điểm,
+
+9
+00:00:28,480 --> 00:00:32,240
+tính phần truyền và chọn cách lưu, sau cùng là nêu cách bảo vệ và kiểm chứng.
+
+10
+00:00:32,440 --> 00:00:34,640
+Tạm dừng tại đây để viết lời giải trong hai phút.
+
+11
+00:00:34,840 --> 00:00:36,880
+Hãy ghi đơn vị bên cạnh mỗi con số.
+
+12
+00:00:37,800 --> 00:00:43,840
+Ý thứ nhất: nền tảng như một dịch vụ phù hợp giả thiết trường triển khai mã của mình và giao phần vận hành môi trường chạy cho nhà cung cấp.
+
+13
+00:00:44,040 --> 00:00:48,320
+Nêu tiếp một trách nhiệm còn ở trường: chẳng hạn quản lý dữ liệu và phân quyền trong ứng dụng.
+
+14
+00:00:48,520 --> 00:00:51,840
+Ý thứ hai: một trăm ba mươi chia năm mươi bằng hai phẩy sáu.
+
+15
+00:00:52,040 --> 00:00:55,320
+Cần tối thiểu ba đơn vị xử lý tương đương trong giả thiết tải chia đều.
+
+16
+00:00:55,520 --> 00:00:57,920
+Hai máy chỉ được một trăm, thiếu ba mươi mỗi phút.
+
+17
+00:00:58,120 --> 00:01:02,960
+Nếu đề bổ sung điều kiện vẫn phải đủ công suất khi mất một máy, ba máy ban đầu sẽ chỉ còn hai.
+
+18
+00:01:03,160 --> 00:01:06,080
+Cần ít nhất bốn máy để sau khi mất một vẫn còn ba.
+
+19
+00:01:06,280 --> 00:01:10,800
+Điều kiện này mới được bổ sung, nên hãy tách đáp án cơ bản và đáp án khi yêu cầu thay đổi.
+
+20
+00:01:11,720 --> 00:01:16,360
+Một tệp chứng minh có thể là một đối tượng trong kho dùng cho hồ sơ, có khóa gắn với mã hồ sơ.
+
+21
+00:01:16,560 --> 00:01:20,280
+Cơ sở dữ liệu ứng dụng giữ quan hệ giữa người nộp, hồ sơ và khóa tệp.
+
+22
+00:01:20,480 --> 00:01:23,360
+Nhờ vậy ứng dụng biết tìm đúng tệp để trả cho người được phép.
+
+23
+00:01:23,560 --> 00:01:25,720
+Đổi mười mê ga bai thành tám mươi mê ga bít.
+
+24
+00:01:25,920 --> 00:01:29,440
+Chia cho bốn mươi mê ga bít mỗi giây, thời gian truyền nội dung là hai giây.
+
+25
+00:01:29,640 --> 00:01:32,480
+Viết rõ ta đang xét một người dùng với tốc độ hiệu dụng đã biết.
+
+26
+00:01:32,680 --> 00:01:37,760
+Nếu cần thời gian từ lúc bấm nộp đến lúc nhận xác nhận, còn phải có số liệu về thiết lập, hàng đợi,
+
+27
+00:01:37,840 --> 00:01:38,760
+kiểm tra và ghi.
+
+28
+00:01:38,960 --> 00:01:42,920
+Cũng cần làm rõ khi nào ảnh và hồ sơ liên kết đều đã ghi đủ để báo thành công.
+
+29
+00:01:43,120 --> 00:01:46,160
+Đây là chỗ một đáp án biết tính có thể thành một đáp án biết thiết kế.
+
+30
+00:01:47,080 --> 00:01:51,600
+Nêu một tài sản và một rủi ro cụ thể: tệp chứng minh thu nhập có thể bị người ngoài hội đồng xem.
+
+31
+00:01:51,800 --> 00:01:56,800
+Ứng dụng phải kiểm quyền trên từng hồ sơ, bảo vệ đường truyền và giới hạn quyền đọc ở kho lưu trữ.
+
+32
+00:01:57,000 --> 00:01:57,920
+Với dữ liệu thử,
+
+33
+00:01:58,000 --> 00:02:02,160
+xác nhận người nộp đọc được hồ sơ của mình và thành viên hội đồng đọc được hồ sơ được phân công.
+
+34
+00:02:02,360 --> 00:02:06,000
+Sau đó dùng một tài khoản thử ở ngoài phạm vi để xác nhận hệ thống từ chối.
+
+35
+00:02:06,200 --> 00:02:08,720
+Không ghi nội dung tệp nhạy cảm vào nhật ký kiểm tra.
+
+36
+00:02:08,920 --> 00:02:11,800
+Cuối bài, giải thích cách biết thông tin vẫn đúng và dùng được.
+
+37
+00:02:12,000 --> 00:02:16,880
+Khôi phục một hồ sơ thử từ bản sao, đối chiếu dữ liệu đã biết, mở đúng tệp và thử chính sách quyền.
+
+38
+00:02:17,080 --> 00:02:21,920
+Tự đối chiếu bốn ý: căn cứ chọn mô hình, phép tính công suất, đơn vị và phạm vi thời gian,
+
+39
+00:02:22,000 --> 00:02:23,960
+cuối cùng là phép kiểm có kết quả mong đợi.
+
+40
+00:02:24,880 --> 00:02:25,440
+Đề thay đổi.
+
+41
+00:02:25,640 --> 00:02:29,400
+Ở giờ cao điểm còn một trăm hồ sơ mỗi phút, mỗi máy vẫn phục vụ năm mươi.
+
+42
+00:02:29,600 --> 00:02:32,680
+Hệ thống phải giữ công suất ấy khi mất bất kỳ một máy xử lý.
+
+43
+00:02:32,880 --> 00:02:36,040
+Bỏ qua nút thắt khác, cần ít nhất mấy máy trước sự cố?
+
+44
+00:02:41,240 --> 00:02:42,240
+Chọn B, ba máy.
+
+45
+00:02:42,440 --> 00:02:45,200
+Sau khi mất một còn hai máy, tổng công suất bằng một trăm.
+
+46
+00:02:45,400 --> 00:02:47,440
+Hai máy lúc đầu chỉ còn một sau sự cố.
+
+47
+00:02:47,640 --> 00:02:49,920
+Bốn máy thỏa yêu cầu nhưng chưa phải số tối thiểu.
+
+48
+00:02:50,120 --> 00:02:53,480
+Đáp án đúng cần kèm điều kiện các thành phần còn lại đủ năng lực,
+
+49
+00:02:53,560 --> 00:02:56,480
+nếu không tổng công suất lý thuyết không bảo đảm thời gian đáp ứng.

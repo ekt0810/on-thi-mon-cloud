@@ -1,0 +1,151 @@
+﻿1
+00:00:00,000 --> 00:00:01,520
+Cổng thi ngừng phục vụ lúc mười giờ.
+
+2
+00:00:01,720 --> 00:00:06,680
+Thỏa thuận của trường chấp nhận mất tối đa mười phút dữ liệu đã ghi và cho phép gián đoạn tối đa ba mươi phút.
+
+3
+00:00:06,880 --> 00:00:12,040
+Hãy vẽ hai mũi tên xuất phát từ lúc ngừng phục vụ: một hướng về quá khứ, một hướng tới lúc dịch vụ dùng được.
+
+4
+00:00:12,240 --> 00:00:15,880
+Mũi tên hướng về trước sự cố đặt câu hỏi dữ liệu còn lại mới đến thời điểm nào.
+
+5
+00:00:16,080 --> 00:00:18,720
+Đó là mục tiêu điểm phục hồi, thường viết là RPO.
+
+6
+00:00:18,920 --> 00:00:22,280
+Mũi tên hướng sang phải đặt câu hỏi dịch vụ có thể gián đoạn tối đa bao lâu.
+
+7
+00:00:22,480 --> 00:00:25,120
+Đó là mục tiêu thời gian phục hồi, gọi là RTO.
+
+8
+00:00:25,320 --> 00:00:27,880
+Các con số mười và ba mươi là mục tiêu trường chấp thuận.
+
+9
+00:00:28,080 --> 00:00:31,320
+Để kết luận đạt hay trượt, cần thêm hai giá trị đo được trong diễn tập.
+
+10
+00:00:31,520 --> 00:00:35,280
+Đừng lấy thời gian hoàn tất sao lưu thay cho mốc dữ liệu mà bản sao thực sự chứa.
+
+11
+00:00:36,200 --> 00:00:39,000
+Báo cáo ghi bản sao hoàn tất lúc chín giờ năm mươi tám.
+
+12
+00:00:39,200 --> 00:00:44,080
+Tuy nhiên, khi đối chiếu các giao dịch mẫu, bản phục hồi chỉ chứa giao dịch tới chín giờ bốn mươi lăm.
+
+13
+00:00:44,280 --> 00:00:48,120
+Giả sử có giao dịch đều đến lúc sự cố và không còn nguồn nào khác để phát lại.
+
+14
+00:00:48,320 --> 00:00:50,920
+Từ chín giờ bốn mươi lăm đến mười giờ là mười lăm phút.
+
+15
+00:00:51,120 --> 00:00:52,640
+Mục tiêu chỉ cho phép mười phút.
+
+16
+00:00:52,840 --> 00:00:54,360
+Kết quả vượt giới hạn năm phút.
+
+17
+00:00:54,560 --> 00:00:59,760
+Nếu lấy mười giờ trừ giờ hoàn tất tệp sao lưu, bạn sẽ ra hai phút, nhưng hai phút ấy đo nhầm sự kiện.
+
+18
+00:00:59,960 --> 00:01:04,520
+Trên trục thời gian, mốc dữ liệu muộn nhất phải ít nhất là chín giờ năm mươi mới thỏa mục tiêu.
+
+19
+00:01:04,720 --> 00:01:08,280
+Có thể cải thiện bằng bản sao phù hợp hơn hoặc nhật ký có thể phát lại,
+
+20
+00:01:08,360 --> 00:01:11,320
+rồi diễn tập để xác nhận giao dịch cuối thực sự được khôi phục.
+
+21
+00:01:12,240 --> 00:01:14,920
+Kỹ thuật viên khởi động máy ứng dụng lúc mười giờ mười tám.
+
+22
+00:01:15,120 --> 00:01:18,560
+Trang kiểm tra nội bộ đã lên, nhưng sinh viên vẫn chưa mở được bài.
+
+23
+00:01:18,760 --> 00:01:23,360
+Trường quy định chỉ coi là phục hồi khi sinh viên được phép có thể mở bài và lưu một câu trả lời thử.
+
+24
+00:01:23,560 --> 00:01:26,760
+Đến mười giờ hai mươi bảy, phép kiểm đầu cuối ấy mới thành công.
+
+25
+00:01:26,960 --> 00:01:29,560
+Khoảng gián đoạn theo điều kiện đề bài là hai mươi bảy phút.
+
+26
+00:01:29,760 --> 00:01:33,160
+So với mức tối đa ba mươi phút, mục tiêu thời gian đạt với ba phút dư.
+
+27
+00:01:33,360 --> 00:01:36,440
+Tổng hợp hai trục: phục hồi đủ nhanh nhưng dữ liệu quay về quá xa.
+
+28
+00:01:36,640 --> 00:01:38,200
+Báo cáo đạt cả hai là sai.
+
+29
+00:01:38,400 --> 00:01:42,560
+Ghi riêng mốc bắt đầu, mốc kết thúc của từng phép đo và bằng chứng về giao dịch cuối,
+
+30
+00:01:42,640 --> 00:01:44,920
+thay vì ghi một câu chung rằng đã khôi phục xong.
+
+31
+00:01:45,840 --> 00:01:48,680
+Cũng hai mục tiêu cũ, lần sau cổng ngừng lúc mười một giờ.
+
+32
+00:01:48,880 --> 00:01:51,040
+Dữ liệu phục hồi đến mười giờ năm mươi bốn.
+
+33
+00:01:51,240 --> 00:01:53,680
+Phép thử đầu cuối thành công lúc mười một giờ ba mươi bốn.
+
+34
+00:01:53,880 --> 00:01:55,360
+Đánh giá hai mục tiêu thế nào?
+
+35
+00:02:04,560 --> 00:02:05,000
+Chọn B.
+
+36
+00:02:05,200 --> 00:02:09,000
+Mất sáu phút dữ liệu, trong mức cho phép mười phút, nên đạt mục tiêu điểm phục hồi.
+
+37
+00:02:09,200 --> 00:02:13,280
+Gián đoạn ba mươi bốn phút, dài hơn mức ba mươi phút, nên trượt mục tiêu thời gian.
+
+38
+00:02:13,480 --> 00:02:16,760
+Hai kết quả có thể khác chiều vì hai mục tiêu đo hai việc khác nhau.

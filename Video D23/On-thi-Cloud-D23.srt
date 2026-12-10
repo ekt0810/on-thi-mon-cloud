@@ -1,0 +1,439 @@
+﻿1
+00:00:00,000 --> 00:00:02,760
+Tám giờ tối, cổng nộp bài của trường vẫn chạy tốt.
+
+2
+00:00:02,960 --> 00:00:05,400
+Gần chín giờ, nhiều sinh viên cùng gửi ảnh lên.
+
+3
+00:00:05,600 --> 00:00:07,880
+Màn hình cứ quay, dù ổ đĩa vẫn còn trống.
+
+4
+00:00:08,080 --> 00:00:12,160
+Giả sử một máy xử lý được mười bài mỗi phút, còn hai mươi bài mới đến mỗi phút.
+
+5
+00:00:12,360 --> 00:00:14,000
+Sau một phút, có thêm mười bài chờ.
+
+6
+00:00:14,200 --> 00:00:16,400
+Thêm dung lượng đĩa có giúp xử lý nhanh hơn không?
+
+7
+00:00:16,600 --> 00:00:20,600
+Hãy theo một bài nộp từ lúc gửi đến lúc giảng viên mở được ảnh, rồi tự trả lời.
+
+8
+00:00:21,520 --> 00:00:23,520
+Trường có thể mua đủ máy cho giờ cao điểm.
+
+9
+00:00:23,720 --> 00:00:26,400
+Nhưng những máy đó sẽ nhàn rỗi trong phần lớn thời gian.
+
+10
+00:00:26,600 --> 00:00:29,480
+Với đám mây, nhóm vận hành yêu cầu thêm tài nguyên qua mạng.
+
+11
+00:00:29,680 --> 00:00:32,120
+Nhà cung cấp cấp phát từ một vùng tài nguyên dùng chung.
+
+12
+00:00:32,320 --> 00:00:34,840
+Khả năng điều chỉnh theo nhu cầu gọi là tính co giãn.
+
+13
+00:00:35,040 --> 00:00:36,960
+Hết hạn nộp, trường thu hồi máy dư.
+
+14
+00:00:37,160 --> 00:00:39,320
+Việc đo mức sử dụng giúp theo dõi chi phí.
+
+15
+00:00:39,520 --> 00:00:42,360
+Còn tốc độ xử lý có tăng hay không phụ thuộc chỗ đang gây nghẽn.
+
+16
+00:00:43,280 --> 00:00:47,200
+Nếu thuê máy ảo, trường tự cập nhật hệ điều hành và triển khai ứng dụng nộp bài.
+
+17
+00:00:47,400 --> 00:00:49,720
+Nhà cung cấp quản lý phần cứng và lớp ảo hóa.
+
+18
+00:00:49,920 --> 00:00:52,160
+Đây là hạ tầng dưới dạng dịch vụ, hay IaaS.
+
+19
+00:00:52,360 --> 00:00:56,760
+Nếu trường chỉ đưa mã nguồn lên một nền tảng đã lo hệ điều hành và môi trường chạy, đó là PaaS.
+
+20
+00:00:56,960 --> 00:00:59,800
+Nhóm phát triển vẫn chịu trách nhiệm về mã và dữ liệu của mình.
+
+21
+00:01:00,000 --> 00:01:02,720
+Nếu dùng một phần mềm nộp bài hoàn chỉnh, đó là SaaS.
+
+22
+00:01:02,920 --> 00:01:05,320
+Trường vẫn phải cấu hình tài khoản và quyền xem bài.
+
+23
+00:01:05,520 --> 00:01:08,520
+Khi gặp câu hỏi tình huống, hãy chỉ ra ai quản lý từng lớp.
+
+24
+00:01:09,440 --> 00:01:11,640
+Mô hình dịch vụ trả lời ai quản lý lớp nào.
+
+25
+00:01:11,840 --> 00:01:15,120
+Mô hình triển khai trả lời hạ tầng phục vụ ai và được tổ chức ra sao.
+
+26
+00:01:15,320 --> 00:01:17,320
+Đám mây công cộng có thể phục vụ nhiều trường.
+
+27
+00:01:17,520 --> 00:01:19,280
+Đám mây riêng dành riêng cho một tổ chức.
+
+28
+00:01:19,480 --> 00:01:22,000
+Trường có thể tự vận hành hoặc thuê đơn vị khác vận hành.
+
+29
+00:01:22,200 --> 00:01:27,400
+Nếu trường liên kết đám mây riêng với đám mây công cộng để trao đổi dữ liệu hoặc chuyển tải, đó là mô hình lai.
+
+30
+00:01:27,600 --> 00:01:32,520
+Nếu một số trường dùng chung hạ tầng cho các yêu cầu chung của khối nghiên cứu, đó có thể là đám mây cộng đồng.
+
+31
+00:01:33,440 --> 00:01:34,120
+Kiểm tra nhanh.
+
+32
+00:01:34,320 --> 00:01:38,480
+Trường tự viết mã nộp bài, còn nhà cung cấp vá hệ điều hành và quản lý môi trường chạy.
+
+33
+00:01:38,680 --> 00:01:39,800
+Bạn chọn mô hình nào?
+
+34
+00:01:45,000 --> 00:01:45,840
+Đáp án là PaaS.
+
+35
+00:01:46,040 --> 00:01:51,000
+Dấu hiệu quyết định là trường triển khai ứng dụng của mình, còn nền tảng bên dưới do nhà cung cấp quản lý.
+
+36
+00:01:51,920 --> 00:01:53,520
+Giả sử phải tạo ảnh xem trước.
+
+37
+00:01:53,720 --> 00:01:57,680
+Một phép xử lý ảnh có thể chia thành các phần độc lập, chạy đồng thời trên nhiều lõi.
+
+38
+00:01:57,880 --> 00:01:59,560
+Đó là một cách tính toán song song.
+
+39
+00:01:59,760 --> 00:02:01,200
+Bây giờ có nhiều bài nộp độc lập.
+
+40
+00:02:01,400 --> 00:02:03,400
+Ta phân công các bài cho nhiều máy nối qua mạng.
+
+41
+00:02:03,600 --> 00:02:07,120
+Đó là một hệ thống phân tán, và các máy cũng có thể xử lý song song.
+
+42
+00:02:07,320 --> 00:02:10,480
+Nếu một máy hỏng, ta cần biết bài nào còn dang dở để giao lại.
+
+43
+00:02:10,680 --> 00:02:14,760
+Phân tán mở rộng năng lực nhưng phát sinh chi phí truyền tin, phối hợp và xử lý lỗi.
+
+44
+00:02:15,680 --> 00:02:21,360
+Trên cùng một máy chủ vật lý, lớp giám sát máy ảo, còn gọi là hypervisor, phân chia bộ xử lý,
+
+45
+00:02:21,440 --> 00:02:23,240
+bộ nhớ và thiết bị cho các máy ảo.
+
+46
+00:02:23,440 --> 00:02:25,960
+Mỗi máy ảo có hệ điều hành khách và ứng dụng riêng.
+
+47
+00:02:26,160 --> 00:02:30,560
+Hỏng một ứng dụng trong máy ảo thứ nhất thường không làm ứng dụng ở máy ảo thứ hai dừng theo.
+
+48
+00:02:30,760 --> 00:02:32,680
+Loại một chạy trực tiếp trên phần cứng.
+
+49
+00:02:32,880 --> 00:02:35,040
+Loại hai chạy trên một hệ điều hành chủ.
+
+50
+00:02:35,240 --> 00:02:39,320
+Khi vẽ sơ đồ, hãy tìm xem có hệ điều hành chủ nằm dưới lớp giám sát hay không.
+
+51
+00:02:39,520 --> 00:02:41,800
+Cả hai máy ảo vẫn phụ thuộc vào cùng phần cứng.
+
+52
+00:02:42,000 --> 00:02:46,480
+Nếu máy vật lý mất điện thì cả hai cùng ngừng, trừ khi hệ thống đã có cơ chế chuyển sang máy khác.
+
+53
+00:02:47,400 --> 00:02:48,400
+Trở lại cổng nộp bài.
+
+54
+00:02:48,600 --> 00:02:51,200
+Hai mươi bài đến mỗi phút, một máy xử lý được mười.
+
+55
+00:02:51,400 --> 00:02:54,800
+Nếu các bài độc lập, bộ cân bằng tải có thể chia yêu cầu sang hai máy.
+
+56
+00:02:55,000 --> 00:02:58,520
+Trong mô hình đơn giản này, hai máy có tổng công suất hai mươi bài mỗi phút.
+
+57
+00:02:58,720 --> 00:02:59,640
+Hàng chờ ngừng tăng.
+
+58
+00:02:59,840 --> 00:03:03,400
+Muốn xử lý cả phần tồn đọng, công suất phải cao hơn lượng bài mới đến.
+
+59
+00:03:03,600 --> 00:03:07,920
+Nếu cả hai máy cùng chờ một ổ lưu trữ chậm, thêm máy xử lý chưa chắc có ích.
+
+60
+00:03:08,120 --> 00:03:10,680
+Hãy đo thời gian chờ ở từng bước trước khi quyết định mở rộng.
+
+61
+00:03:11,600 --> 00:03:14,440
+Hai bản ứng dụng chạy trong hai máy ảo trên cùng máy chủ.
+
+62
+00:03:14,640 --> 00:03:19,000
+Nếu toàn bộ máy chủ mất điện, cấu hình này tự nó có duy trì dịch vụ được không?
+
+63
+00:03:24,200 --> 00:03:25,200
+Chọn đáp án thứ ba.
+
+64
+00:03:25,400 --> 00:03:27,440
+Máy chủ vật lý là điểm lỗi chung.
+
+65
+00:03:27,640 --> 00:03:33,200
+Muốn chịu được lỗi đó, cần đặt bản dự phòng trên máy chủ khác và có cách chuyển lưu lượng khi xảy ra sự cố.
+
+66
+00:03:34,120 --> 00:03:36,720
+Khi sinh viên bấm nộp, trình duyệt gửi yêu cầu qua mạng.
+
+67
+00:03:36,920 --> 00:03:40,240
+Nó có thể đến ứng dụng rất nhanh nhưng vẫn phải chờ dữ liệu được ghi.
+
+68
+00:03:40,440 --> 00:03:45,360
+Ứng dụng kiểm tra người gửi có quyền nộp cho môn này hay không, rồi chuyển nội dung đến nơi lưu trữ.
+
+69
+00:03:45,560 --> 00:03:49,360
+Chỉ nên báo nộp thành công sau khi việc lưu bài và ghi nhận kết quả đã hoàn tất.
+
+70
+00:03:49,560 --> 00:03:53,480
+Nếu chẩn đoán lỗi, hãy phân biệt không đến được ứng dụng với đến được nhưng ghi thất bại.
+
+71
+00:03:54,400 --> 00:03:58,320
+Nếu hệ điều hành cần một ổ đĩa để đọc ghi từng khối, ta dùng lưu trữ khối.
+
+72
+00:03:58,520 --> 00:04:02,320
+Trong bài AWS, EBS là ví dụ ổ đĩa ảo gắn cho máy tính.
+
+73
+00:04:02,520 --> 00:04:07,000
+Nếu nhiều ứng dụng cần mở tệp theo cùng cây thư mục, hệ thống tệp dùng chung phù hợp hơn.
+
+74
+00:04:07,200 --> 00:04:10,280
+Lúc này cần xét quyền trên thư mục và cách phối hợp khi cùng ghi.
+
+75
+00:04:10,480 --> 00:04:14,480
+Nếu mỗi ảnh được ghi và lấy lại nguyên đối tượng qua một khóa, ta có thể dùng S3.
+
+76
+00:04:14,680 --> 00:04:16,920
+Ứng dụng giữ khóa ảnh cùng bản ghi nộp bài.
+
+77
+00:04:17,120 --> 00:04:20,400
+Đường dẫn nhìn như thư mục chưa đủ để kết luận đó là hệ thống tệp.
+
+78
+00:04:21,320 --> 00:04:26,000
+Một ứng dụng cũ trên hai máy cần mở cùng tệp theo đường dẫn và dùng các thao tác của hệ thống tệp.
+
+79
+00:04:26,200 --> 00:04:27,280
+Bạn chọn phương án nào?
+
+80
+00:04:32,480 --> 00:04:33,560
+Chọn lưu tệp dùng chung.
+
+81
+00:04:33,760 --> 00:04:36,040
+Hai ổ đĩa độc lập sẽ có hai bản dữ liệu riêng.
+
+82
+00:04:36,240 --> 00:04:40,680
+Lưu khóa ảnh trong bảng cũng chưa cung cấp thao tác mở và ghi tệp mà ứng dụng yêu cầu.
+
+83
+00:04:41,600 --> 00:04:44,480
+Một sinh viên đăng nhập hợp lệ rồi yêu cầu xem bài của người khác.
+
+84
+00:04:44,680 --> 00:04:46,840
+Đăng nhập chỉ xác nhận danh tính của người gửi.
+
+85
+00:04:47,040 --> 00:04:49,920
+Ứng dụng còn phải kiểm tra quyền trên chính bài được yêu cầu.
+
+86
+00:04:50,120 --> 00:04:53,600
+Sinh viên được xem bài của mình, giảng viên được xem bài của lớp được phân công.
+
+87
+00:04:53,800 --> 00:04:57,480
+Mã hóa đường truyền và dữ liệu lưu trữ bảo vệ nội dung ở các điểm khác nhau.
+
+88
+00:04:57,680 --> 00:05:02,400
+Nếu ứng dụng đã cấp nhầm quyền và trả ảnh cho người nhận, mã hóa không sửa được quyết định đó.
+
+89
+00:05:03,320 --> 00:05:05,520
+Bí mật bị ảnh hưởng khi bài nộp lộ cho người khác.
+
+90
+00:05:05,720 --> 00:05:09,160
+Quyền tối thiểu và kiểm tra quyền theo từng bài giúp giảm rủi ro này.
+
+91
+00:05:09,360 --> 00:05:11,840
+Toàn vẹn bị ảnh hưởng nếu nội dung bị đổi trái phép.
+
+92
+00:05:12,040 --> 00:05:16,040
+Hạn chế quyền ghi và đối chiếu với giá trị kiểm tra đã được bảo vệ giúp phát hiện thay đổi.
+
+93
+00:05:16,240 --> 00:05:18,640
+Sẵn sàng bị ảnh hưởng khi dịch vụ ngừng đúng hạn nộp.
+
+94
+00:05:18,840 --> 00:05:22,920
+Bản dự phòng ở nơi độc lập và diễn tập khôi phục giúp trường biết có thể phục hồi đến đâu.
+
+95
+00:05:23,120 --> 00:05:27,720
+Ở tầng hạ tầng, cần cập nhật hệ điều hành và lớp giám sát, đồng thời cách ly các máy ảo.
+
+96
+00:05:27,920 --> 00:05:31,000
+Nhiều khách hàng dùng chung máy khiến ranh giới cách ly trở nên quan trọng.
+
+97
+00:05:31,920 --> 00:05:32,680
+Câu cuối.
+
+98
+00:05:32,880 --> 00:05:36,600
+Sinh viên đã đăng nhập, kết nối đã mã hóa, nhưng vẫn mở được bài của bạn khác.
+
+99
+00:05:36,800 --> 00:05:38,920
+Hãy chọn biện pháp xử lý trực tiếp nhất.
+
+100
+00:05:44,120 --> 00:05:45,760
+Chọn kiểm tra quyền trên từng bài.
+
+101
+00:05:45,960 --> 00:05:49,600
+Danh tính người gửi đã rõ, lỗi nằm ở quyết định cho phép đọc tài nguyên nào.
+
+102
+00:05:49,800 --> 00:05:52,360
+Tăng máy hay tăng đĩa đều không sửa được lỗi phân quyền.
+
+103
+00:05:53,280 --> 00:05:54,800
+Quay lại câu hỏi ban đầu.
+
+104
+00:05:55,000 --> 00:05:59,000
+Nếu hàng chờ tăng vì thiếu năng lực xử lý, thêm dung lượng đĩa sẽ không giải quyết được.
+
+105
+00:05:59,200 --> 00:06:01,200
+Hãy đặt tài nguyên vào đúng bước đang thiếu.
+
+106
+00:06:01,400 --> 00:06:05,800
+Khi làm bài tình huống, hãy nói rõ nhu cầu, chọn giải pháp, giải thích vì sao,
+
+107
+00:06:05,880 --> 00:06:08,400
+rồi nêu một điều kiện khiến lựa chọn đó phải thay đổi.
+
+108
+00:06:08,600 --> 00:06:09,880
+Bây giờ hãy dừng video.
+
+109
+00:06:10,080 --> 00:06:14,480
+Tự vẽ đường đi của một bài nộp, đánh dấu máy xử lý, kho lưu trữ và chỗ kiểm tra quyền.
+
+110
+00:06:14,680 --> 00:06:17,440
+Nếu giải thích được từng lựa chọn, bạn đã nối được bốn chương.

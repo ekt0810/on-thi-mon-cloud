@@ -1,0 +1,159 @@
+﻿1
+00:00:00,000 --> 00:00:01,560
+Phòng đào tạo chuẩn bị công bố điểm.
+
+2
+00:00:01,760 --> 00:00:04,680
+Trong tình huống đầu, một sinh viên đọc được bảng điểm của lớp khác.
+
+3
+00:00:04,880 --> 00:00:07,160
+Giá trị điểm không đổi và trang vẫn mở bình thường.
+
+4
+00:00:07,360 --> 00:00:08,560
+Thứ bị mất là tính bí mật.
+
+5
+00:00:08,760 --> 00:00:11,640
+Dấu hiệu cần quan sát là ai có thể đọc dữ liệu của ai.
+
+6
+00:00:11,840 --> 00:00:15,360
+Trong tình huống thứ hai, điểm của Minh từ bảy thành chín mà không có phê duyệt.
+
+7
+00:00:15,560 --> 00:00:17,440
+Ở đây ta cần bảo vệ tính toàn vẹn.
+
+8
+00:00:17,640 --> 00:00:21,760
+Nếu một bản ghi vẫn còn và mở rất nhanh nhưng giá trị sai, hệ thống vẫn thất bại.
+
+9
+00:00:21,960 --> 00:00:26,840
+Tình huống thứ ba: đúng người, điểm vẫn đúng, nhưng cả lớp không thể xem kết quả trước hạn phúc khảo.
+
+10
+00:00:27,040 --> 00:00:29,000
+Yêu cầu bị vi phạm là tính sẵn sàng.
+
+11
+00:00:29,200 --> 00:00:34,200
+Ba câu hỏi tương ứng là ai được xem, dữ liệu có đúng, và người cần có dùng được đúng lúc hay không.
+
+12
+00:00:35,120 --> 00:00:37,200
+Giả sử trường đã ban hành chính sách như sau.
+
+13
+00:00:37,400 --> 00:00:39,040
+Sinh viên được xem đúng điểm của mình.
+
+14
+00:00:39,240 --> 00:00:41,760
+Biết một người đã đăng nhập mới cho ta biết danh tính,
+
+15
+00:00:41,840 --> 00:00:45,400
+còn hệ thống phải đối chiếu tài khoản với chủ sở hữu bản ghi trước khi hiển thị.
+
+16
+00:00:45,600 --> 00:00:48,680
+Giảng viên phụ trách được xem và đề xuất sửa điểm thuộc lớp phụ trách.
+
+17
+00:00:48,880 --> 00:00:51,640
+Đề xuất cần người có thẩm quyền duyệt trước khi công bố.
+
+18
+00:00:51,840 --> 00:00:54,040
+Áp dụng bảng quyền cho từng hành động và đối tượng.
+
+19
+00:00:54,240 --> 00:00:56,680
+Một nhãn giảng viên duy nhất còn thiếu điều kiện lớp nào.
+
+20
+00:00:56,880 --> 00:01:01,360
+Tài khoản sao lưu chỉ làm công việc sao lưu được giao, trong phạm vi quy định, và không duyệt điểm.
+
+21
+00:01:01,560 --> 00:01:05,400
+Để kiểm tra thiết kế, dùng các hồ sơ giả lập: sinh viên xem điểm của mình được,
+
+22
+00:01:05,480 --> 00:01:08,920
+yêu cầu xem điểm lớp khác bị từ chối, và sao lưu tiếp tục hoạt động.
+
+23
+00:01:09,840 --> 00:01:11,480
+Lần theo đường đi của một yêu cầu.
+
+24
+00:01:11,680 --> 00:01:15,680
+Từ trình duyệt đến điểm kết thúc kết nối bảo mật, dữ liệu được bảo vệ trên đường truyền.
+
+25
+00:01:15,880 --> 00:01:18,960
+Việc kiểm tra đúng máy chủ ở đầu kia là một phần của kết nối này.
+
+26
+00:01:19,160 --> 00:01:22,680
+Tại ứng dụng được phép xử lý điểm, dữ liệu có thể xuất hiện dưới dạng đọc được.
+
+27
+00:01:22,880 --> 00:01:25,400
+Quyền đọc bản ghi và cách quản lý nhật ký vẫn quan trọng.
+
+28
+00:01:25,600 --> 00:01:30,640
+Nhật ký cần đủ để biết ai làm gì và khi nào, đồng thời hạn chế ghi thừa điểm hoặc thông tin riêng tư.
+
+29
+00:01:30,840 --> 00:01:34,640
+Ở nơi lưu trữ, mã hóa có thể giảm rủi ro nếu bản sao thiết bị bị lộ.
+
+30
+00:01:34,840 --> 00:01:37,960
+Cần bảo vệ quyền sử dụng khóa và có cách khôi phục khóa phù hợp.
+
+31
+00:01:38,160 --> 00:01:43,280
+Nếu dịch vụ hợp lệ đọc được điểm nhưng cấp nhầm quyền xem, mã hóa ổ đĩa không tự sửa chính sách ấy.
+
+32
+00:01:44,200 --> 00:01:47,560
+Sau đợt nhập điểm, phòng đào tạo nghi một lô dữ liệu bị ghi sai.
+
+33
+00:01:47,760 --> 00:01:50,840
+Có bản sao, nhật ký thay đổi và bảng điểm đã duyệt lưu riêng.
+
+34
+00:01:51,040 --> 00:01:54,000
+Cách nào cung cấp bằng chứng tốt nhất trước khi cho sinh viên xem lại?
+
+35
+00:01:59,200 --> 00:01:59,680
+Chọn C.
+
+36
+00:01:59,880 --> 00:02:04,680
+Khôi phục vào vùng thử trước, xác định mốc phù hợp bằng nhật ký, đối chiếu bản ghi với bảng đã duyệt,
+
+37
+00:02:04,760 --> 00:02:07,280
+kiểm thử quyền đọc, rồi mới quyết định dùng bản ấy.
+
+38
+00:02:07,480 --> 00:02:09,640
+Việc giải mã thành công chỉ cho thấy có thể đọc.
+
+39
+00:02:09,840 --> 00:02:11,480
+Mở nhanh chỉ đo một phần sẵn sàng.
+
+40
+00:02:11,680 --> 00:02:13,400
+Cả hai chưa xác nhận điểm là đúng.

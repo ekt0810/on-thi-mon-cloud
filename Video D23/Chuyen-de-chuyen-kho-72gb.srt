@@ -1,0 +1,215 @@
+﻿1
+00:00:00,000 --> 00:00:02,400
+Thư viện chuyển kho ảnh bìa sách sang một nơi lưu mới.
+
+2
+00:00:02,600 --> 00:00:05,360
+Bản dữ liệu ở mốc bắt đầu có bảy mươi hai ghi ga bai.
+
+3
+00:00:05,560 --> 00:00:09,000
+Tốc độ nội dung hiệu dụng ổn định là tám mươi mê ga bít mỗi giây.
+
+4
+00:00:09,200 --> 00:00:12,640
+Trong bài dùng đơn vị thập phân: một ghi ga bai bằng một nghìn mê ga bai.
+
+5
+00:00:12,840 --> 00:00:15,000
+Đổi từ bít sang bai bằng cách chia cho tám.
+
+6
+00:00:15,200 --> 00:00:18,200
+Tám mươi mê ga bít mỗi giây thành mười mê ga bai mỗi giây.
+
+7
+00:00:18,400 --> 00:00:23,840
+Nhân sáu mươi giây, ta có sáu trăm mê ga bai mỗi phút, bằng không phẩy sáu ghi ga bai mỗi phút.
+
+8
+00:00:24,040 --> 00:00:26,040
+Mỗi giờ truyền được ba mươi sáu ghi ga bai.
+
+9
+00:00:26,240 --> 00:00:28,400
+Bảy mươi hai chia ba mươi sáu bằng hai giờ.
+
+10
+00:00:28,600 --> 00:00:30,480
+Đó là thời gian sao chép bản ban đầu.
+
+11
+00:00:30,680 --> 00:00:33,000
+Nếu dữ liệu nguồn tiếp tục đổi trong hai giờ này,
+
+12
+00:00:33,080 --> 00:00:36,760
+việc truyền xong bản ban đầu chưa bảo đảm rằng nơi mới đã bắt kịp mọi cập nhật.
+
+13
+00:00:37,680 --> 00:00:40,600
+Giả sử trong lúc chép bản ban đầu, trường vẫn cho sửa ảnh.
+
+14
+00:00:40,800 --> 00:00:44,160
+Các thay đổi cần chuyển thêm phát sinh đều sáu ghi ga bai mỗi giờ.
+
+15
+00:00:44,360 --> 00:00:47,640
+Trong mô hình bài tập, lượng này đã tính theo dữ liệu thực sự cần chuyển.
+
+16
+00:00:47,840 --> 00:00:51,000
+Hệ thống có cơ chế ghi nhận thay đổi đầy đủ và theo đúng thứ tự.
+
+17
+00:00:51,200 --> 00:00:56,120
+Sau một giờ, đã chuyển ba mươi sáu ghi ga bai của bản ban đầu và tích thêm sáu ghi ga bai thay đổi.
+
+18
+00:00:56,320 --> 00:01:02,000
+Sau hai giờ, bảy mươi hai ghi ga bai ban đầu đã chuyển xong, nhưng có mười hai ghi ga bai thay đổi đang chờ.
+
+19
+00:01:02,200 --> 00:01:03,840
+Nếu lúc này tạm ngừng ghi mới,
+
+20
+00:01:03,920 --> 00:01:08,360
+mười hai ghi ga bai cần hai mươi phút để truyền ở tốc độ không phẩy sáu ghi ga bai mỗi phút.
+
+21
+00:01:08,560 --> 00:01:11,800
+Giả sử đối chiếu và đổi nơi phục vụ cần thêm năm phút nối tiếp.
+
+22
+00:01:12,000 --> 00:01:16,000
+Cửa sổ ngừng ghi là hai mươi lăm phút, vượt mức trường chấp nhận là mười lăm phút.
+
+23
+00:01:16,920 --> 00:01:19,080
+Vẫn từ cuối giờ thứ hai, ta chưa ngừng ghi.
+
+24
+00:01:19,280 --> 00:01:23,960
+Đường truyền chuyển được ba mươi sáu ghi ga bai mỗi giờ, nhưng trong cùng giờ nguồn sinh thêm sáu.
+
+25
+00:01:24,160 --> 00:01:29,280
+Khi còn tồn đọng, phần tồn giảm ròng ba mươi ghi ga bai mỗi giờ, tức nửa ghi ga bai mỗi phút.
+
+26
+00:01:29,480 --> 00:01:32,280
+Chạy thêm mười hai phút, ta giảm sáu ghi ga bai tồn.
+
+27
+00:01:32,480 --> 00:01:33,760
+Từ mười hai còn sáu.
+
+28
+00:01:33,960 --> 00:01:35,280
+Đến đây trường ngừng ghi mới.
+
+29
+00:01:35,480 --> 00:01:40,680
+Khi ghi đã ngừng, để truyền sáu ghi ga bai còn lại phải dùng tốc độ truyền đầy đủ là không phẩy sáu mỗi phút,
+
+30
+00:01:40,760 --> 00:01:42,320
+vì không còn thay đổi mới chen vào.
+
+31
+00:01:42,520 --> 00:01:46,160
+Chặng cuối mất mười phút truyền và năm phút đối chiếu, tổng đúng mười lăm phút.
+
+32
+00:01:46,360 --> 00:01:49,080
+Phương án vừa chạm giới hạn theo đề và chưa có đệm thời gian.
+
+33
+00:01:49,280 --> 00:01:52,000
+Nếu cập nhật phát sinh nhanh bằng hoặc nhanh hơn năng lực truyền,
+
+34
+00:01:52,080 --> 00:01:55,600
+chỉ chờ thêm trong khi vẫn cho ghi sẽ không giảm được lượng tồn theo mô hình này.
+
+35
+00:01:56,520 --> 00:01:58,960
+Một đồng hồ đếm về không chỉ giải quyết phần thời gian.
+
+36
+00:01:59,160 --> 00:02:03,840
+Để cho người dùng đọc và ghi ở nơi mới, hệ thống phải biết đã áp dụng mọi thay đổi đến mốc chốt.
+
+37
+00:02:04,040 --> 00:02:08,280
+Trong ví dụ, ta chốt ghi ở nguồn cũ rồi đối chiếu dấu mốc cập nhật cuối cùng ở đích.
+
+38
+00:02:08,480 --> 00:02:12,120
+Tiếp đó, đối chiếu danh mục, phiên bản và nội dung theo tiêu chí đã đặt.
+
+39
+00:02:12,320 --> 00:02:15,600
+Kiểm thử một ảnh đã đổi và một ảnh đã bị xóa trong thời gian đồng bộ.
+
+40
+00:02:15,800 --> 00:02:19,640
+Chỉ đếm tổng số ảnh có thể bỏ sót trường hợp một ảnh thiếu nhưng lại có một ảnh thừa.
+
+41
+00:02:19,840 --> 00:02:22,920
+Cuối cùng thử đọc, ghi và quyền truy cập bằng danh tính kiểm thử.
+
+42
+00:02:23,120 --> 00:02:25,680
+Chỉ cho phép ghi tại nơi mới khi các điều kiện đã đạt.
+
+43
+00:02:25,880 --> 00:02:30,800
+Nếu kiểm tra thất bại trước khi bật ghi ở đích, tiếp tục dùng theo phương án quay lại nguồn đã chuẩn bị.
+
+44
+00:02:31,000 --> 00:02:34,440
+Nêu rõ mốc ghi giúp tránh hai nơi cùng nhận những bản cập nhật khác nhau.
+
+45
+00:02:35,360 --> 00:02:38,000
+Trong lần chuyển thử, lúc ngừng ghi còn chín ghi ga bai.
+
+46
+00:02:38,200 --> 00:02:40,840
+Tốc độ truyền vẫn là không phẩy sáu ghi ga bai mỗi phút.
+
+47
+00:02:41,040 --> 00:02:43,720
+Đối chiếu và đổi nơi phục vụ cần ba phút sau khi truyền.
+
+48
+00:02:43,920 --> 00:02:45,520
+Trường chỉ cho ngừng ghi mười lăm phút.
+
+49
+00:02:45,720 --> 00:02:46,840
+Kết luận nào đúng?
+
+50
+00:02:56,040 --> 00:02:56,480
+Chọn B.
+
+51
+00:02:56,680 --> 00:02:58,840
+Chín chia không phẩy sáu bằng mười lăm phút truyền.
+
+52
+00:02:59,040 --> 00:03:01,560
+Cộng ba phút ở cuối thành mười tám, vượt ba phút.
+
+53
+00:03:01,760 --> 00:03:06,200
+Nếu giữ nguyên những điều kiện khác, lượng tồn khi chốt chỉ được tối đa bảy phẩy hai ghi ga bai,
+
+54
+00:03:06,280 --> 00:03:08,720
+vì còn mười hai phút truyền trong ngân sách mười lăm phút.

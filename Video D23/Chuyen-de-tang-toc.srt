@@ -1,0 +1,219 @@
+﻿1
+00:00:00,000 --> 00:00:02,240
+Bạn có một giờ để xuất toàn bộ phiếu dự thi.
+
+2
+00:00:02,440 --> 00:00:04,280
+Chạy trên một lõi vừa hết sáu mươi phút.
+
+3
+00:00:04,480 --> 00:00:06,080
+Tổ vận hành mời bạn dùng bốn lõi.
+
+4
+00:00:06,280 --> 00:00:10,200
+Hãy ghi dự đoán của mình: mười lăm, hai mươi bốn, hay vẫn sáu mươi phút?
+
+5
+00:00:10,400 --> 00:00:13,520
+Dữ kiện cần nhìn đầu tiên là các bước phụ thuộc vào nhau như thế nào.
+
+6
+00:00:13,720 --> 00:00:15,880
+Bước đầu kiểm tra danh sách mất mười hai phút.
+
+7
+00:00:16,080 --> 00:00:19,520
+Giả sử bước ấy phải chạy tuần tự và phải hoàn tất trước khi xuất phiếu.
+
+8
+00:00:19,720 --> 00:00:22,960
+Bước sau kết xuất nhiều phiếu độc lập mất bốn mươi tám phút trên một lõi.
+
+9
+00:00:23,160 --> 00:00:26,280
+Vạch ngăn trên thanh thời gian đánh dấu lúc các phiếu có thể bắt đầu chạy.
+
+10
+00:00:26,480 --> 00:00:29,360
+Khi chuyển sang bốn lõi, chỉ phần kết xuất có thể chia đều.
+
+11
+00:00:29,560 --> 00:00:31,840
+Mười hai phút kiểm tra vẫn nằm nguyên ở đầu trục.
+
+12
+00:00:32,040 --> 00:00:37,640
+Ta đang xét cùng danh sách, cùng số phiếu, các lõi có tốc độ bằng nhau và lượt đầu tạm bỏ qua chi phí phối hợp.
+
+13
+00:00:38,560 --> 00:00:40,800
+Hãy đọc mỗi hàng như lịch làm việc của một lõi.
+
+14
+00:00:41,000 --> 00:00:43,560
+Trong mười hai phút đầu, lõi thứ nhất kiểm tra danh sách.
+
+15
+00:00:43,760 --> 00:00:46,760
+Các lõi còn lại chưa thể in phiếu vì chưa có đầu vào hợp lệ.
+
+16
+00:00:46,960 --> 00:00:49,680
+Đó là lý do các đoạn đầu của ba hàng bên dưới để trống.
+
+17
+00:00:49,880 --> 00:00:52,240
+Ở phút thứ mười hai, bốn lõi cùng nhận việc.
+
+18
+00:00:52,440 --> 00:00:56,280
+Chia đều bốn mươi tám phút công cho bốn lõi, mỗi lõi làm thêm mười hai phút.
+
+19
+00:00:56,480 --> 00:00:59,200
+Các đoạn nằm chồng theo chiều dọc vì chúng diễn ra cùng lúc.
+
+20
+00:00:59,400 --> 00:01:02,920
+Muốn biết cả lô hoàn tất khi nào, đọc điểm kết thúc xa nhất trên trục ngang.
+
+21
+00:01:03,120 --> 00:01:04,880
+Điểm ấy là phút hai mươi bốn.
+
+22
+00:01:05,080 --> 00:01:10,800
+Tăng tốc bằng thời gian trên một lõi chia thời gian trên bốn lõi: sáu mươi chia hai mươi bốn bằng hai phẩy năm lần.
+
+23
+00:01:11,000 --> 00:01:14,480
+Nếu ghi mười lăm phút, bạn vừa chia cả phần kiểm tra tuần tự cho bốn.
+
+24
+00:01:15,400 --> 00:01:17,560
+Giữ nguyên lô phiếu và bỏ qua chi phí phối hợp.
+
+25
+00:01:17,760 --> 00:01:21,560
+Với hai lõi, phần in còn hai mươi bốn phút, nên tổng là ba mươi sáu.
+
+26
+00:01:21,760 --> 00:01:24,040
+Với bốn lõi, ta đã tính tổng hai mươi bốn.
+
+27
+00:01:24,240 --> 00:01:27,320
+Khi tăng từ hai lên bốn lõi, tiết kiệm được mười hai phút.
+
+28
+00:01:27,520 --> 00:01:29,560
+Với tám lõi, phần in còn sáu phút.
+
+29
+00:01:29,760 --> 00:01:31,560
+Cộng mười hai phút tuần tự được mười tám.
+
+30
+00:01:31,760 --> 00:01:34,320
+Lần nhân đôi từ bốn lên tám chỉ tiết kiệm sáu phút.
+
+31
+00:01:34,520 --> 00:01:37,960
+Đếm số lõi tăng gấp đôi chưa cho biết thời gian đầu cuối sẽ giảm bao nhiêu.
+
+32
+00:01:38,160 --> 00:01:42,080
+Ngay cả khi phần in tiến sát không phút, cả lô vẫn cần mười hai phút kiểm tra.
+
+33
+00:01:42,280 --> 00:01:46,160
+Trong mô hình lý tưởng, giới hạn tăng tốc là sáu mươi chia mười hai, bằng năm lần.
+
+34
+00:01:46,360 --> 00:01:49,480
+Với hữu hạn lõi và phần in dương, ta ở dưới giới hạn ấy.
+
+35
+00:01:49,680 --> 00:01:52,960
+Đó là ý nghĩa của định luật Amdahl cho một bài toán có kích thước cố định.
+
+36
+00:01:53,880 --> 00:01:56,600
+Bây giờ phần chia việc và thu kết quả có thời gian riêng.
+
+37
+00:01:56,800 --> 00:02:00,360
+Phép đo trong ví dụ cho thấy dùng bốn lõi tốn thêm một phút phối hợp nối tiếp.
+
+38
+00:02:00,560 --> 00:02:03,240
+Tổng thời gian đoán theo mô hình là mười hai phút kiểm tra,
+
+39
+00:02:03,320 --> 00:02:05,960
+mười hai phút in và một phút phối hợp: hai mươi lăm phút.
+
+40
+00:02:06,160 --> 00:02:09,520
+Ở tám lõi, giả sử chi phí phối hợp đo được tăng lên tám phút.
+
+41
+00:02:09,720 --> 00:02:12,520
+Cộng mười hai phút kiểm tra, sáu phút in và tám phút phối hợp.
+
+42
+00:02:12,720 --> 00:02:14,160
+Tổng là hai mươi sáu phút.
+
+43
+00:02:14,360 --> 00:02:17,520
+Dù phần in nhanh hơn sáu phút, phần phối hợp lại tăng bảy phút.
+
+44
+00:02:17,720 --> 00:02:21,880
+Nếu mục tiêu là hoàn tất đúng một lô sớm nhất trong hai cấu hình đã cho, chọn bốn lõi.
+
+45
+00:02:22,080 --> 00:02:24,000
+Đây là kết luận theo số đo của lô này.
+
+46
+00:02:24,200 --> 00:02:27,760
+Nếu mục tiêu đổi thành số lô hoàn thành mỗi giờ, phải đo thông lượng với nhiều lô,
+
+47
+00:02:27,840 --> 00:02:31,200
+vì một lô riêng lẻ và nhiều lô chạy xen kẽ là hai phép thử khác nhau.
+
+48
+00:02:32,120 --> 00:02:35,600
+Lô khác có tám phút tuần tự và ba mươi hai phút công có thể chia đều.
+
+49
+00:02:35,800 --> 00:02:38,040
+Dùng bốn lõi tốn thêm hai phút phối hợp nối tiếp.
+
+50
+00:02:38,240 --> 00:02:40,040
+Tổng thời gian của một lô là bao nhiêu?
+
+51
+00:02:40,240 --> 00:02:41,680
+Hãy tính trước khi xem lời giải.
+
+52
+00:02:50,880 --> 00:02:52,480
+Đáp án B, mười tám phút.
+
+53
+00:02:52,680 --> 00:02:57,320
+Giữ nguyên tám phút tuần tự, lấy ba mươi hai chia bốn được tám phút in, rồi cộng hai phút phối hợp.
+
+54
+00:02:57,520 --> 00:03:01,520
+Nếu ra mười phút, bạn đã chia cả bốn mươi phút cho bốn và bỏ chi phí phối hợp.
+
+55
+00:03:01,720 --> 00:03:05,320
+Nếu ra mười sáu, bạn đã tách đúng hai phần nhưng còn thiếu hai phút cuối.

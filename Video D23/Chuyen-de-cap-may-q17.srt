@@ -1,0 +1,227 @@
+﻿1
+00:00:00,000 --> 00:00:02,760
+Trước giờ thực hành, An xin một máy ảo qua cổng của khoa.
+
+2
+00:00:02,960 --> 00:00:06,280
+Màn hình trả về mã yêu cầu Q mười bảy và trạng thái đã tiếp nhận.
+
+3
+00:00:06,480 --> 00:00:09,360
+Bạn của An liền mở địa chỉ dịch vụ nhưng chưa truy cập được.
+
+4
+00:00:09,560 --> 00:00:11,840
+Hai kết quả này có mâu thuẫn với nhau không?
+
+5
+00:00:12,040 --> 00:00:12,960
+Tách hai đường đi.
+
+6
+00:00:13,160 --> 00:00:15,720
+An yêu cầu bộ quản lý tạo máy với cấu hình đã chọn.
+
+7
+00:00:15,920 --> 00:00:16,880
+Đó là luồng điều khiển.
+
+8
+00:00:17,080 --> 00:00:20,960
+Mã Q mười bảy giúp An tra trạng thái của thao tác tạo máy trong hệ thống giả định.
+
+9
+00:00:21,160 --> 00:00:25,280
+Sau khi cấp máy, sinh viên còn phải kết nối tới ứng dụng và lấy được nội dung thực hành.
+
+10
+00:00:25,480 --> 00:00:27,120
+Đó là công việc trên luồng dữ liệu.
+
+11
+00:00:27,320 --> 00:00:29,120
+Mã tiếp nhận giúp theo dõi bước đầu,
+
+12
+00:00:29,200 --> 00:00:32,920
+còn một yêu cầu đọc thành công trên ứng dụng mới kiểm tra được đường đi của người học.
+
+13
+00:00:33,840 --> 00:00:39,720
+Trong ví dụ này, hạn mức của khoa là tám lõi ảo và mười sáu đơn vị bộ nhớ, mỗi đơn vị là một ghi bi bai.
+
+14
+00:00:39,920 --> 00:00:42,480
+Khoa đang dùng năm lõi và mười một đơn vị bộ nhớ.
+
+15
+00:00:42,680 --> 00:00:44,640
+An xin thêm hai lõi và bốn đơn vị.
+
+16
+00:00:44,840 --> 00:00:48,240
+Hãy so theo từng hàng, vì hai loại tài nguyên không thay thế cho nhau.
+
+17
+00:00:48,440 --> 00:00:51,840
+Đối với lõi ảo, năm cộng hai bằng bảy, nhỏ hơn hoặc bằng tám.
+
+18
+00:00:52,040 --> 00:00:56,080
+Đối với bộ nhớ, mười một cộng bốn bằng mười lăm, nhỏ hơn hoặc bằng mười sáu.
+
+19
+00:00:56,280 --> 00:01:00,000
+Nếu yêu cầu được cấp, khoa còn một lõi và một đơn vị bộ nhớ trong hạn mức.
+
+20
+00:01:00,200 --> 00:01:03,520
+Kết quả chỉ trả lời câu hỏi khoa có được phép dùng đến mức đó không.
+
+21
+00:01:03,720 --> 00:01:06,200
+Hạn mức là quy tắc kế toán trong tình huống giả định.
+
+22
+00:01:06,400 --> 00:01:10,280
+Muốn biết máy sẽ đặt ở đâu, phải xem lượng tài nguyên có thể cấp trên từng máy chủ.
+
+23
+00:01:11,200 --> 00:01:12,400
+Theo dõi hai máy chủ.
+
+24
+00:01:12,600 --> 00:01:15,120
+Máy H một còn bốn lõi và hai đơn vị bộ nhớ.
+
+25
+00:01:15,320 --> 00:01:17,920
+Máy H hai còn một lõi và tám đơn vị bộ nhớ.
+
+26
+00:01:18,120 --> 00:01:21,560
+Mỗi máy ảo phải nằm trọn trên một máy chủ và lớp quản lý không cấp vượt.
+
+27
+00:01:21,760 --> 00:01:25,120
+Hãy thử đặt yêu cầu hai lõi, bốn đơn vị bộ nhớ vào từng hàng.
+
+28
+00:01:25,320 --> 00:01:27,680
+H một đủ lõi nhưng thiếu hai đơn vị bộ nhớ.
+
+29
+00:01:27,880 --> 00:01:29,760
+H hai đủ bộ nhớ nhưng thiếu một lõi.
+
+30
+00:01:29,960 --> 00:01:33,800
+Cộng toàn cụm thành năm lõi và mười đơn vị bộ nhớ rồi kết luận đủ sẽ sai,
+
+31
+00:01:33,880 --> 00:01:36,080
+vì không có một hàng nào cùng đạt cả hai điều kiện.
+
+32
+00:01:36,280 --> 00:01:39,360
+Giả sử một tác vụ trên H hai kết thúc, trả lại một lõi.
+
+33
+00:01:39,560 --> 00:01:42,280
+H hai bây giờ còn hai lõi và tám đơn vị bộ nhớ.
+
+34
+00:01:42,480 --> 00:01:44,080
+Đặt được máy của An lên H hai.
+
+35
+00:01:44,280 --> 00:01:47,920
+Sau khi trừ yêu cầu, H hai còn không lõi rảnh và bốn đơn vị bộ nhớ.
+
+36
+00:01:48,120 --> 00:01:51,400
+Phép tính trên hạn mức khoa và phép tính trên host trả lời hai câu hỏi riêng.
+
+37
+00:01:52,320 --> 00:01:54,000
+Nhật ký của Q mười bảy có bốn mốc.
+
+38
+00:01:54,200 --> 00:01:56,120
+Tám giờ đúng, cổng tiếp nhận yêu cầu.
+
+39
+00:01:56,320 --> 00:02:00,240
+Tám giờ hai phút, bộ quản lý xác nhận đã chọn được H hai sau khi tài nguyên thay đổi.
+
+40
+00:02:00,440 --> 00:02:01,600
+Đó là hai mốc khác nhau.
+
+41
+00:02:01,800 --> 00:02:03,720
+Tám giờ ba phút, máy ảo đã khởi động.
+
+42
+00:02:03,920 --> 00:02:08,560
+Tám giờ năm phút, tài khoản sinh viên thử mới mở được trang thực hành và đọc đúng bộ dữ liệu mẫu.
+
+43
+00:02:08,760 --> 00:02:11,080
+Theo điều kiện của lớp, đây mới là mốc sẵn sàng.
+
+44
+00:02:11,280 --> 00:02:13,720
+Từ lúc nộp yêu cầu tới lúc học được là năm phút.
+
+45
+00:02:13,920 --> 00:02:16,480
+Hai phút đầu thuộc giai đoạn chờ tới khi có vị trí đặt,
+
+46
+00:02:16,560 --> 00:02:20,280
+còn hai phút sau khi khởi động dành cho việc đưa ứng dụng đến trạng thái sẵn sàng.
+
+47
+00:02:20,480 --> 00:02:23,560
+Nếu sinh viên báo chậm, hãy hỏi đang đo đoạn nào của hành trình.
+
+48
+00:02:24,480 --> 00:02:26,000
+Hạn mức cho phép yêu cầu này.
+
+49
+00:02:26,200 --> 00:02:28,800
+Một máy ảo cần ba lõi và bốn đơn vị bộ nhớ.
+
+50
+00:02:29,000 --> 00:02:31,360
+H một còn ba lõi và ba đơn vị bộ nhớ.
+
+51
+00:02:31,560 --> 00:02:34,040
+H hai còn hai lõi và tám đơn vị bộ nhớ.
+
+52
+00:02:34,240 --> 00:02:36,480
+Máy ảo phải nằm trên một host, không cấp vượt.
+
+53
+00:02:36,680 --> 00:02:38,320
+Chọn thay đổi đủ để đặt được máy.
+
+54
+00:02:47,520 --> 00:02:47,960
+Chọn B.
+
+55
+00:02:48,160 --> 00:02:53,080
+Trả thêm một lõi cho H hai sẽ đưa nó lên ba lõi và tám đơn vị bộ nhớ, đủ cả hai điều kiện.
+
+56
+00:02:53,280 --> 00:02:55,520
+Chỉ nâng hạn mức của khoa không thay tài nguyên host.
+
+57
+00:02:55,720 --> 00:02:59,120
+Thêm một lõi cho H một cũng chưa xử lý được phần bộ nhớ còn thiếu.

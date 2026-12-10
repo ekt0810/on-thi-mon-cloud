@@ -1,0 +1,1136 @@
+[
+ {
+  "scene": 0,
+  "step": 0,
+  "first": true,
+  "start": 0,
+  "end": 74,
+  "subtitle": "Tám giờ tối, cổng nộp bài của trường vẫn chạy tốt.",
+  "speech_end": 69
+ },
+ {
+  "scene": 0,
+  "step": 0,
+  "first": false,
+  "start": 74,
+  "end": 140,
+  "subtitle": "Gần chín giờ, nhiều sinh viên cùng gửi ảnh lên.",
+  "speech_end": 135
+ },
+ {
+  "scene": 0,
+  "step": 0,
+  "first": false,
+  "start": 140,
+  "end": 202,
+  "subtitle": "Màn hình cứ quay, dù ổ đĩa vẫn còn trống.",
+  "speech_end": 197
+ },
+ {
+  "scene": 0,
+  "step": 1,
+  "first": true,
+  "start": 202,
+  "end": 309,
+  "subtitle": "Giả sử một máy xử lý được mười bài mỗi phút, còn hai mươi bài mới đến mỗi phút.",
+  "speech_end": 304
+ },
+ {
+  "scene": 0,
+  "step": 1,
+  "first": false,
+  "start": 309,
+  "end": 355,
+  "subtitle": "Sau một phút, có thêm mười bài chờ.",
+  "speech_end": 350
+ },
+ {
+  "scene": 0,
+  "step": 2,
+  "first": true,
+  "start": 355,
+  "end": 415,
+  "subtitle": "Thêm dung lượng đĩa có giúp xử lý nhanh hơn không?",
+  "speech_end": 410
+ },
+ {
+  "scene": 0,
+  "step": 2,
+  "first": false,
+  "start": 415,
+  "end": 520,
+  "subtitle": "Hãy theo một bài nộp từ lúc gửi đến lúc giảng viên mở được ảnh, rồi tự trả lời.",
+  "speech_end": 515
+ },
+ {
+  "scene": 0,
+  "step": 2,
+  "start": 520,
+  "end": 538,
+  "subtitle": ""
+ },
+ {
+  "scene": 1,
+  "step": 0,
+  "first": true,
+  "start": 538,
+  "end": 593,
+  "subtitle": "Trường có thể mua đủ máy cho giờ cao điểm.",
+  "speech_end": 588
+ },
+ {
+  "scene": 1,
+  "step": 0,
+  "first": false,
+  "start": 593,
+  "end": 665,
+  "subtitle": "Nhưng những máy đó sẽ nhàn rỗi trong phần lớn thời gian.",
+  "speech_end": 660
+ },
+ {
+  "scene": 1,
+  "step": 1,
+  "first": true,
+  "start": 665,
+  "end": 742,
+  "subtitle": "Với đám mây, nhóm vận hành yêu cầu thêm tài nguyên qua mạng.",
+  "speech_end": 737
+ },
+ {
+  "scene": 1,
+  "step": 1,
+  "first": false,
+  "start": 742,
+  "end": 808,
+  "subtitle": "Nhà cung cấp cấp phát từ một vùng tài nguyên dùng chung.",
+  "speech_end": 803
+ },
+ {
+  "scene": 1,
+  "step": 1,
+  "first": false,
+  "start": 808,
+  "end": 876,
+  "subtitle": "Khả năng điều chỉnh theo nhu cầu gọi là tính co giãn.",
+  "speech_end": 871
+ },
+ {
+  "scene": 1,
+  "step": 2,
+  "first": true,
+  "start": 876,
+  "end": 929,
+  "subtitle": "Hết hạn nộp, trường thu hồi máy dư.",
+  "speech_end": 924
+ },
+ {
+  "scene": 1,
+  "step": 2,
+  "first": false,
+  "start": 929,
+  "end": 988,
+  "subtitle": "Việc đo mức sử dụng giúp theo dõi chi phí.",
+  "speech_end": 983
+ },
+ {
+  "scene": 1,
+  "step": 2,
+  "first": false,
+  "start": 988,
+  "end": 1064,
+  "subtitle": "Còn tốc độ xử lý có tăng hay không phụ thuộc chỗ đang gây nghẽn.",
+  "speech_end": 1059
+ },
+ {
+  "scene": 1,
+  "step": 2,
+  "start": 1064,
+  "end": 1082,
+  "subtitle": ""
+ },
+ {
+  "scene": 2,
+  "step": 0,
+  "first": true,
+  "start": 1082,
+  "end": 1185,
+  "subtitle": "Nếu thuê máy ảo, trường tự cập nhật hệ điều hành và triển khai ứng dụng nộp bài.",
+  "speech_end": 1180
+ },
+ {
+  "scene": 2,
+  "step": 0,
+  "first": false,
+  "start": 1185,
+  "end": 1248,
+  "subtitle": "Nhà cung cấp quản lý phần cứng và lớp ảo hóa.",
+  "speech_end": 1243
+ },
+ {
+  "scene": 2,
+  "step": 0,
+  "first": false,
+  "start": 1248,
+  "end": 1309,
+  "subtitle": "Đây là hạ tầng dưới dạng dịch vụ, hay IaaS.",
+  "speech_end": 1304
+ },
+ {
+  "scene": 2,
+  "step": 1,
+  "first": true,
+  "start": 1309,
+  "end": 1424,
+  "subtitle": "Nếu trường chỉ đưa mã nguồn lên một nền tảng đã lo hệ điều hành và môi trường chạy, đó là PaaS.",
+  "speech_end": 1419
+ },
+ {
+  "scene": 2,
+  "step": 1,
+  "first": false,
+  "start": 1424,
+  "end": 1500,
+  "subtitle": "Nhóm phát triển vẫn chịu trách nhiệm về mã và dữ liệu của mình.",
+  "speech_end": 1495
+ },
+ {
+  "scene": 2,
+  "step": 2,
+  "first": true,
+  "start": 1500,
+  "end": 1573,
+  "subtitle": "Nếu dùng một phần mềm nộp bài hoàn chỉnh, đó là SaaS.",
+  "speech_end": 1568
+ },
+ {
+  "scene": 2,
+  "step": 2,
+  "first": false,
+  "start": 1573,
+  "end": 1638,
+  "subtitle": "Trường vẫn phải cấu hình tài khoản và quyền xem bài.",
+  "speech_end": 1633
+ },
+ {
+  "scene": 2,
+  "step": 2,
+  "first": false,
+  "start": 1638,
+  "end": 1718,
+  "subtitle": "Khi gặp câu hỏi tình huống, hãy chỉ ra ai quản lý từng lớp.",
+  "speech_end": 1713
+ },
+ {
+  "scene": 2,
+  "step": 2,
+  "start": 1718,
+  "end": 1736,
+  "subtitle": ""
+ },
+ {
+  "scene": 3,
+  "step": 0,
+  "first": true,
+  "start": 1736,
+  "end": 1796,
+  "subtitle": "Mô hình dịch vụ trả lời ai quản lý lớp nào.",
+  "speech_end": 1791
+ },
+ {
+  "scene": 3,
+  "step": 0,
+  "first": false,
+  "start": 1796,
+  "end": 1883,
+  "subtitle": "Mô hình triển khai trả lời hạ tầng phục vụ ai và được tổ chức ra sao.",
+  "speech_end": 1878
+ },
+ {
+  "scene": 3,
+  "step": 0,
+  "first": false,
+  "start": 1883,
+  "end": 1938,
+  "subtitle": "Đám mây công cộng có thể phục vụ nhiều trường.",
+  "speech_end": 1933
+ },
+ {
+  "scene": 3,
+  "step": 1,
+  "first": true,
+  "start": 1938,
+  "end": 1987,
+  "subtitle": "Đám mây riêng dành riêng cho một tổ chức.",
+  "speech_end": 1982
+ },
+ {
+  "scene": 3,
+  "step": 1,
+  "first": false,
+  "start": 1987,
+  "end": 2055,
+  "subtitle": "Trường có thể tự vận hành hoặc thuê đơn vị khác vận hành.",
+  "speech_end": 2050
+ },
+ {
+  "scene": 3,
+  "step": 2,
+  "first": true,
+  "start": 2055,
+  "end": 2190,
+  "subtitle": "Nếu trường liên kết đám mây riêng với đám mây công cộng để trao đổi dữ liệu hoặc chuyển tải, đó là mô hình lai.",
+  "speech_end": 2185
+ },
+ {
+  "scene": 3,
+  "step": 3,
+  "first": true,
+  "start": 2190,
+  "end": 2318,
+  "subtitle": "Nếu một số trường dùng chung hạ tầng cho các yêu cầu chung của khối nghiên cứu, đó có thể là đám mây cộng đồng.",
+  "speech_end": 2313
+ },
+ {
+  "scene": 3,
+  "step": 3,
+  "start": 2318,
+  "end": 2336,
+  "subtitle": ""
+ },
+ {
+  "scene": 4,
+  "step": 0,
+  "first": true,
+  "start": 2336,
+  "end": 2358,
+  "subtitle": "Kiểm tra nhanh.",
+  "speech_end": 2353
+ },
+ {
+  "scene": 4,
+  "step": 0,
+  "first": false,
+  "start": 2358,
+  "end": 2467,
+  "subtitle": "Trường tự viết mã nộp bài, còn nhà cung cấp vá hệ điều hành và quản lý môi trường chạy.",
+  "speech_end": 2462
+ },
+ {
+  "scene": 4,
+  "step": 0,
+  "first": false,
+  "start": 2467,
+  "end": 2500,
+  "subtitle": "Bạn chọn mô hình nào?",
+  "speech_end": 2495
+ },
+ {
+  "scene": 4,
+  "step": 0,
+  "start": 2500,
+  "end": 2625,
+  "quiz_pause": true,
+  "subtitle": ""
+ },
+ {
+  "scene": 4,
+  "step": 1,
+  "first": true,
+  "start": 2625,
+  "end": 2651,
+  "subtitle": "Đáp án là PaaS.",
+  "speech_end": 2646
+ },
+ {
+  "scene": 4,
+  "step": 1,
+  "first": false,
+  "start": 2651,
+  "end": 2780,
+  "subtitle": "Dấu hiệu quyết định là trường triển khai ứng dụng của mình, còn nền tảng bên dưới do nhà cung cấp quản lý.",
+  "speech_end": 2775
+ },
+ {
+  "scene": 4,
+  "step": 1,
+  "start": 2780,
+  "end": 2798,
+  "subtitle": ""
+ },
+ {
+  "scene": 5,
+  "step": 0,
+  "first": true,
+  "start": 2798,
+  "end": 2843,
+  "subtitle": "Giả sử phải tạo ảnh xem trước.",
+  "speech_end": 2838
+ },
+ {
+  "scene": 5,
+  "step": 0,
+  "first": false,
+  "start": 2843,
+  "end": 2947,
+  "subtitle": "Một phép xử lý ảnh có thể chia thành các phần độc lập, chạy đồng thời trên nhiều lõi.",
+  "speech_end": 2942
+ },
+ {
+  "scene": 5,
+  "step": 0,
+  "first": false,
+  "start": 2947,
+  "end": 2994,
+  "subtitle": "Đó là một cách tính toán song song.",
+  "speech_end": 2989
+ },
+ {
+  "scene": 5,
+  "step": 1,
+  "first": true,
+  "start": 2994,
+  "end": 3035,
+  "subtitle": "Bây giờ có nhiều bài nộp độc lập.",
+  "speech_end": 3030
+ },
+ {
+  "scene": 5,
+  "step": 1,
+  "first": false,
+  "start": 3035,
+  "end": 3090,
+  "subtitle": "Ta phân công các bài cho nhiều máy nối qua mạng.",
+  "speech_end": 3085
+ },
+ {
+  "scene": 5,
+  "step": 1,
+  "first": false,
+  "start": 3090,
+  "end": 3183,
+  "subtitle": "Đó là một hệ thống phân tán, và các máy cũng có thể xử lý song song.",
+  "speech_end": 3178
+ },
+ {
+  "scene": 5,
+  "step": 2,
+  "first": true,
+  "start": 3183,
+  "end": 3267,
+  "subtitle": "Nếu một máy hỏng, ta cần biết bài nào còn dang dở để giao lại.",
+  "speech_end": 3262
+ },
+ {
+  "scene": 5,
+  "step": 2,
+  "first": false,
+  "start": 3267,
+  "end": 3374,
+  "subtitle": "Phân tán mở rộng năng lực nhưng phát sinh chi phí truyền tin, phối hợp và xử lý lỗi.",
+  "speech_end": 3369
+ },
+ {
+  "scene": 5,
+  "step": 2,
+  "start": 3374,
+  "end": 3392,
+  "subtitle": ""
+ },
+ {
+  "scene": 6,
+  "step": 0,
+  "first": true,
+  "start": 3392,
+  "end": 3536,
+  "subtitle": "Trên cùng một máy chủ vật lý, lớp giám sát máy ảo, còn gọi là hypervisor, phân chia bộ xử lý,",
+  "speech_end": 3534
+ },
+ {
+  "scene": 6,
+  "step": 0,
+  "first": false,
+  "start": 3536,
+  "end": 3586,
+  "subtitle": "bộ nhớ và thiết bị cho các máy ảo.",
+  "speech_end": 3581
+ },
+ {
+  "scene": 6,
+  "step": 1,
+  "first": true,
+  "start": 3586,
+  "end": 3654,
+  "subtitle": "Mỗi máy ảo có hệ điều hành khách và ứng dụng riêng.",
+  "speech_end": 3649
+ },
+ {
+  "scene": 6,
+  "step": 1,
+  "first": false,
+  "start": 3654,
+  "end": 3769,
+  "subtitle": "Hỏng một ứng dụng trong máy ảo thứ nhất thường không làm ứng dụng ở máy ảo thứ hai dừng theo.",
+  "speech_end": 3764
+ },
+ {
+  "scene": 6,
+  "step": 2,
+  "first": true,
+  "start": 3769,
+  "end": 3822,
+  "subtitle": "Loại một chạy trực tiếp trên phần cứng.",
+  "speech_end": 3817
+ },
+ {
+  "scene": 6,
+  "step": 2,
+  "first": false,
+  "start": 3822,
+  "end": 3881,
+  "subtitle": "Loại hai chạy trên một hệ điều hành chủ.",
+  "speech_end": 3876
+ },
+ {
+  "scene": 6,
+  "step": 2,
+  "first": false,
+  "start": 3881,
+  "end": 3988,
+  "subtitle": "Khi vẽ sơ đồ, hãy tìm xem có hệ điều hành chủ nằm dưới lớp giám sát hay không.",
+  "speech_end": 3983
+ },
+ {
+  "scene": 6,
+  "step": 3,
+  "first": true,
+  "start": 3988,
+  "end": 4050,
+  "subtitle": "Cả hai máy ảo vẫn phụ thuộc vào cùng phần cứng.",
+  "speech_end": 4045
+ },
+ {
+  "scene": 6,
+  "step": 3,
+  "first": false,
+  "start": 4050,
+  "end": 4167,
+  "subtitle": "Nếu máy vật lý mất điện thì cả hai cùng ngừng, trừ khi hệ thống đã có cơ chế chuyển sang máy khác.",
+  "speech_end": 4162
+ },
+ {
+  "scene": 6,
+  "step": 3,
+  "start": 4167,
+  "end": 4185,
+  "subtitle": ""
+ },
+ {
+  "scene": 7,
+  "step": 0,
+  "first": true,
+  "start": 4185,
+  "end": 4215,
+  "subtitle": "Trở lại cổng nộp bài.",
+  "speech_end": 4210
+ },
+ {
+  "scene": 7,
+  "step": 0,
+  "first": false,
+  "start": 4215,
+  "end": 4285,
+  "subtitle": "Hai mươi bài đến mỗi phút, một máy xử lý được mười.",
+  "speech_end": 4280
+ },
+ {
+  "scene": 7,
+  "step": 0,
+  "first": false,
+  "start": 4285,
+  "end": 4375,
+  "subtitle": "Nếu các bài độc lập, bộ cân bằng tải có thể chia yêu cầu sang hai máy.",
+  "speech_end": 4370
+ },
+ {
+  "scene": 7,
+  "step": 1,
+  "first": true,
+  "start": 4375,
+  "end": 4468,
+  "subtitle": "Trong mô hình đơn giản này, hai máy có tổng công suất hai mươi bài mỗi phút.",
+  "speech_end": 4463
+ },
+ {
+  "scene": 7,
+  "step": 1,
+  "first": false,
+  "start": 4468,
+  "end": 4496,
+  "subtitle": "Hàng chờ ngừng tăng.",
+  "speech_end": 4491
+ },
+ {
+  "scene": 7,
+  "step": 1,
+  "first": false,
+  "start": 4496,
+  "end": 4590,
+  "subtitle": "Muốn xử lý cả phần tồn đọng, công suất phải cao hơn lượng bài mới đến.",
+  "speech_end": 4585
+ },
+ {
+  "scene": 7,
+  "step": 2,
+  "first": true,
+  "start": 4590,
+  "end": 4703,
+  "subtitle": "Nếu cả hai máy cùng chờ một ổ lưu trữ chậm, thêm máy xử lý chưa chắc có ích.",
+  "speech_end": 4698
+ },
+ {
+  "scene": 7,
+  "step": 2,
+  "first": false,
+  "start": 4703,
+  "end": 4772,
+  "subtitle": "Hãy đo thời gian chờ ở từng bước trước khi quyết định mở rộng.",
+  "speech_end": 4767
+ },
+ {
+  "scene": 7,
+  "step": 2,
+  "start": 4772,
+  "end": 4790,
+  "subtitle": ""
+ },
+ {
+  "scene": 8,
+  "step": 0,
+  "first": true,
+  "start": 4790,
+  "end": 4866,
+  "subtitle": "Hai bản ứng dụng chạy trong hai máy ảo trên cùng máy chủ.",
+  "speech_end": 4861
+ },
+ {
+  "scene": 8,
+  "step": 0,
+  "first": false,
+  "start": 4866,
+  "end": 4980,
+  "subtitle": "Nếu toàn bộ máy chủ mất điện, cấu hình này tự nó có duy trì dịch vụ được không?",
+  "speech_end": 4975
+ },
+ {
+  "scene": 8,
+  "step": 0,
+  "start": 4980,
+  "end": 5105,
+  "quiz_pause": true,
+  "subtitle": ""
+ },
+ {
+  "scene": 8,
+  "step": 1,
+  "first": true,
+  "start": 5105,
+  "end": 5135,
+  "subtitle": "Chọn đáp án thứ ba.",
+  "speech_end": 5130
+ },
+ {
+  "scene": 8,
+  "step": 1,
+  "first": false,
+  "start": 5135,
+  "end": 5191,
+  "subtitle": "Máy chủ vật lý là điểm lỗi chung.",
+  "speech_end": 5186
+ },
+ {
+  "scene": 8,
+  "step": 1,
+  "first": false,
+  "start": 5191,
+  "end": 5335,
+  "subtitle": "Muốn chịu được lỗi đó, cần đặt bản dự phòng trên máy chủ khác và có cách chuyển lưu lượng khi xảy ra sự cố.",
+  "speech_end": 5330
+ },
+ {
+  "scene": 8,
+  "step": 1,
+  "start": 5335,
+  "end": 5353,
+  "subtitle": ""
+ },
+ {
+  "scene": 9,
+  "step": 0,
+  "first": true,
+  "start": 5353,
+  "end": 5423,
+  "subtitle": "Khi sinh viên bấm nộp, trình duyệt gửi yêu cầu qua mạng.",
+  "speech_end": 5418
+ },
+ {
+  "scene": 9,
+  "step": 0,
+  "first": false,
+  "start": 5423,
+  "end": 5511,
+  "subtitle": "Nó có thể đến ứng dụng rất nhanh nhưng vẫn phải chờ dữ liệu được ghi.",
+  "speech_end": 5506
+ },
+ {
+  "scene": 9,
+  "step": 1,
+  "first": true,
+  "start": 5511,
+  "end": 5639,
+  "subtitle": "Ứng dụng kiểm tra người gửi có quyền nộp cho môn này hay không, rồi chuyển nội dung đến nơi lưu trữ.",
+  "speech_end": 5634
+ },
+ {
+  "scene": 9,
+  "step": 2,
+  "first": true,
+  "start": 5639,
+  "end": 5739,
+  "subtitle": "Chỉ nên báo nộp thành công sau khi việc lưu bài và ghi nhận kết quả đã hoàn tất.",
+  "speech_end": 5734
+ },
+ {
+  "scene": 9,
+  "step": 2,
+  "first": false,
+  "start": 5739,
+  "end": 5842,
+  "subtitle": "Nếu chẩn đoán lỗi, hãy phân biệt không đến được ứng dụng với đến được nhưng ghi thất bại.",
+  "speech_end": 5837
+ },
+ {
+  "scene": 9,
+  "step": 2,
+  "start": 5842,
+  "end": 5860,
+  "subtitle": ""
+ },
+ {
+  "scene": 10,
+  "step": 0,
+  "first": true,
+  "start": 5860,
+  "end": 5963,
+  "subtitle": "Nếu hệ điều hành cần một ổ đĩa để đọc ghi từng khối, ta dùng lưu trữ khối.",
+  "speech_end": 5958
+ },
+ {
+  "scene": 10,
+  "step": 0,
+  "first": false,
+  "start": 5963,
+  "end": 6063,
+  "subtitle": "Trong bài AWS, EBS là ví dụ ổ đĩa ảo gắn cho máy tính.",
+  "speech_end": 6058
+ },
+ {
+  "scene": 10,
+  "step": 1,
+  "first": true,
+  "start": 6063,
+  "end": 6180,
+  "subtitle": "Nếu nhiều ứng dụng cần mở tệp theo cùng cây thư mục, hệ thống tệp dùng chung phù hợp hơn.",
+  "speech_end": 6175
+ },
+ {
+  "scene": 10,
+  "step": 1,
+  "first": false,
+  "start": 6180,
+  "end": 6262,
+  "subtitle": "Lúc này cần xét quyền trên thư mục và cách phối hợp khi cùng ghi.",
+  "speech_end": 6257
+ },
+ {
+  "scene": 10,
+  "step": 2,
+  "first": true,
+  "start": 6262,
+  "end": 6367,
+  "subtitle": "Nếu mỗi ảnh được ghi và lấy lại nguyên đối tượng qua một khóa, ta có thể dùng S3.",
+  "speech_end": 6362
+ },
+ {
+  "scene": 10,
+  "step": 2,
+  "first": false,
+  "start": 6367,
+  "end": 6428,
+  "subtitle": "Ứng dụng giữ khóa ảnh cùng bản ghi nộp bài.",
+  "speech_end": 6423
+ },
+ {
+  "scene": 10,
+  "step": 2,
+  "first": false,
+  "start": 6428,
+  "end": 6515,
+  "subtitle": "Đường dẫn nhìn như thư mục chưa đủ để kết luận đó là hệ thống tệp.",
+  "speech_end": 6510
+ },
+ {
+  "scene": 10,
+  "step": 2,
+  "start": 6515,
+  "end": 6533,
+  "subtitle": ""
+ },
+ {
+  "scene": 11,
+  "step": 0,
+  "first": true,
+  "start": 6533,
+  "end": 6655,
+  "subtitle": "Một ứng dụng cũ trên hai máy cần mở cùng tệp theo đường dẫn và dùng các thao tác của hệ thống tệp.",
+  "speech_end": 6650
+ },
+ {
+  "scene": 11,
+  "step": 0,
+  "first": false,
+  "start": 6655,
+  "end": 6687,
+  "subtitle": "Bạn chọn phương án nào?",
+  "speech_end": 6682
+ },
+ {
+  "scene": 11,
+  "step": 0,
+  "start": 6687,
+  "end": 6812,
+  "quiz_pause": true,
+  "subtitle": ""
+ },
+ {
+  "scene": 11,
+  "step": 1,
+  "first": true,
+  "start": 6812,
+  "end": 6844,
+  "subtitle": "Chọn lưu tệp dùng chung.",
+  "speech_end": 6839
+ },
+ {
+  "scene": 11,
+  "step": 1,
+  "first": false,
+  "start": 6844,
+  "end": 6906,
+  "subtitle": "Hai ổ đĩa độc lập sẽ có hai bản dữ liệu riêng.",
+  "speech_end": 6901
+ },
+ {
+  "scene": 11,
+  "step": 1,
+  "first": false,
+  "start": 6906,
+  "end": 7022,
+  "subtitle": "Lưu khóa ảnh trong bảng cũng chưa cung cấp thao tác mở và ghi tệp mà ứng dụng yêu cầu.",
+  "speech_end": 7017
+ },
+ {
+  "scene": 11,
+  "step": 1,
+  "start": 7022,
+  "end": 7040,
+  "subtitle": ""
+ },
+ {
+  "scene": 12,
+  "step": 0,
+  "first": true,
+  "start": 7040,
+  "end": 7117,
+  "subtitle": "Một sinh viên đăng nhập hợp lệ rồi yêu cầu xem bài của người khác.",
+  "speech_end": 7112
+ },
+ {
+  "scene": 12,
+  "step": 0,
+  "first": false,
+  "start": 7117,
+  "end": 7176,
+  "subtitle": "Đăng nhập chỉ xác nhận danh tính của người gửi.",
+  "speech_end": 7171
+ },
+ {
+  "scene": 12,
+  "step": 1,
+  "first": true,
+  "start": 7176,
+  "end": 7253,
+  "subtitle": "Ứng dụng còn phải kiểm tra quyền trên chính bài được yêu cầu.",
+  "speech_end": 7248
+ },
+ {
+  "scene": 12,
+  "step": 1,
+  "first": false,
+  "start": 7253,
+  "end": 7345,
+  "subtitle": "Sinh viên được xem bài của mình, giảng viên được xem bài của lớp được phân công.",
+  "speech_end": 7340
+ },
+ {
+  "scene": 12,
+  "step": 2,
+  "first": true,
+  "start": 7345,
+  "end": 7442,
+  "subtitle": "Mã hóa đường truyền và dữ liệu lưu trữ bảo vệ nội dung ở các điểm khác nhau.",
+  "speech_end": 7437
+ },
+ {
+  "scene": 12,
+  "step": 2,
+  "first": false,
+  "start": 7442,
+  "end": 7565,
+  "subtitle": "Nếu ứng dụng đã cấp nhầm quyền và trả ảnh cho người nhận, mã hóa không sửa được quyết định đó.",
+  "speech_end": 7560
+ },
+ {
+  "scene": 12,
+  "step": 2,
+  "start": 7565,
+  "end": 7583,
+  "subtitle": ""
+ },
+ {
+  "scene": 13,
+  "step": 0,
+  "first": true,
+  "start": 7583,
+  "end": 7643,
+  "subtitle": "Bí mật bị ảnh hưởng khi bài nộp lộ cho người khác.",
+  "speech_end": 7638
+ },
+ {
+  "scene": 13,
+  "step": 0,
+  "first": false,
+  "start": 7643,
+  "end": 7734,
+  "subtitle": "Quyền tối thiểu và kiểm tra quyền theo từng bài giúp giảm rủi ro này.",
+  "speech_end": 7729
+ },
+ {
+  "scene": 13,
+  "step": 1,
+  "first": true,
+  "start": 7734,
+  "end": 7801,
+  "subtitle": "Toàn vẹn bị ảnh hưởng nếu nội dung bị đổi trái phép.",
+  "speech_end": 7796
+ },
+ {
+  "scene": 13,
+  "step": 1,
+  "first": false,
+  "start": 7801,
+  "end": 7906,
+  "subtitle": "Hạn chế quyền ghi và đối chiếu với giá trị kiểm tra đã được bảo vệ giúp phát hiện thay đổi.",
+  "speech_end": 7901
+ },
+ {
+  "scene": 13,
+  "step": 2,
+  "first": true,
+  "start": 7906,
+  "end": 7971,
+  "subtitle": "Sẵn sàng bị ảnh hưởng khi dịch vụ ngừng đúng hạn nộp.",
+  "speech_end": 7966
+ },
+ {
+  "scene": 13,
+  "step": 2,
+  "first": false,
+  "start": 7971,
+  "end": 8078,
+  "subtitle": "Bản dự phòng ở nơi độc lập và diễn tập khôi phục giúp trường biết có thể phục hồi đến đâu.",
+  "speech_end": 8073
+ },
+ {
+  "scene": 13,
+  "step": 3,
+  "first": true,
+  "start": 8078,
+  "end": 8198,
+  "subtitle": "Ở tầng hạ tầng, cần cập nhật hệ điều hành và lớp giám sát, đồng thời cách ly các máy ảo.",
+  "speech_end": 8193
+ },
+ {
+  "scene": 13,
+  "step": 3,
+  "first": false,
+  "start": 8198,
+  "end": 8280,
+  "subtitle": "Nhiều khách hàng dùng chung máy khiến ranh giới cách ly trở nên quan trọng.",
+  "speech_end": 8275
+ },
+ {
+  "scene": 13,
+  "step": 3,
+  "start": 8280,
+  "end": 8298,
+  "subtitle": ""
+ },
+ {
+  "scene": 14,
+  "step": 0,
+  "first": true,
+  "start": 8298,
+  "end": 8322,
+  "subtitle": "Câu cuối.",
+  "speech_end": 8317
+ },
+ {
+  "scene": 14,
+  "step": 0,
+  "first": false,
+  "start": 8322,
+  "end": 8420,
+  "subtitle": "Sinh viên đã đăng nhập, kết nối đã mã hóa, nhưng vẫn mở được bài của bạn khác.",
+  "speech_end": 8415
+ },
+ {
+  "scene": 14,
+  "step": 0,
+  "first": false,
+  "start": 8420,
+  "end": 8478,
+  "subtitle": "Hãy chọn biện pháp xử lý trực tiếp nhất.",
+  "speech_end": 8473
+ },
+ {
+  "scene": 14,
+  "step": 0,
+  "start": 8478,
+  "end": 8603,
+  "quiz_pause": true,
+  "subtitle": ""
+ },
+ {
+  "scene": 14,
+  "step": 1,
+  "first": true,
+  "start": 8603,
+  "end": 8649,
+  "subtitle": "Chọn kiểm tra quyền trên từng bài.",
+  "speech_end": 8644
+ },
+ {
+  "scene": 14,
+  "step": 1,
+  "first": false,
+  "start": 8649,
+  "end": 8745,
+  "subtitle": "Danh tính người gửi đã rõ, lỗi nằm ở quyết định cho phép đọc tài nguyên nào.",
+  "speech_end": 8740
+ },
+ {
+  "scene": 14,
+  "step": 1,
+  "first": false,
+  "start": 8745,
+  "end": 8814,
+  "subtitle": "Tăng máy hay tăng đĩa đều không sửa được lỗi phân quyền.",
+  "speech_end": 8809
+ },
+ {
+  "scene": 14,
+  "step": 1,
+  "start": 8814,
+  "end": 8832,
+  "subtitle": ""
+ },
+ {
+  "scene": 15,
+  "step": 0,
+  "first": true,
+  "start": 8832,
+  "end": 8875,
+  "subtitle": "Quay lại câu hỏi ban đầu.",
+  "speech_end": 8870
+ },
+ {
+  "scene": 15,
+  "step": 0,
+  "first": false,
+  "start": 8875,
+  "end": 8980,
+  "subtitle": "Nếu hàng chờ tăng vì thiếu năng lực xử lý, thêm dung lượng đĩa sẽ không giải quyết được.",
+  "speech_end": 8975
+ },
+ {
+  "scene": 15,
+  "step": 0,
+  "first": false,
+  "start": 8980,
+  "end": 9035,
+  "subtitle": "Hãy đặt tài nguyên vào đúng bước đang thiếu.",
+  "speech_end": 9030
+ },
+ {
+  "scene": 15,
+  "step": 1,
+  "first": true,
+  "start": 9035,
+  "end": 9147,
+  "subtitle": "Khi làm bài tình huống, hãy nói rõ nhu cầu, chọn giải pháp, giải thích vì sao,",
+  "speech_end": 9145
+ },
+ {
+  "scene": 15,
+  "step": 1,
+  "first": false,
+  "start": 9147,
+  "end": 9215,
+  "subtitle": "rồi nêu một điều kiện khiến lựa chọn đó phải thay đổi.",
+  "speech_end": 9210
+ },
+ {
+  "scene": 15,
+  "step": 2,
+  "first": true,
+  "start": 9215,
+  "end": 9252,
+  "subtitle": "Bây giờ hãy dừng video.",
+  "speech_end": 9247
+ },
+ {
+  "scene": 15,
+  "step": 2,
+  "first": false,
+  "start": 9252,
+  "end": 9367,
+  "subtitle": "Tự vẽ đường đi của một bài nộp, đánh dấu máy xử lý, kho lưu trữ và chỗ kiểm tra quyền.",
+  "speech_end": 9362
+ },
+ {
+  "scene": 15,
+  "step": 2,
+  "first": false,
+  "start": 9367,
+  "end": 9441,
+  "subtitle": "Nếu giải thích được từng lựa chọn, bạn đã nối được bốn chương.",
+  "speech_end": 9436
+ },
+ {
+  "scene": 15,
+  "step": 2,
+  "start": 9441,
+  "end": 9459,
+  "subtitle": ""
+ }
+]

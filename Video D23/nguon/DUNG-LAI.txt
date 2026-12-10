@@ -1,0 +1,27 @@
+ÔN THI ĐIỆN TOÁN ĐÁM MÂY D23
+
+Tài liệu đối chiếu: đề cương PTIT năm 2021 (trang 3–5), Cloud_Lect01 đến
+Cloud_Lect05 trong thư mục lớp D23. Từng cảnh ghi nguồn ngay trên khung hình.
+Cổng nộp bài, lưu lượng và các câu tự luyện là tình huống do người dựng soạn.
+Cách tổ chức bảng giảng và câu hỏi tham khảo https://github.com/THU-MAIC/OpenMAIC
+
+Các tệp trong thư mục
+  noidung.py       Kịch bản từng phần, câu hỏi và lời giải
+  bang_giang.py    Kiểu chữ, màu và trạng thái sơ đồ
+  moc.json         Mốc lời nói, phụ đề và phần dừng để trả lời, đơn vị 1/25 giây
+  thuyet-minh.wav  Lời giảng hoàn chỉnh bằng tiếng Việt
+  thu_am.py        Tổng hợp tiếng nói và kết xuất SRT
+  dung.py          Dựng hình, ghép lời giảng, ghi các mốc chương vào MP4
+
+Dựng lại với âm thanh có sẵn trên Windows, trong thư mục này:
+  python -m pip install Pillow==12.2.0 imageio-ffmpeg==0.8.2
+  python dung.py
+
+Nếu sửa lời giảng, cài thêm piper-tts==1.8.0, numpy và onnxruntime.
+Đặt vi_VN-vais1000-medium.onnx cùng tệp .onnx.json trong
+%LOCALAPPDATA%/codex-course-audio, rồi chạy python thu_am.py và python dung.py.
+Giọng Piper tiếng Việt được tổng hợp cục bộ ở tốc độ nguyên bản.
+Mô hình và ghi công bộ dữ liệu VAIS-1000 (CC BY 4.0):
+https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN/vais1000/medium
+https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus
+https://creativecommons.org/licenses/by/4.0/

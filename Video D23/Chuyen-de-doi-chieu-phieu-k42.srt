@@ -1,0 +1,175 @@
+﻿1
+00:00:00,000 --> 00:00:02,080
+Giảng viên duyệt điểm tám cho bài K42.
+
+2
+00:00:02,280 --> 00:00:06,040
+Hệ thống xuất đúng sáu ký tự trên bảng, không dấu cách, không xuống dòng.
+
+3
+00:00:06,240 --> 00:00:07,960
+Bản gốc này là dữ liệu đầu vào.
+
+4
+00:00:08,160 --> 00:00:11,560
+Một người có thẩm quyền lưu mốc đối chiếu của bản đã duyệt vào nơi được bảo vệ.
+
+5
+00:00:11,760 --> 00:00:15,960
+Để minh họa nguyên tắc toàn vẹn trong bài giảng, ta dùng hàm băm trên sáu byte của bản ghi.
+
+6
+00:00:16,160 --> 00:00:18,840
+Kết quả là một dãy sáu mươi tư chữ số hệ mười sáu.
+
+7
+00:00:19,040 --> 00:00:23,200
+Khi có bản cần kiểm, ta tính lại cùng cách và đối chiếu toàn bộ dãy với mốc đã giữ.
+
+8
+00:00:23,400 --> 00:00:24,800
+Câu hỏi về bí mật lại khác.
+
+9
+00:00:25,000 --> 00:00:28,840
+Nếu phải giới hạn người có thể đọc phiếu, ta xét mã hóa, quản lý khóa và quyền đọc.
+
+10
+00:00:29,040 --> 00:00:31,240
+Một mốc băm tự nó không che được nội dung phiếu.
+
+11
+00:00:31,440 --> 00:00:35,280
+Nếu người có quyền đã nhập nhầm điểm trước lúc duyệt, hai giá trị băm vẫn có thể khớp.
+
+12
+00:00:36,200 --> 00:00:36,800
+Đọc hàng đầu.
+
+13
+00:00:37,000 --> 00:00:38,840
+Bản lấy về giống đúng sáu byte đã duyệt.
+
+14
+00:00:39,040 --> 00:00:42,520
+Trong phép thử, cả sáu mươi tư ký tự của hai kết quả băm trùng nhau.
+
+15
+00:00:42,720 --> 00:00:45,080
+Trên hình, mỗi giá trị được rút ngắn để dễ đọc.
+
+16
+00:00:45,280 --> 00:00:46,720
+Bàn thực hành sẽ hiển thị đầy đủ.
+
+17
+00:00:46,920 --> 00:00:49,600
+Giữ nguyên năm ký tự đầu và đổi số tám thành số chín.
+
+18
+00:00:49,800 --> 00:00:51,120
+Độ dài vẫn là sáu byte.
+
+19
+00:00:51,320 --> 00:00:52,360
+Giá trị băm khác mốc.
+
+20
+00:00:52,560 --> 00:00:54,960
+Độ dài bằng nhau chưa chứng minh nội dung giữ nguyên.
+
+21
+00:00:55,160 --> 00:00:58,320
+Bây giờ trả lại số tám và nhấn Enter đúng một lần ở cuối.
+
+22
+00:00:58,520 --> 00:01:02,560
+Trong bài thử, lần xuống dòng được mã hóa bằng một byte có giá trị mười ở hệ thập phân.
+
+23
+00:01:02,760 --> 00:01:03,960
+Độ dài thành bảy byte.
+
+24
+00:01:04,160 --> 00:01:08,800
+Điểm đọc bằng mắt vẫn là tám nhưng bản mã hóa thành các byte đã khác, nên kết quả băm cũng khác mốc.
+
+25
+00:01:09,720 --> 00:01:13,200
+Bây giờ lấy điểm chín và tạo một mốc mới ngay từ tệp điểm chín ấy.
+
+26
+00:01:13,400 --> 00:01:14,000
+Hai bên khớp.
+
+27
+00:01:14,200 --> 00:01:16,760
+Phép so sánh chỉ cho ta biết tệp phù hợp với mốc vừa chọn.
+
+28
+00:01:16,960 --> 00:01:19,120
+Nó chưa chứng minh giảng viên đã phê duyệt chín.
+
+29
+00:01:19,320 --> 00:01:23,400
+Quay về mốc do phòng khảo thí giữ từ lúc duyệt điểm tám, trong một nơi có quyền ghi riêng.
+
+30
+00:01:23,600 --> 00:01:25,720
+So bản điểm chín với mốc này cho kết quả khác.
+
+31
+00:01:25,920 --> 00:01:30,880
+Muốn xác định chín có phải một đợt sửa hợp lệ hay không, hãy tìm bản phê duyệt tương ứng và lịch sử sửa.
+
+32
+00:01:31,080 --> 00:01:32,680
+Trong bài thi, tách ba câu hỏi.
+
+33
+00:01:32,880 --> 00:01:35,080
+Nội dung lấy về có phù hợp bản đã duyệt không?
+
+34
+00:01:35,280 --> 00:01:36,480
+Ai được phép sửa hoặc đọc?
+
+35
+00:01:36,680 --> 00:01:38,400
+Điểm được duyệt có đúng với bài làm không?
+
+36
+00:01:38,600 --> 00:01:40,080
+Mỗi câu đòi một loại bằng chứng.
+
+37
+00:01:40,280 --> 00:01:44,240
+Trong lớp học ngoại tuyến, em có thể tự đổi phiếu và tái tạo cả ba kết quả băm.
+
+38
+00:01:45,160 --> 00:01:47,080
+Một gói chứa tệp điểm và mốc băm đính kèm.
+
+39
+00:01:47,280 --> 00:01:49,800
+Người nhận giải mã được gói và tính ra đúng mốc ấy.
+
+40
+00:01:50,000 --> 00:01:53,120
+Chưa có thông tin xác thực nguồn gửi hoặc mốc do phòng khảo thí giữ.
+
+41
+00:01:53,320 --> 00:01:55,520
+Muốn xác nhận bản đã duyệt, em cần thêm gì?
+
+42
+00:02:04,720 --> 00:02:05,200
+Chọn C.
+
+43
+00:02:05,400 --> 00:02:10,800
+Cần một căn cứ gắn đúng phiên bản với phòng khảo thí, chẳng hạn mốc đã được xác thực và bảo vệ từ lúc phê duyệt.
+
+44
+00:02:11,000 --> 00:02:15,160
+Giải mã được và khớp mốc đi cùng tệp vẫn để ngỏ câu hỏi ai đã xác nhận nội dung.

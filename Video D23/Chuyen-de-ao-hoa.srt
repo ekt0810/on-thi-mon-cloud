@@ -1,0 +1,263 @@
+﻿1
+00:00:00,000 --> 00:00:01,480
+Bạn phụ trách phòng máy của trường.
+
+2
+00:00:01,680 --> 00:00:07,080
+Sau khi chừa phần cho hệ thống quản lý, bạn còn bốn lõi xử lý và tám ghi bi bai bộ nhớ cho các máy ảo.
+
+3
+00:00:07,280 --> 00:00:08,840
+Ba nhóm xin ba môi trường riêng.
+
+4
+00:00:09,040 --> 00:00:11,400
+Hãy thử chia phần cứng trước khi nhìn vào lời giải.
+
+5
+00:00:11,600 --> 00:00:15,080
+Nhóm A xử lý ảnh, cần hai lõi ảo và ba đơn vị bộ nhớ.
+
+6
+00:00:15,280 --> 00:00:18,120
+Nhóm B chạy cổng học tập, cần một lõi ảo và ba đơn vị.
+
+7
+00:00:18,320 --> 00:00:21,200
+Nhóm C dựng máy thử, cần một lõi ảo và hai đơn vị.
+
+8
+00:00:21,400 --> 00:00:23,240
+Mỗi ô trên bảng đại diện cho một đơn vị.
+
+9
+00:00:23,440 --> 00:00:24,760
+Cộng theo từng loại tài nguyên.
+
+10
+00:00:24,960 --> 00:00:26,760
+Hai cộng một cộng một bằng bốn lõi ảo.
+
+11
+00:00:26,960 --> 00:00:29,320
+Ba cộng ba cộng hai bằng tám đơn vị bộ nhớ.
+
+12
+00:00:29,520 --> 00:00:34,280
+Với giả thiết bộ nhớ được dành riêng và mỗi lõi chỉ chạy một luồng tại một thời điểm, cấu hình này vừa khít.
+
+13
+00:00:34,480 --> 00:00:37,240
+Con số trên máy ảo mô tả thứ hệ điều hành khách nhìn thấy.
+
+14
+00:00:38,160 --> 00:00:39,680
+Nhóm D xin thêm một lõi ảo.
+
+15
+00:00:39,880 --> 00:00:44,080
+Nếu cho phép chia thời gian, năm lõi ảo có thể được khai báo trên bốn lõi vật lý.
+
+16
+00:00:44,280 --> 00:00:47,880
+Hãy nhìn hai lát thời gian liên tiếp: ở mỗi lát chỉ có bốn vị trí thực thi.
+
+17
+00:00:48,080 --> 00:00:50,200
+Khi một lõi của A nhường lượt, D được chạy.
+
+18
+00:00:50,400 --> 00:00:52,360
+Phép chia thời gian tạo cơ hội chạy cho D.
+
+19
+00:00:52,560 --> 00:00:55,720
+Nó không làm năm luồng cùng thực thi trên bốn lõi trong cùng một lát.
+
+20
+00:00:55,920 --> 00:00:58,440
+Nếu cả năm luôn bận, một phần công việc phải chờ.
+
+21
+00:00:58,640 --> 00:01:00,520
+D cũng cần thêm một đơn vị bộ nhớ.
+
+22
+00:01:00,720 --> 00:01:03,200
+Cả tám đơn vị đã được dành cho A, B và C.
+
+23
+00:01:03,400 --> 00:01:05,520
+Đổi lịch xử lý không cấp được bộ nhớ mới.
+
+24
+00:01:05,720 --> 00:01:10,760
+Trong giả thiết không cấp vượt bộ nhớ, phải thu hồi phần đã được xác nhận có thể giải phóng, thêm bộ nhớ,
+
+25
+00:01:10,840 --> 00:01:12,160
+hoặc đặt D ở máy khác.
+
+26
+00:01:12,360 --> 00:01:14,560
+Đây là lý do phải kiểm tra cả hai ràng buộc.
+
+27
+00:01:15,480 --> 00:01:20,520
+Một câu hỏi hay gặp: nếu hai máy ảo đều đọc trang nhớ số hai, chúng có nhìn thấy dữ liệu của nhau không?
+
+28
+00:01:20,720 --> 00:01:25,560
+Hãy coi đây là ví dụ ánh xạ từ trang vật lý mà hệ khách nhìn thấy đến khung nhớ thật của máy chủ.
+
+29
+00:01:25,760 --> 00:01:29,600
+Với máy ảo A, ta minh họa trang số hai được ánh xạ đến khung mười hai.
+
+30
+00:01:29,800 --> 00:01:33,520
+Với máy ảo B, trang cũng mang số hai nhưng ánh xạ đến khung ba mươi mốt.
+
+31
+00:01:33,720 --> 00:01:36,720
+Số khung trong hình là giả định để bạn nhìn rõ hai đích khác nhau.
+
+32
+00:01:36,920 --> 00:01:38,720
+Hãy lần mũi tên từ trái sang phải.
+
+33
+00:01:38,920 --> 00:01:42,440
+Cùng số trang ở phía khách, nhưng mỗi máy ảo có ngữ cảnh ánh xạ riêng.
+
+34
+00:01:42,640 --> 00:01:45,560
+Lớp ảo hóa cùng cơ chế phần cứng kiểm soát các ánh xạ.
+
+35
+00:01:45,760 --> 00:01:49,800
+Nhờ vậy chương trình trong A có thể dùng bộ nhớ của mình mà không cần biết B đang ở đâu.
+
+36
+00:01:50,720 --> 00:01:52,960
+Đừng học loại một và loại hai bằng tên sản phẩm.
+
+37
+00:01:53,160 --> 00:01:55,120
+Hãy đọc sơ đồ từ phần cứng đi lên.
+
+38
+00:01:55,320 --> 00:01:58,440
+Ở loại một, lớp giám sát máy ảo chạy trực tiếp trên phần cứng,
+
+39
+00:01:58,520 --> 00:02:01,040
+rồi phía trên mới đến các máy ảo và hệ điều hành khách.
+
+40
+00:02:01,240 --> 00:02:03,800
+Ở loại hai, một hệ điều hành chủ đã chạy trên máy thật.
+
+41
+00:02:04,000 --> 00:02:06,440
+Phần mềm ảo hóa hoạt động trên hệ điều hành chủ đó.
+
+42
+00:02:06,640 --> 00:02:08,920
+Dấu hiệu phân biệt là tầng ngay dưới lớp giám sát.
+
+43
+00:02:09,120 --> 00:02:12,640
+Số lượng máy ảo và tên của hệ điều hành khách chưa trả lời được câu hỏi này.
+
+44
+00:02:12,840 --> 00:02:14,360
+Có một cách phân loại khác trong slide.
+
+45
+00:02:14,560 --> 00:02:19,120
+Ảo hóa toàn phần cung cấp giao diện đủ cho hệ điều hành khách chạy mà không cần sửa theo nền ảo.
+
+46
+00:02:19,320 --> 00:02:23,040
+Với cận ảo hóa, khách có thể phối hợp với lớp giám sát bằng lời gọi đặc biệt.
+
+47
+00:02:23,240 --> 00:02:27,000
+Một câu hỏi xét vị trí của lớp giám sát; câu kia xét giao diện mà khách sử dụng.
+
+48
+00:02:27,920 --> 00:02:29,120
+Trở lại ba nhóm thực hành.
+
+49
+00:02:29,320 --> 00:02:32,800
+Nếu ứng dụng của B bị lỗi rồi dừng, A và C thường vẫn tiếp tục chạy.
+
+50
+00:02:33,000 --> 00:02:34,440
+Đó là lợi ích của việc cách ly.
+
+51
+00:02:34,640 --> 00:02:37,360
+Nhưng cả ba vẫn dùng chung nguồn điện và phần cứng máy chủ.
+
+52
+00:02:37,560 --> 00:02:39,440
+Giả sử chính máy chủ H một mất điện.
+
+53
+00:02:39,640 --> 00:02:41,880
+Lúc này cả ba máy ảo trên nó không còn chạy.
+
+54
+00:02:42,080 --> 00:02:45,320
+Việc mỗi nhóm dùng một hệ điều hành riêng không tạo ra ba nguồn điện độc lập.
+
+55
+00:02:45,520 --> 00:02:50,560
+Nếu sắp bảo trì và máy cũ còn hoạt động, một hệ thống phù hợp có thể chuyển máy ảo sang host khác trước khi tắt.
+
+56
+00:02:50,760 --> 00:02:55,200
+Khi host đã mất điện, không thể trông chờ di chuyển trực tiếp từ bộ nhớ đang chạy của nó.
+
+57
+00:02:55,400 --> 00:02:59,640
+Cần bản sao hoặc trạng thái có thể phục hồi ở nơi khác, rồi khởi động hoặc chuyển dịch vụ.
+
+58
+00:02:59,840 --> 00:03:02,680
+Vị trí dữ liệu và đường chuyển lưu lượng cũng phải được chuẩn bị.
+
+59
+00:03:03,600 --> 00:03:04,200
+Đến lượt bạn.
+
+60
+00:03:04,400 --> 00:03:09,160
+Trên hệ thống vừa xét, có năm lõi ảo luôn có việc, bốn lõi vật lý và bộ nhớ đã dành hết.
+
+61
+00:03:09,360 --> 00:03:10,160
+Nhận định nào đúng?
+
+62
+00:03:10,360 --> 00:03:13,080
+Dừng video nếu bạn cần thêm thời gian để giải thích.
+
+63
+00:03:18,280 --> 00:03:18,720
+Chọn B.
+
+64
+00:03:18,920 --> 00:03:21,480
+Chia lát thời gian cho phép có nhiều lõi ảo hơn lõi thật.
+
+65
+00:03:21,680 --> 00:03:25,640
+Muốn biết máy mới có chạy tốt, phải kiểm tra thời gian chờ và cả yêu cầu bộ nhớ.
+
+66
+00:03:25,840 --> 00:03:30,720
+Khi làm bài tự luận, hãy nêu lần lượt tài nguyên thật, quy tắc phân chia và điều kiện làm kết luận thay đổi.

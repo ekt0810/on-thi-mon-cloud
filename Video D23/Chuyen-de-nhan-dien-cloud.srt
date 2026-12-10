@@ -1,0 +1,171 @@
+﻿1
+00:00:00,000 --> 00:00:01,320
+Khoa có hai phòng máy.
+
+2
+00:00:01,520 --> 00:00:03,480
+Cả hai đều cho giảng viên truy cập qua mạng.
+
+3
+00:00:03,680 --> 00:00:08,400
+Ở phòng thứ nhất, giảng viên gửi phiếu rồi chờ kỹ thuật viên cấu hình máy thủ công cho từng lần thực hành.
+
+4
+00:00:08,600 --> 00:00:11,840
+Chỉ nhìn vào trang đặt chỗ, bạn đã thấy được đặc trưng nào của đám mây?
+
+5
+00:00:12,040 --> 00:00:14,760
+Ở phòng thứ hai, giảng viên chọn cấu hình trong hạn mức.
+
+6
+00:00:14,960 --> 00:00:17,440
+Hệ thống tự cấp tài nguyên từ nhóm máy dùng chung.
+
+7
+00:00:17,640 --> 00:00:19,680
+Khi hết buổi, tài nguyên được trả về nhóm.
+
+8
+00:00:19,880 --> 00:00:23,200
+Ta vừa quan sát tự phục vụ theo nhu cầu và dùng chung nguồn tài nguyên.
+
+9
+00:00:23,400 --> 00:00:27,240
+Truy cập qua mạng là một đặc trưng, nhưng riêng nó chưa đủ để phân loại phòng thứ nhất.
+
+10
+00:00:27,440 --> 00:00:31,240
+Hãy tìm thêm việc cấp và thu hồi nhanh theo tải, cùng khả năng đo mức sử dụng.
+
+11
+00:00:31,440 --> 00:00:35,640
+Dấu hiệu đáng tin là một hành vi có thể quan sát, ví dụ thời điểm yêu cầu được cấp.
+
+12
+00:00:36,560 --> 00:00:39,640
+Bước một, thử yêu cầu và trả máy bằng chính tài khoản giảng viên.
+
+13
+00:00:39,840 --> 00:00:43,240
+Kiểm tra có cần kỹ thuật viên xử lý riêng từng yêu cầu hay không.
+
+14
+00:00:43,440 --> 00:00:46,800
+Sau đó thử truy cập dịch vụ qua mạng bằng các loại thiết bị khách được hỗ trợ.
+
+15
+00:00:47,000 --> 00:00:49,600
+Đó là hai phép kiểm cho tự phục vụ và truy cập mạng rộng.
+
+16
+00:00:49,800 --> 00:00:54,400
+Bước hai, xem nhiều lớp nhận các phần tài nguyên từ cùng một nhóm và chúng có thể được phân bổ lại.
+
+17
+00:00:54,600 --> 00:00:58,680
+Khi buổi thi tăng tải, hệ thống cấp thêm tài nguyên, sau đó thu hẹp khi hết tải.
+
+18
+00:00:58,880 --> 00:01:04,280
+Dùng chung tài nguyên và co giãn trả lời hai câu hỏi khác nhau: lấy từ đâu và thay đổi theo nhu cầu như thế nào.
+
+19
+00:01:04,480 --> 00:01:06,280
+Bước ba, mở báo cáo mức sử dụng.
+
+20
+00:01:06,480 --> 00:01:11,600
+Một lớp dùng ba máy trong hai giờ, giả sử các máy tương đương và chạy liên tục, báo cáo sáu máy giờ.
+
+21
+00:01:11,800 --> 00:01:15,040
+Việc có đo, theo dõi và báo cáo được mới là dấu hiệu cần tìm.
+
+22
+00:01:15,240 --> 00:01:19,720
+Nhà trường có thể dùng báo cáo để phân bổ ngân sách nội bộ dù không thu tiền từng sinh viên.
+
+23
+00:01:20,640 --> 00:01:23,520
+Ba trường cùng lập một hạ tầng dành riêng cho các trường thành viên,
+
+24
+00:01:23,600 --> 00:01:26,840
+vì họ có chung quy chế khảo thí và yêu cầu bảo vệ hồ sơ.
+
+25
+00:01:27,040 --> 00:01:31,360
+Nhiều tổ chức cùng dùng, nhưng phạm vi phục vụ là một cộng đồng xác định có mối quan tâm chung.
+
+26
+00:01:31,560 --> 00:01:33,760
+Đó là đám mây cộng đồng trong tình huống này.
+
+27
+00:01:33,960 --> 00:01:35,040
+Đổi dữ kiện thứ nhất.
+
+28
+00:01:35,240 --> 00:01:38,960
+Nếu hạ tầng dành riêng cho một trường, các khoa trong trường vẫn có thể dùng chung.
+
+29
+00:01:39,160 --> 00:01:41,320
+Xét đối tượng sử dụng, đó là đám mây riêng.
+
+30
+00:01:41,520 --> 00:01:42,720
+Đổi dữ kiện thứ hai.
+
+31
+00:01:42,920 --> 00:01:46,760
+Nếu nhà cung cấp chào hạ tầng cho công chúng trên thị trường, đó là đám mây công cộng.
+
+32
+00:01:46,960 --> 00:01:49,280
+Tài khoản ứng dụng vẫn có thể yêu cầu đăng nhập.
+
+33
+00:01:49,480 --> 00:01:52,320
+Cuối cùng, trường có đám mây riêng và một môi trường công cộng.
+
+34
+00:01:52,520 --> 00:01:56,280
+Nếu hai hạ tầng vẫn riêng biệt nhưng được liên kết để chuyển dữ liệu hay ứng dụng,
+
+35
+00:01:56,360 --> 00:02:00,800
+chẳng hạn chuyển tải kỳ thi theo quy trình đã thiết kế, ta có cơ sở gọi là đám mây lai.
+
+36
+00:02:01,000 --> 00:02:04,120
+Chỉ biết trường mua hai dịch vụ chưa nói được chúng liên kết ra sao.
+
+37
+00:02:05,040 --> 00:02:07,400
+Một nhà cung cấp vận hành hạ tầng tại cơ sở của họ.
+
+38
+00:02:07,600 --> 00:02:11,760
+Hợp đồng dành độc quyền hạ tầng đám mây này cho một trường, các khoa trong trường được sử dụng.
+
+39
+00:02:11,960 --> 00:02:14,480
+Chọn mô hình triển khai phù hợp nhất với dữ kiện đã cho.
+
+40
+00:02:23,680 --> 00:02:24,920
+Chọn A, đám mây riêng.
+
+41
+00:02:25,120 --> 00:02:27,000
+Căn cứ là hạ tầng chỉ phục vụ một tổ chức.
+
+42
+00:02:27,200 --> 00:02:31,360
+Địa điểm đặt thiết bị và việc thuê bên ngoài vận hành không tự biến nó thành đám mây công cộng.
+
+43
+00:02:31,560 --> 00:02:36,800
+Nếu đề hỏi mô hình dịch vụ, phải có thêm thông tin về việc trường sử dụng ứng dụng, nền tảng hay máy ảo.

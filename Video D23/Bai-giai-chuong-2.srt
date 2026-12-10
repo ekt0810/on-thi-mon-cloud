@@ -1,0 +1,79 @@
+﻿1
+00:00:00,000 --> 00:00:03,600
+Trên một lõi, một bộ ảnh cần hai phút chuẩn bị và mười hai phút xử lý.
+
+2
+00:00:03,800 --> 00:00:05,440
+Chỉ phần xử lý có thể chia đều.
+
+3
+00:00:05,640 --> 00:00:07,720
+Hãy dự đoán thời gian khi dùng bốn lõi.
+
+4
+00:00:07,920 --> 00:00:10,200
+Mười hai phút xử lý chia cho bốn còn ba phút.
+
+5
+00:00:10,400 --> 00:00:11,800
+Hai phút chuẩn bị vẫn nối tiếp.
+
+6
+00:00:12,000 --> 00:00:13,840
+Cộng lại là năm phút trong điều kiện lý tưởng.
+
+7
+00:00:14,040 --> 00:00:17,240
+Hệ số tăng tốc là mười bốn chia năm, bằng hai phẩy tám lần.
+
+8
+00:00:17,440 --> 00:00:20,960
+Nếu phải chờ ghép ảnh hoặc chuyển dữ liệu, kết quả thực tế có thể kém hơn.
+
+9
+00:00:21,880 --> 00:00:23,880
+Ở bài trước ta chia một việc để tăng tốc.
+
+10
+00:00:24,080 --> 00:00:25,920
+Bây giờ hãy xét hai máy giao tiếp qua mạng.
+
+11
+00:00:26,120 --> 00:00:29,320
+Máy chủ đã ghi bài, nhưng phản hồi thành công chưa đến được trình duyệt.
+
+12
+00:00:29,520 --> 00:00:32,960
+Từ phía người gửi, hết thời gian chờ chỉ có nghĩa là chưa nhận được phản hồi.
+
+13
+00:00:33,160 --> 00:00:34,880
+Chưa thể kết luận máy chủ chưa ghi.
+
+14
+00:00:35,080 --> 00:00:36,560
+Giữ cùng mã cho lần thử lại.
+
+15
+00:00:36,760 --> 00:00:42,160
+Phía máy chủ cần kiểm tra và ghi nhất quán theo mã này, kể cả khi hai lần gửi đến gần như đồng thời.
+
+16
+00:00:43,080 --> 00:00:47,120
+Nếu nguyên nhân là mất phản hồi sau khi ghi thành công, giải pháp nào xử lý trực tiếp nhất?
+
+17
+00:00:47,320 --> 00:00:48,920
+Hãy tự giải thích lựa chọn của bạn.
+
+18
+00:00:54,120 --> 00:00:54,600
+Chọn C.
+
+19
+00:00:54,800 --> 00:00:57,200
+Mã mới làm máy chủ khó nhận ra cùng một lần nộp.
+
+20
+00:00:57,400 --> 00:01:01,360
+Thêm băng thông có thể giảm thời gian chờ nhưng không xử lý được bản chất của lần thử lại.

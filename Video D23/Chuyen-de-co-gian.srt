@@ -1,0 +1,207 @@
+﻿1
+00:00:00,000 --> 00:00:01,640
+Cổng đăng ký môn học mở ba giờ.
+
+2
+00:00:01,840 --> 00:00:04,640
+Nếu giữ nguyên cấu hình cả buổi, bạn sẽ đặt bao nhiêu máy?
+
+3
+00:00:04,840 --> 00:00:07,200
+Trong ví dụ này, tải trong từng giờ giữ ổn định.
+
+4
+00:00:07,400 --> 00:00:09,840
+Một máy xử lý tối đa sáu mươi yêu cầu mỗi phút.
+
+5
+00:00:10,040 --> 00:00:12,520
+Ta tạm bỏ qua thời gian khởi động và phần dự phòng.
+
+6
+00:00:12,720 --> 00:00:14,760
+Giờ đầu chỉ có bốn mươi yêu cầu mỗi phút.
+
+7
+00:00:14,960 --> 00:00:17,000
+Sang giờ thứ hai, có một trăm sáu mươi.
+
+8
+00:00:17,200 --> 00:00:18,560
+Giờ cuối lại về bốn mươi.
+
+9
+00:00:18,760 --> 00:00:20,960
+Đường ngang trên biểu đồ là khả năng của một máy.
+
+10
+00:00:21,160 --> 00:00:24,040
+Trong giờ cao điểm, một máy còn thiếu một trăm yêu cầu mỗi phút.
+
+11
+00:00:24,240 --> 00:00:26,480
+Nếu khách không bỏ cuộc, hàng đợi sẽ dài ra.
+
+12
+00:00:26,680 --> 00:00:27,520
+Tính riêng từng giờ.
+
+13
+00:00:27,720 --> 00:00:29,800
+Lấy tải chia cho sáu mươi rồi làm tròn lên.
+
+14
+00:00:30,000 --> 00:00:31,080
+Bốn mươi cần một máy.
+
+15
+00:00:31,280 --> 00:00:34,400
+Một trăm sáu mươi chia sáu mươi lớn hơn hai nên cần ba máy.
+
+16
+00:00:34,600 --> 00:00:35,640
+Giờ cuối lại cần một.
+
+17
+00:00:35,840 --> 00:00:38,920
+Cách tính này giả định các yêu cầu chia đều được và chưa có nút thắt khác.
+
+18
+00:00:39,840 --> 00:00:43,000
+Cách thứ nhất là giữ ba máy qua cả ba giờ để đủ cho đỉnh tải.
+
+19
+00:00:43,200 --> 00:00:44,920
+Hãy đếm các ô máy đang thuê.
+
+20
+00:00:45,120 --> 00:00:46,920
+Ba máy nhân ba giờ là chín máy giờ.
+
+21
+00:00:47,120 --> 00:00:49,400
+Cách thứ hai là dùng một, rồi ba, rồi một máy.
+
+22
+00:00:49,600 --> 00:00:51,840
+Cộng số ô trong từng cột, ta được năm máy giờ.
+
+23
+00:00:52,040 --> 00:00:53,320
+Phần chênh là bốn máy giờ.
+
+24
+00:00:53,520 --> 00:00:56,800
+Nếu đơn giá mỗi máy giờ như nhau và chỉ tính phần tính toán,
+
+25
+00:00:56,880 --> 00:01:01,000
+ta tiết kiệm bốn phần chín so với phương án giữ ba máy, khoảng bốn mươi bốn phần trăm.
+
+26
+00:01:01,200 --> 00:01:02,680
+Vì sao phải nói rõ giả thiết?
+
+27
+00:01:02,880 --> 00:01:06,480
+Nếu máy mới cần thời gian sẵn sàng, tăng sau khi đỉnh đến có thể quá muộn.
+
+28
+00:01:06,680 --> 00:01:10,800
+Nếu có phí lưu trữ, truyền dữ liệu và mức thuê tối thiểu, hóa đơn toàn hệ thống sẽ khác.
+
+29
+00:01:11,000 --> 00:01:13,800
+Trong bài thi, ghi đơn vị máy giờ trước khi quy thành tiền.
+
+30
+00:01:14,720 --> 00:01:17,280
+Cô Hạnh sử dụng nguyên một phần mềm đăng ký có sẵn.
+
+31
+00:01:17,480 --> 00:01:19,440
+Cô cấu hình học kỳ và danh sách môn.
+
+32
+00:01:19,640 --> 00:01:23,080
+Ở góc nhìn của nhà trường, phần mềm hoàn chỉnh được cung cấp như dịch vụ.
+
+33
+00:01:23,280 --> 00:01:25,200
+Đó là mô hình phần mềm như một dịch vụ.
+
+34
+00:01:25,400 --> 00:01:27,000
+Khoa quyết định tự viết mã đăng ký.
+
+35
+00:01:27,200 --> 00:01:31,520
+Nếu họ đưa mã lên một nền tảng đã quản lý môi trường chạy, đó là nền tảng như một dịch vụ.
+
+36
+00:01:31,720 --> 00:01:36,400
+Nếu họ thuê máy ảo, tự cấu hình hệ điều hành và môi trường chạy, đó là hạ tầng như một dịch vụ.
+
+37
+00:01:36,600 --> 00:01:38,240
+Hãy hỏi bên nào vận hành từng tầng.
+
+38
+00:01:38,440 --> 00:01:39,520
+Bây giờ đổi câu hỏi.
+
+39
+00:01:39,720 --> 00:01:43,120
+Hạ tầng dành riêng cho một tổ chức hay được nhà cung cấp chào cho nhiều khách hàng?
+
+40
+00:01:43,320 --> 00:01:45,120
+Đó là cách xét mô hình triển khai.
+
+41
+00:01:45,320 --> 00:01:49,480
+Việc sinh viên phải đăng nhập vào cổng không đủ để kết luận trường đang dùng đám mây riêng.
+
+42
+00:01:50,400 --> 00:01:51,000
+Thay dữ kiện.
+
+43
+00:01:51,200 --> 00:01:53,200
+Hai giờ thấp điểm vẫn cần một máy mỗi giờ.
+
+44
+00:01:53,400 --> 00:01:56,080
+Giờ cao điểm chỉ có một trăm mười lăm yêu cầu mỗi phút.
+
+45
+00:01:56,280 --> 00:01:59,160
+Vẫn giả định mỗi máy xử lý sáu mươi và tải được chia đều.
+
+46
+00:01:59,360 --> 00:02:02,160
+Phương án co giãn tối thiểu cần bao nhiêu máy giờ cả buổi?
+
+47
+00:02:02,360 --> 00:02:03,800
+Hãy tính trước khi xem đáp án.
+
+48
+00:02:09,000 --> 00:02:09,400
+Chọn A.
+
+49
+00:02:09,600 --> 00:02:14,520
+Một trăm mười lăm chia sáu mươi gần bằng một phẩy chín hai, làm tròn lên thành hai máy cho giờ cao điểm.
+
+50
+00:02:14,720 --> 00:02:16,400
+Cộng một, hai và một được bốn máy giờ.
+
+51
+00:02:16,600 --> 00:02:18,800
+Sáu máy giờ là giữ hai máy qua cả ba giờ.
+
+52
+00:02:19,000 --> 00:02:21,000
+Ba máy giờ sẽ thiếu công suất vào giờ thứ hai.

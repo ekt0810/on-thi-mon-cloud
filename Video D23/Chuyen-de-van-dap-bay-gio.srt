@@ -1,0 +1,191 @@
+﻿1
+00:00:00,000 --> 00:00:02,600
+Sáng mai trường công bố danh sách dự thi lúc bảy giờ.
+
+2
+00:00:02,800 --> 00:00:07,840
+Có hai công việc: trong đêm, xử lý một lô phiếu; đến giờ mở cổng, phục vụ nhiều sinh viên tra cứu.
+
+3
+00:00:08,040 --> 00:00:12,560
+Nếu giám khảo hỏi cần mở rộng hệ thống thế nào, trước hết hãy xác định người dùng chờ điều gì.
+
+4
+00:00:12,760 --> 00:00:15,400
+Việc thứ nhất có đầu vào là một lô cố định và một thời hạn.
+
+5
+00:00:15,600 --> 00:00:18,760
+Toàn lô cần được xử lý và kiểm tra xong chậm nhất lúc bảy giờ.
+
+6
+00:00:18,960 --> 00:00:23,000
+Có thể tính lùi từ thời hạn nếu biết tốc độ, thời gian khởi động và bước kiểm tra cuối.
+
+7
+00:00:23,200 --> 00:00:25,080
+Việc thứ hai phục vụ các yêu cầu tương tác.
+
+8
+00:00:25,280 --> 00:00:28,600
+Một lô đã hoàn tất không chứng minh cổng chịu được đợt tra cứu lúc bảy giờ.
+
+9
+00:00:28,800 --> 00:00:32,160
+Cần đo độ trễ và tỷ lệ lỗi dưới tải tương ứng với người tra cứu.
+
+10
+00:00:32,360 --> 00:00:36,000
+Trong phần vấn đáp sau, bạn sẽ tính cho lô và nêu phép đo riêng cho cổng.
+
+11
+00:00:36,920 --> 00:00:37,560
+Đề như sau.
+
+12
+00:00:37,760 --> 00:00:39,080
+Có bốn trăm tám mươi phiếu.
+
+13
+00:00:39,280 --> 00:00:42,960
+Hai tiến trình có thể chia đều việc, mỗi tiến trình xử lý sáu phiếu mỗi phút.
+
+14
+00:00:43,160 --> 00:00:45,040
+Cả hai khởi động đồng thời trong năm phút.
+
+15
+00:00:45,240 --> 00:00:47,800
+Sau khi xử lý xong hết, cần năm phút kiểm tra.
+
+16
+00:00:48,000 --> 00:00:50,120
+Ba giai đoạn nối tiếp, không có phí tổn khác.
+
+17
+00:00:50,320 --> 00:00:51,400
+Hạn chót là bảy giờ.
+
+18
+00:00:51,600 --> 00:00:53,560
+Trong một phút, hãy phân loại hai công việc,
+
+19
+00:00:53,640 --> 00:00:57,240
+tính giờ bắt đầu muộn nhất và nói cách kiểm chứng cho cả lô lẫn cổng tra cứu.
+
+20
+00:00:57,440 --> 00:01:00,280
+Nếu đã nói xong, bạn có thể chuyển sang chương lời giải mẫu.
+
+21
+00:02:01,200 --> 00:02:05,600
+Em xem in phiếu là công việc theo lô có hạn hoàn tất, còn tra cứu là công việc tương tác.
+
+22
+00:02:05,800 --> 00:02:10,400
+Với lô đang xét, hai tiến trình chạy đồng thời và chia đều nên tổng tốc độ là mười hai phiếu mỗi phút.
+
+23
+00:02:10,600 --> 00:02:13,400
+Bốn trăm tám mươi chia mười hai bằng bốn mươi phút xử lý.
+
+24
+00:02:13,600 --> 00:02:17,520
+Cộng năm phút khởi động cho cả cụm và năm phút kiểm tra cuối, tổng cộng năm mươi phút.
+
+25
+00:02:17,720 --> 00:02:20,080
+Lấy bảy giờ trừ năm mươi phút được sáu giờ mười.
+
+26
+00:02:20,280 --> 00:02:22,320
+Đó là giờ bắt đầu muộn nhất theo đúng giả thiết.
+
+27
+00:02:22,520 --> 00:02:27,240
+Nếu có biến động hoặc cần dự phòng, em sẽ khởi động sớm hơn và theo dõi số phiếu đã xử lý.
+
+28
+00:02:27,440 --> 00:02:30,960
+Chậm nhất lúc bảy giờ, em xác nhận đủ bốn trăm tám mươi phiếu hợp lệ.
+
+29
+00:02:31,160 --> 00:02:36,280
+Với cổng tra cứu, em dùng dữ liệu thử để đo thời gian trả kết quả và tỷ lệ lỗi dưới tải dự kiến.
+
+30
+00:02:37,200 --> 00:02:40,000
+Bây giờ chấm lời vừa nói theo bốn ý, mỗi ý một điểm.
+
+31
+00:02:40,200 --> 00:02:43,080
+Một điểm cho việc phân biệt thời hạn của lô và độ trễ của cổng.
+
+32
+00:02:43,280 --> 00:02:46,440
+Một điểm cho phép tính tốc độ hai tiến trình và bốn mươi phút xử lý.
+
+33
+00:02:46,640 --> 00:02:48,720
+Có đơn vị đi kèm thì người nghe mới theo được.
+
+34
+00:02:48,920 --> 00:02:53,720
+Điểm thứ ba dành cho việc cộng đủ hai giai đoạn năm phút và nêu được giờ bắt đầu muộn nhất là sáu giờ mười.
+
+35
+00:02:53,920 --> 00:02:57,840
+Nếu bạn nói sáu giờ hai mươi, tức là mới dành bốn mươi phút cho phần xử lý,
+
+36
+00:02:57,920 --> 00:02:59,880
+còn thiếu thời gian khởi động và đối chiếu.
+
+37
+00:03:00,080 --> 00:03:05,320
+Điểm thứ tư dành cho một phép kiểm ở mỗi loại công việc: kiểm đủ số phiếu với lô và đo độ trễ dưới tải với cổng.
+
+38
+00:03:05,520 --> 00:03:09,040
+Dùng bảng tự chấm dưới video để ghi lại những ý mình đã thực sự nói.
+
+39
+00:03:09,240 --> 00:03:12,040
+Chọn một ý còn thiếu rồi trình bày lại câu ấy bằng lời của bạn.
+
+40
+00:03:12,960 --> 00:03:14,320
+Giám khảo thay một dữ kiện.
+
+41
+00:03:14,520 --> 00:03:17,160
+Chỉ còn một tiến trình chạy sáu phiếu mỗi phút ngay từ đầu.
+
+42
+00:03:17,360 --> 00:03:18,680
+Các con số khác giữ nguyên.
+
+43
+00:03:18,880 --> 00:03:21,400
+Giờ khởi động muộn nhất là mấy giờ để vẫn kịp bảy giờ?
+
+44
+00:03:30,600 --> 00:03:32,440
+Đáp án A, năm giờ ba mươi.
+
+45
+00:03:32,640 --> 00:03:35,560
+Một tiến trình cần tám mươi phút cho bốn trăm tám mươi phiếu.
+
+46
+00:03:35,760 --> 00:03:38,520
+Cộng năm phút khởi động và năm phút kiểm tra thành chín mươi phút.
+
+47
+00:03:38,720 --> 00:03:41,240
+Trừ chín mươi phút khỏi bảy giờ được năm giờ ba mươi.
+
+48
+00:03:41,440 --> 00:03:45,160
+Nếu đã bắt đầu muộn hơn mốc này, cần thay đổi nguồn lực hay thời hạn đã thỏa thuận.

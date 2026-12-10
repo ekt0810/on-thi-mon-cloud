@@ -1,0 +1,163 @@
+﻿1
+00:00:00,000 --> 00:00:01,200
+Phòng thực hành có hai máy.
+
+2
+00:00:01,400 --> 00:00:05,040
+Ở máy A, khi bật nguồn, phần cứng chạy trực tiếp bộ giám sát máy ảo.
+
+3
+00:00:05,240 --> 00:00:07,640
+Trên bộ giám sát là hệ điều hành khách của sinh viên.
+
+4
+00:00:07,840 --> 00:00:09,320
+Hãy đọc sơ đồ từ chân lên.
+
+5
+00:00:09,520 --> 00:00:11,600
+Trong cách phân loại trên slide, đây là loại một.
+
+6
+00:00:11,800 --> 00:00:14,160
+Ở máy B, trường khởi động hệ điều hành chủ trước.
+
+7
+00:00:14,360 --> 00:00:17,360
+Sinh viên mở một chương trình tạo máy ảo trong hệ điều hành chủ ấy.
+
+8
+00:00:17,560 --> 00:00:20,360
+Từ dưới lên có thêm một tầng giữa phần cứng và bộ giám sát.
+
+9
+00:00:20,560 --> 00:00:21,400
+Đây là loại hai.
+
+10
+00:00:21,600 --> 00:00:24,240
+Cả hai màn hình khách đều có thể hiện cùng một bàn làm việc.
+
+11
+00:00:24,440 --> 00:00:27,240
+Muốn phân biệt hai cấu hình, hãy nhìn xuống dưới bộ giám sát.
+
+12
+00:00:27,440 --> 00:00:29,520
+Hệ điều hành khách nằm phía trên ở cả hai.
+
+13
+00:00:29,720 --> 00:00:32,240
+Hệ điều hành chủ trong sơ đồ B nằm ngay phía dưới.
+
+14
+00:00:33,160 --> 00:00:35,120
+Trường có một hệ điều hành cũ chưa sửa đổi.
+
+15
+00:00:35,320 --> 00:00:40,840
+Ở phương án đầu, máy ảo cung cấp giao diện phần cứng đủ để hệ khách đó chạy như trên loại máy mà nó hỗ trợ.
+
+16
+00:00:41,040 --> 00:00:42,560
+Đề bài mô tả ảo hóa toàn phần.
+
+17
+00:00:42,760 --> 00:00:44,880
+Đây là câu trả lời về thứ hệ khách nhìn thấy.
+
+18
+00:00:45,080 --> 00:00:49,320
+Ở phương án hai của bài giảng, nhân hệ điều hành khách được điều chỉnh để phối hợp với bộ giám sát.
+
+19
+00:00:49,520 --> 00:00:53,600
+Khi cần một thao tác đặc quyền, khách có thể gọi bộ giám sát qua giao diện đã thỏa thuận.
+
+20
+00:00:53,800 --> 00:00:56,040
+Tên tiếng Anh của lời gọi này là hypercall.
+
+21
+00:00:56,240 --> 00:00:58,200
+Đó là mô hình cận ảo hóa trong slide.
+
+22
+00:00:58,400 --> 00:01:02,360
+Nếu bắt buộc giữ nguyên nhân khách cũ, ta chọn phương án đầu trong hai phương án đã nêu.
+
+23
+00:01:02,560 --> 00:01:07,200
+Việc biết khách được sửa để phối hợp vẫn chưa cho biết bên dưới bộ giám sát có hệ điều hành chủ hay không.
+
+24
+00:01:08,120 --> 00:01:09,360
+Phiếu nghiệm thu ghi ba dòng.
+
+25
+00:01:09,560 --> 00:01:12,320
+Dòng đầu cho biết chương trình giám sát chạy trên hệ điều hành chủ.
+
+26
+00:01:12,520 --> 00:01:15,680
+Chỉ riêng dòng này đã đặt máy vào loại hai theo sơ đồ của môn.
+
+27
+00:01:15,880 --> 00:01:20,520
+Dòng thứ hai xác nhận máy cung cấp giao diện phần cứng cho hệ khách và chạy được nhân khách cũ nguyên bản.
+
+28
+00:01:20,720 --> 00:01:23,040
+Trong tình huống này ta nhận diện ảo hóa toàn phần.
+
+29
+00:01:23,240 --> 00:01:25,520
+Đừng lấy tên chương trình làm bằng chứng cho đặc điểm đó.
+
+30
+00:01:25,720 --> 00:01:29,560
+Dòng cuối xác nhận bộ giám sát đang dùng phần mở rộng ảo hóa của bộ xử lý.
+
+31
+00:01:29,760 --> 00:01:31,720
+Đây là hỗ trợ phần cứng cho việc thực thi.
+
+32
+00:01:31,920 --> 00:01:34,440
+Một bộ giám sát loại hai vẫn có thể dùng hỗ trợ ấy.
+
+33
+00:01:34,640 --> 00:01:40,040
+Chỉ thấy bộ xử lý có tính năng còn cần kiểm tra cấu hình hoặc báo cáo để biết tính năng có thật sự được dùng.
+
+34
+00:01:40,960 --> 00:01:45,160
+Phiếu của một máy khác chỉ xác nhận bộ giám sát đang dùng hỗ trợ ảo hóa của bộ xử lý.
+
+35
+00:01:45,360 --> 00:01:48,360
+Không có sơ đồ xếp lớp hoặc thông tin về giao diện của hệ khách.
+
+36
+00:01:48,560 --> 00:01:50,640
+Từ dòng duy nhất đó, em kết luận được gì?
+
+37
+00:01:59,840 --> 00:02:00,280
+Chọn B.
+
+38
+00:02:00,480 --> 00:02:02,680
+Dòng này xác nhận cơ chế hỗ trợ đang dùng.
+
+39
+00:02:02,880 --> 00:02:06,400
+Muốn điền loại một hay loại hai, hãy xin sơ đồ lớp ngay dưới bộ giám sát.
+
+40
+00:02:06,600 --> 00:02:09,000
+Muốn điền toàn phần hay cận ảo hóa theo bài giảng,
+
+41
+00:02:09,080 --> 00:02:12,880
+hãy hỏi hệ khách thấy giao diện nào và có cần sửa nhân để phối hợp hay không.

@@ -1,0 +1,83 @@
+﻿1
+00:00:00,000 --> 00:00:02,120
+Ta cần gửi một tệp hai mươi mê ga bai.
+
+2
+00:00:02,320 --> 00:00:05,120
+Tốc độ hiệu dụng ổn định là bốn mươi mê ga bít mỗi giây.
+
+3
+00:00:05,320 --> 00:00:06,920
+Đừng chia ngay hai mươi cho bốn mươi.
+
+4
+00:00:07,120 --> 00:00:08,040
+Một bai có tám bít.
+
+5
+00:00:08,240 --> 00:00:10,520
+Vậy tệp tương đương một trăm sáu mươi mê ga bít.
+
+6
+00:00:10,720 --> 00:00:12,600
+Chia cho bốn mươi, ta được bốn giây truyền.
+
+7
+00:00:12,800 --> 00:00:16,000
+Nếu ứng dụng và kho cần thêm hai giây, tổng cộng là sáu giây.
+
+8
+00:00:16,200 --> 00:00:19,440
+Dù băng thông tăng gấp đôi, phần hai giây xử lý và ghi vẫn còn.
+
+9
+00:00:20,360 --> 00:00:23,440
+Máy chạy cơ sở dữ liệu cần một ổ đĩa để ghi các khối nhỏ.
+
+10
+00:00:23,640 --> 00:00:27,160
+Ta xét lưu trữ khối vì đó là giao diện mà ứng dụng và hệ điều hành cần.
+
+11
+00:00:27,360 --> 00:00:30,080
+Ứng dụng kế toán cũ phải mở cùng tệp từ hai máy.
+
+12
+00:00:30,280 --> 00:00:33,360
+Ta cần hệ thống tệp dùng chung và cách phối hợp khi ghi đồng thời.
+
+13
+00:00:33,560 --> 00:00:38,640
+Với thư viện ảnh, ứng dụng có thể lưu khóa cho từng ảnh, sau đó lấy lại qua giao diện của kho đối tượng.
+
+14
+00:00:38,840 --> 00:00:41,480
+Hãy gọi tên thao tác cần làm trước khi gọi tên dịch vụ.
+
+15
+00:00:42,400 --> 00:00:44,120
+Quay lại tệp hai mươi mê ga bai.
+
+16
+00:00:44,320 --> 00:00:49,200
+Tốc độ tăng từ bốn mươi lên tám mươi mê ga bít mỗi giây, phần xử lý cố định vẫn mất hai giây.
+
+17
+00:00:49,400 --> 00:00:50,800
+Tổng thời gian mới là bao nhiêu?
+
+18
+00:00:56,000 --> 00:00:56,440
+Chọn B.
+
+19
+00:00:56,640 --> 00:00:59,920
+Truyền dữ liệu mất một trăm sáu mươi chia tám mươi, bằng hai giây.
+
+20
+00:01:00,120 --> 00:01:02,040
+Cộng hai giây cố định, tổng là bốn giây.
+
+21
+00:01:02,240 --> 00:01:03,360
+Chỉ phần truyền giảm một nửa.
